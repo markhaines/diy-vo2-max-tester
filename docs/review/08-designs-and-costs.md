@@ -21,11 +21,12 @@ Prices include VAT, read on 19 December 2026, delivery excluded. **S** seen on t
 | Adapters, sample tubing, filter, cell holder, valve support. B and C: room-air valve, thermal cut-out | £30 E | £45 E | £45 E |
 | **Analyser** | **£295** | **£409** | **£1,181** |
 | 3 L syringe | £334.80 X | £334.80 X | £334.80 X |
+| Bench rig: blower, 2 kPa manometer, humidifier, valve cycler | £60 E | £120 E | £120 E |
 | [Nitrogen, regulator, scale](07-validation-and-safety.md#access-and-cost-in-the-uk) | | £240 E | £240 E |
 | [Certified gas](https://www.cranlea.co.uk/product/calibration-gas/) | | £249.60 S, regulator £50 E | £249.60 S, regulator £50 E |
 | [SprintIR-W CO₂](https://www.digikey.co.uk/en/products/detail/gas-sensing-solutions-ltd/SPRINTIR-WF-20/9952881) | | optional, £245.88 S | £245.88 S |
 | Douglas bag, gas meter | | | £184.80 S, £142.00 S |
-| **Total** | **£630** | **£1,283, or £1,529 with CO₂** | **£2,628** |
+| **Total** | **£690** | **£1,403, or £1,649 with CO₂** | **£2,748** |
 
 **This is a budget, not an order list.** Lines marked E have no chosen part yet: pump, heater, fan, trap, adapters and scale. They are to be fixed after stage 0, and no dimensioned drawing exists. Cranlea's own demand regulator costs £421, so the £50 figure depends on a cylinder with a standard fitting.
 
@@ -51,13 +52,14 @@ Yearly consumables: one oxygen cell every one to two years (£49 to £73), mouth
 | | First cost | Five years | Result |
 |---|---|---|---|
 | **Power meter and heart rate, already owned** | £0 | £0 | Best sign of improvement. VO₂ only estimated, to about 7 to 9% |
+| **Lab test once a year, plus the power meter** | £30 to £244 a visit | **£150 to £1,220** | Independent number yearly, power for progress |
 | **Lab test twice a year** | £30 to £244 a visit | **£300 to £2,440** | Independent number, good to about 4 to 6%, ten data points |
 | Zanppa as proposed | £120 to £150 | about £300 | 11 to 38% high [sim]. No way to find out |
 | Zanppa rebuilt with correct maths and water | about £180 | about £350 | About 8% RMS with the SEN0322. Tracks poorly, no proof |
-| A | £630 | about £980 | Tracking, no proof of absolute value |
-| **B without CO₂** | **£1,283** | **about £2,100** | Frequent tests and a bench-proved error |
-| C | £2,628 | about £3,500 | Small further gain |
+| A | £690 | about £1,040 | Tracking, no proof of absolute value |
+| **B without CO₂** | **£1,403** | **about £2,200** | Frequent tests and a bench-proved error |
+| C | £2,748 | about £3,600 | Small further gain |
 | Calibre | about £715 | £715 to £1,430 | Closed. Accuracy disputed |
 | VO2 Master | £5,950 or more | £8,000 or more | Closed, oxygen only |
 
-Five-year figures are estimates from the prices above. B's figure is the first cost plus four years of mouthpieces and tube (£200), three cells (£147), four nitrogen refills (£216) and one new certified cylinder (£250). Hours are not costed. At Teesside's £40, design B's first cost equals 32 combined tests.
+Five-year figures are estimates from the prices above. B's figure is the first cost plus four years of mouthpieces and tube (£200), three cells (£147), four nitrogen refills (£216) and one new certified cylinder (£250). Hours are not costed. At Teesside's £40, design B's first cost equals 35 combined tests.

@@ -1,6 +1,6 @@
 # DIY VO₂ Max Tester
 
-> **The [whole-system review](docs/review/README.md) is the current advice.** It supersedes the recommendation below to keep Zanppa as the reference.
+> **The [whole-system review](docs/review/README.md) is the current advice.** For a VO₂max number and progress, use a yearly lab test and a power meter. If building, do not build Zanppa unchanged: start with one bench test of the oxygen cell. This replaces the recommendation below.
 
 Can a home-built instrument track changes in oxygen uptake on an indoor bike?
 

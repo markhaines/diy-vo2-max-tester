@@ -21,7 +21,7 @@ Portability is not a requirement. R1 follows the [5% and 10% bands used for comm
 
 | Architecture | Strength | Why it wins or loses here |
 |---|---|---|
-| Sensors on the mask (Zanppa, Hewitt, KTH) | Few parts, portable | **Rejected, on engineering grounds more than noise.** Peak error is 8.2% RMS with the SEN0322 and correct maths. With design A's cell it is 6.0%, of which 4.2% is bias, and it repeats about as well as A (2.6% against 2.4% SD) [sim]. That bias turns from +4% to -4% if the tube holds mixed rather than end-of-breath gas, and nobody has measured which. Warm wet gas also condenses on the cell |
+| Sensors on the mask (Zanppa, Hewitt, KTH) | Few parts, portable | **Rejected, on engineering grounds more than noise.** Peak error is 8.2% RMS with the SEN0322 and correct maths. With design A's cell it is 6.0%, of which 4.2% is bias, and it repeats about as well as A (2.6% against 2.4% SD) [sim]. That bias turns from about +4% to -3% if the tube holds mixed rather than end-of-breath gas, and nobody has measured which. Warm wet gas also condenses on the cell |
 | Breath-by-breath with fast analysers | Shows kinetics | **Rejected.** A 50 ms timing error moves peak VO₂ by about 6% [sim], and 100 ms sensors are expensive |
 | Remote sidestream, no chamber | Light mask | Same timing problem. Adds sample flow and delay |
 | Proportional micro-sampling (K5, COBRA) | Small, portable, proven | Second choice. Needs proof that the split stays proportional at every flow. Solves a portability problem this rider does not have |

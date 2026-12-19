@@ -4,7 +4,7 @@ Prices include VAT unless stated, read on 19 December 2026. Delivery excluded. "
 
 ## Oxygen: the DFRobot SEN0322 is unsuitable as the measuring sensor
 
-The module carries a [Winsen ME2-O2-Ф20 cell](https://dfimg.dfrobot.com/wiki/19328/SEN0322_oxygen-sensor_datasheet_1.0.pdf) with a response time up to 15 s, 2% repeatability and a board step of [0.15 vol%](https://wiki.dfrobot.com/sen0322/). One step is 3 to 5% of VO₂ at hard effort [calc]. It also hides the raw voltage, stores its calibration as [one byte, about 0.6% per step](https://github.com/zanppa/VO2Max/blob/fd9d4d23c226db82083edc773c42148b402ae845/Src-PlatformIO/src/DFRobot_OxygenSensor.cpp) and has no pressure or humidity correction. Use it for a demonstration only. In design A it raised peak error from 3.8% to 6.1% RMS, to save about £25 [sim].
+The module carries a [Winsen ME2-O2-Ф20 cell](https://dfimg.dfrobot.com/wiki/19328/SEN0322_oxygen-sensor_datasheet_1.0.pdf) with a response time up to 15 s, 2% repeatability and a board step of [0.15 vol%](https://wiki.dfrobot.com/sen0322/). One step is 3 to 5% of VO₂ at hard effort [calc]. It also hides the raw voltage, stores its calibration as [one byte, about 0.6% per step](https://github.com/zanppa/VO2Max/blob/fd9d4d23c226db82083edc773c42148b402ae845/Src-PlatformIO/src/DFRobot_OxygenSensor.cpp) and has no pressure or humidity correction. Use it for a demonstration only. In design A it raised peak error from 4.0% to 6.4% RMS, to save about £25 [sim].
 
 | Choice | Response | Price | Verdict |
 |---|---|---|---|

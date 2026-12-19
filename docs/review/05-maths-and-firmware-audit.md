@@ -16,7 +16,7 @@ All volumes are litres per minute, dry, at 0 °C and 1013.25 hPa (STPD). Fractio
 8. **Averaging.** Expired fractions must be weighted by volume: `FE = ΣFE,i·VE,i / ΣVE,i`. A well-mixed chamber does this physically.
 9. **Gas stored in the chamber.** Over a window add `Vchamber·(FE,end - FE,start)` to the expired oxygen account.
 10. **Energy.** Weir: `kcal/min = 3.941·VO2 + 1.106·VCO2`. Without CO₂, an assumed RER costs at most about ±3.5%.
-11. **Which RER to assume.** Without CO₂, use a curve by effort, not one number. Typical values from 979 tests: 0.82 at 40% of peak, 0.87 at 55%, 0.91 at 70%, 1.02 at 90% and 1.10 at peak, ±0.12. A fixed 0.85 reads 5.4% high at peak [sim].
+11. **Which RER to assume.** Without CO₂, use a curve by effort, not one number. Typical values from 979 tests: 0.82 at 40% of peak, 0.87 at 55%, 0.91 at 70%, 1.02 at 90% and 1.10 at peak, ±0.12. A fixed 0.85 adds about 4.4% at peak [sim].
 12. **Inlet air.** FIO2 is the measured room value, not 0.2093. See [file 7](07-validation-and-safety.md#room-air-is-part-of-the-instrument).
 13. **VO₂peak.** The highest 30 s or 60 s mean, with the window always stated. In 979 real maximal tests a 15 s window gave a median 1.7% more than a 60 s window, and more than 3.6% in one test in ten. Call it VO₂max only with a plateau or a verification stage.
 

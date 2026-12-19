@@ -31,10 +31,11 @@ Each stage must pass before money is spent on the next. Costs are in [file 8](08
 |---|---|---|---|
 | **0. Oxygen cell** | Cell in a block held at 36 °C. Two hours in room air. Step the pressure from 1,000 to 800 hPa, equal to 20.9 down to about 16.7 vol%, against a barometer chip. Then humid room air. Full method in [file 10](10-roadmap-and-risks.md) | Drift under 0.05 vol%. Within 0.05 vol% of a straight line. Humid air returns to within 0.1 vol% of the dry reading after correction | No affordable oxygen sensor: **abandon, use lab tests** |
 | **1. Flow** | Ten syringe strokes at each of slow, medium and fast, on two days | Mean within 1%, no trend with speed, spread under 1.5% | Revise the Venturi once. Then stop |
-| **2. Chamber** | Step from air to nitrogen-diluted air at four flows. Sample in three places | Places agree within 0.05 vol%. Washout within 10% of calculation. A certified mixture with 5% CO₂ does not shift the oxygen reading | Add baffles or a fan |
+| **2. Chamber** | Step from air to nitrogen-diluted air at four flows. Sample in three places | Places agree within 0.05 vol%. Washout within 10% of calculation. | Add baffles or a fan |
 | **3. Whole system** | Metered nitrogen in a fan-driven air stream at 1, 2, 3 and 4 L/min, dry and humidified | **Every point within ±5%, CV 2% or less, drift 2% or less** | Find the cause, or **stop** |
 | **4. Pulsing flow** | Syringe or bellows cycling air through valves, chamber and meter with nitrogen added | Within 2% of the steady-flow result | Sampling or timing fault |
-| **5. Circuit on the bench** | Pressure drop both ways at 100, 300 and 600 L/min. Leak at ±20 cmH₂O. Back-leak of each valve. Valve wet, cold and inverted | Under 1.5 cmH₂O per L/s. Leak under 0.5% of flow. No valve sticks in 50,000 cycles, dry and wet, about 21 hours at 40 a minute | Change the valve, not the limit |
+| **4b. Certified gas** | A certified mixture near 16% O₂ and 5% CO₂ through the sample line | Oxygen within 0.05 vol% of the certificate | CO₂ or span error: find it, or change the cell |
+| **5. Circuit on the bench** | Blower, and a manometer reading to 2 kPa because the flow sensor stops at 500 Pa. Pressure drop both ways at 100, 300 and 600 L/min. Leak at ±20 cmH₂O. Back-leak of each valve. Valve wet, cold and inverted | Under 1.5 cmH₂O per L/s. Leak under 0.5% of flow. No valve sticks in 50,000 cycles, dry and wet, about 21 hours at 40 a minute | Change the valve, not the limit |
 | **Gate** | **Independent breathing-circuit safety assessment** of drawings, materials, cleaning, failure modes and stage 5 data | Written acceptance | **No wearable use** |
 
 ### Only after the gate, and not approved here
@@ -61,7 +62,7 @@ Adding nitrogen to air dilutes oxygen exactly as breathing does, so a metered fl
 
 For design B at 90 L/min of air and 14.3 L/min of nitrogen, a perfect two-gas instrument reads 3.15 L/min and an oxygen-only one set to RER 0.85 reads 2.65. **Using the wrong row looks like a 20% fault.** `n2_dilution_vo2` in [physics.py](../../simulation/vo2sim/physics.py) gives the value.
 
-**Weigh the nitrogen cylinder.** The nitrogen flow must be known within 1.5%, and a common rotameter is good only to about 5%. Ten minutes at 14.3 L/min STPD uses 179 g, so a bench scale reading to 1 g gives better than 1% [calc]. The rotameter only sets the rate. One pass over the four points at ten minutes each uses about 450 L, so a 2 m³ cylinder allows four passes. The test covers flow, oxygen, mixing and arithmetic. It does **not** cover valves, mask leaks, hot wet breath or CO₂.
+**Weigh the nitrogen cylinder.** The nitrogen flow must be known within 1.5%, and a common rotameter is good only to about 5%. Ten minutes at 14.3 L/min STPD uses 179 g, so a bench scale reading to 1 g gives better than 1% [calc]. At the 1 L/min point the flow is only about 5 L/min, so run it for 30 minutes. The rotameter only sets the rate. One pass over four points uses roughly 550 to 650 L, so a 2 m³ cylinder allows three. The test covers flow, oxygen, mixing and arithmetic. It does **not** cover valves, mask leaks, hot wet breath or CO₂.
 
 Alcohol combustion is accurate in laboratories but is a fire and fume hazard. It is excluded.
 

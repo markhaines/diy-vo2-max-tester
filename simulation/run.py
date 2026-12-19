@@ -157,7 +157,7 @@ def sweeps(br):
         add("assumed_rer_error", dr, a, {"rer": dr})
     for held in ("end-tidal", "mean"):      # unmeasured: which gas sits in a mask tube while the rider inhales
         b2 = protocol(tube_holds=held)
-        for d in (D.COMPACT, D.A):
+        for d in (D.COMPACT, D.MASK_CELL, D.A):
             m = Rig(d, b2).measure(zero(d), rng)
             rows.append({"sweep": "gas_held_in_mask_tube", "x": 0.0, "series": f"{held}, {d.name}",
                          **{w: float(pct(m, b2, w)) for w in WIN + ["ramp_mid", "peak_30"]}})

@@ -8,8 +8,8 @@ CRITERIA = ["absolute accuracy", "repeatability", "five-year cost", "can be veri
 OPTIONS = {
     "Zanppa as published":            [1, 1, 5, 1, 2, 4, 3],
     "Zanppa, maths and water fixed":  [2, 2, 5, 2, 2, 4, 2],
-    "A: lowest-cost chamber":         [3, 4, 4, 3, 3, 4, 2],
-    "B: inspired flow, chamber":      [4, 4, 3, 5, 3, 4, 1],
+    "A: lowest-cost chamber":         [2, 4, 4, 3, 3, 4, 2],
+    "B: inspired flow, chamber":      [3, 4, 3, 5, 3, 4, 1],
     "C: highest realistic DIY":       [4, 5, 2, 5, 3, 4, 1],
     "DIY breath-by-breath":           [2, 2, 2, 3, 3, 4, 1],
     "Calibre (new owner)":            [2, 2, 4, 1, 4, 5, 5],

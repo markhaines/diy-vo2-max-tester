@@ -114,8 +114,10 @@ assumed_rer_error,-0.1,,1.4481,2.2863,2.684,2.9917,2.7481,2.9989
 assumed_rer_error,0.1,,-2.8727,-2.0243,-1.6054,-1.1464,-1.5454,-1.1394
 assumed_rer_error,0.2,,-4.8979,-4.0461,-3.6184,-3.0931,-3.5604,-3.0863
 gas_held_in_mask_tube,0.0,"end-tidal, Compact on the mask, corrected maths",4.1521,4.3728,4.6002,4.063,5.0604,4.0731
+gas_held_in_mask_tube,0.0,"end-tidal, On the mask, with design A's cell and climate sensing",7.0029,5.8914,5.34,4.2749,5.6314,4.3032
 gas_held_in_mask_tube,0.0,"end-tidal, A: expired flow, chamber, O2 only",-0.7593,0.0846,0.4936,0.8802,0.5555,0.8873
 gas_held_in_mask_tube,0.0,"mean, Compact on the mask, corrected maths",-5.7642,-4.6617,-3.6555,-3.7809,-3.4784,-3.7716
+gas_held_in_mask_tube,0.0,"mean, On the mask, with design A's cell and climate sensing",-3.7713,-3.4537,-3.228,-2.8047,-3.0188,-2.7676
 gas_held_in_mask_tube,0.0,"mean, A: expired flow, chamber, O2 only",-0.7593,0.0846,0.4936,0.8802,0.5555,0.8873
 one_fixed_rer,0.85,"B without CO2: inspired flow, spanned O2",-0.8771,0.6104,1.6262,5.3786,1.6604,5.3776
 one_fixed_rer,1.0,"B without CO2: inspired flow, spanned O2",-3.2526,-1.7881,-0.8241,2.6798,-0.7885,2.679

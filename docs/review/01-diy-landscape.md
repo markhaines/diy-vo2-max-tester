@@ -25,7 +25,7 @@ Costs are UK parts estimates from seen or excerpt prices. They exclude a syringe
 
 | Project | Design and parts | Cost | Files | Evidence | Build today? |
 |---|---|---|---|---|---|
-| [Zanppa](https://github.com/zanppa/VO2Max), 2024 to 2025 | Valved half mask, 26/19 mm Venturi, SDP8xx-500Pa, SEN0322, BMP388 | £120 to £150 | STEP, STL, PCB, firmware, GPL-3.0 | None. "Still a prototype" | **Yes, the most complete package.** Do not trust the numbers |
+| [Zanppa](https://github.com/zanppa/VO2Max), 2024 to 2025 | Valved half mask, 26/19 mm Venturi, SDP8xx-500Pa, SEN0322, BMP388 | £120 to £150 | STEP, STL, PCB, firmware, GPL-3.0 | None. "Still a prototype" | **Buildable, the most complete package, but not recommended.** Do not trust the numbers |
 | [Matluck v2](https://github.com/matluck/VO2Max_v2), 2026 | Zanppa with a new housing | same | same | Bench use only by its own README | Firmware identical to Zanppa |
 | [TEEP](https://github.com/nguyen-ngoc-thuan/VO2Max-TEEP), 2026 | Zanppa concept, new firmware | same | GPL-3.0 | None | Flow calibration can never apply |
 | [Rabbitcreek 2021](https://www.instructables.com/Real-VO2Max-Measure-Your-Athletic-Potential/) | Snorkel mouthpiece, hose, Venturi, SEN0322, SCD30 | £150 to £180 | [Code](https://github.com/rabbitcreek/O2Max) and STL | Home-made syringe, about ±8% | Partly |

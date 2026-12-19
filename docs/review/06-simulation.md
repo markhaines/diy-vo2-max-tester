@@ -43,7 +43,7 @@ Errors have two parts. **Build errors** stay with the instrument, bias the absol
 
 ![Error distribution by architecture](../../simulation/results/architectures.png)
 
-**The mask rows need care.** The first carries a worse sensor than A. The second is the fair comparison: same repeatability, plus 4.2% bias. That bias assumes the tube holds end-of-breath gas while the rider inhales. If it holds mixed gas the bias is about -4%.
+**The mask rows need care.** The first carries a worse sensor than A. The second is the fair comparison: same repeatability, plus 4.2% bias. That bias assumes the tube holds end-of-breath gas while the rider inhales. If it holds mixed gas the bias is about -3%.
 
 Read against [real commercial carts](02-commercial-systems.md), which averaged 4.4% absolute error in service, the figures for B and C look optimistic. The model has no operator mistakes, no ageing, no water droplets and no valve faults. **Treat them as the best the design can do, and expect 5% until a whole-system test says otherwise.**
 
@@ -62,7 +62,7 @@ One error at a time, design B with CO₂, SD at peak:
 | Humidity reading at the cell | 0.5% | 0.3% |
 | CO₂ calibration | 0.4% | 0.3% |
 
-Without CO₂, the assumed RER becomes the largest item at about 2.0%. Then oxygen, then flow. **If room oxygen were not measured it would beat them all**, at about 5% in a sealed 30 m³ room.
+Without CO₂, the assumed RER becomes the largest item at about 2.0%. Then flow, then oxygen. **If room oxygen were not measured it would beat them all**, at about 5% in a sealed 30 m³ room.
 
 ![Chamber size and timing](../../simulation/results/sweeps.png)
 
@@ -104,7 +104,7 @@ Going from A to C roughly quadruples the cost and improves detection by under tw
 - Regular synthetic breathing. Real breath patterns were replayed for 60 tests, error-free, as a check on sampling bias only: a median of about +1% for the chamber designs and +5.5% (3.7 to 10.8%) for the mask design.
 - First-order sensor response, perfect stirring, no condensation physics.
 - The stock Zanppa comparison assumes saturated gas at the cell.
-- The designs assume RER from the same typical curve the synthetic rider follows, with ±0.12 spread. A single fixed RER would add up to about 5% at peak.
+- The designs assume RER from the same typical curve the synthetic rider follows, with ±0.12 spread. A single fixed RER would add about 4.4% at peak.
 - Most of the gap between A and B is the judged benefit of spanning the oxygen cell. The case for B rests on proof, not on this ranking.
 - Room oxygen assumes full mixing. No delay is modelled in the sample line.
 - Errors are independent and normal or half-normal. Real faults, such as a stuck valve, are not.
