@@ -56,9 +56,11 @@ def test_waveform_conserves_gas(br):
 def test_ideal_designs_recover_truth(br):
     for side in ("expired", "inspired"):
         for co2 in (False, True):
-            ideal = Design("ideal", flow_side=side, co2=co2, chamber_l=8, o2_tau=0, co2_tau=0)
-            assert abs(err(ideal, br)) < 0.2
-            assert abs(err(ideal, br, "ramp_mid")) < 0.2
+            # A plain time average of the chamber reads high by its breath ripple, which must vanish as the chamber grows.
+            ideal = lambda litres: Design("ideal", flow_side=side, co2=co2, chamber_l=litres, o2_tau=0, co2_tau=0)
+            for w in ("peak_60", "ramp_mid"):
+                assert abs(err(ideal(80), br, w)) < 0.2
+                assert 0.5 < err(ideal(8), br, w) < 1.0
     assert abs(err(Design("bxb", fast_sync=True, o2_tau=0, co2_tau=0, co2=True), br)) < 0.2
 
 
@@ -97,3 +99,15 @@ def test_stock_firmware_density_and_syringe_factors(br):
     assert last() / last(fixes=("density",)) == pytest.approx(np.sqrt(rho_ok / rho_fw), rel=1e-6)
     to_stpd = 273.15 / tk * (P_AMB - pv) / 1013.25
     assert last(syringe_calibrated=True) / last(syringe_calibrated=True, fixes=("stpd_cal",)) == pytest.approx(1 / to_stpd, rel=1e-6)
+
+
+def test_room_oxygen_fall(br):
+    """Sealed room: 2.5 L/min for 20 min is 50 L of O2. An unnoticed fall reads high by about VE * fall / VO2."""
+    sealed = ph.room_o2_fall(np.full(1200, 2.5), 1.0, 30, 0)[-1]
+    assert sealed == pytest.approx(100 * 50 / (30000 * ph.stpd_factor(20, 1005, 0.5)), rel=1e-6)
+    assert ph.room_o2_fall(np.full(1200, 2.5), 1.0, 30, 5)[-1] < sealed
+    d = Design("x", chamber_l=8, o2_tau=0)
+    i, j = (np.searchsorted(br.t, x) for x in br.windows["peak_60"])
+    share = br.windows["peak_60"][1] / br.t[-1]
+    expect = 100 * br.n_exp[i:j].mean() * 60 * 0.001 * share / br.truth("peak_60")[0]
+    assert err(d, br, fio2=0.1) - err(d, br) == pytest.approx(expect, rel=0.06)

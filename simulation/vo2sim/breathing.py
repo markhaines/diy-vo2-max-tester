@@ -29,7 +29,7 @@ class Breathing:
         return (self.vo2_cum[b - 1] - self.vo2_cum[a]) / m, (self.vco2_cum[b - 1] - self.vco2_cum[a]) / m
 
 
-def protocol(vo2max=3.6, slope=10.0, rest=0.35, seed=1):
+def protocol(vo2max=3.6, slope=10.0, rest=0.35, seed=1, **waveform):
     """Rest, three 5 min stages, a 25 W/min ramp to the limit and a cool-down. Returns breath-level arrays."""
     rng = np.random.default_rng(seed)
     unloaded = 0.50
@@ -66,10 +66,10 @@ def protocol(vo2max=3.6, slope=10.0, rest=0.35, seed=1):
         vt = ve[i] / rr[i] * (1 + CURVES["vt_breath_cv_median"] * rng.standard_normal())
         breaths.append((t, 60 / bf, vt, vo2[i] / ve[i] * vt, vo2[i] * rer[i] / ve[i] * vt))
         t += 60 / bf
-    return from_breaths(*np.array(breaths).T, windows=marks)
+    return from_breaths(*np.array(breaths).T, windows=marks, **waveform)
 
 
-def from_breaths(start, dur, vt_btps, vo2_l, vco2_l, windows, duty=0.45, vd=0.20, slope_frac=0.15):
+def from_breaths(start, dur, vt_btps, vo2_l, vco2_l, windows, duty=0.45, vd=0.20, slope_frac=0.15, tube_holds="end-tidal"):
     """Build waveforms. vt is litres BTPS at 37 degC; vo2_l and vco2_l are litres STPD taken up or given off per breath."""
     ve = vt_btps * T0 / (T0 + 37) * (P_AMB - p_h2o(37.0)) / 1013.25
     feo2, feco2 = mixed_expired(ve, vo2_l, vco2_l)
@@ -93,6 +93,8 @@ def from_breaths(start, dur, vt_btps, vo2_l, vco2_l, windows, duty=0.45, vd=0.20
     idx = np.where(np.isnan(shape), 0, np.arange(len(t)))
     np.maximum.accumulate(idx, out=idx)
     shape = np.nan_to_num(shape[idx], nan=0.0)                   # during inspiration the tube keeps the last expired gas
+    if tube_holds == "mean":                                     # the other extreme: the tube mixes fully
+        shape = np.where(insp, 1.0, shape)
     g = b[idx]
     from .physics import FICO2, FIO2
     fo2 = FIO2 + (feo2[g] - FIO2) * shape

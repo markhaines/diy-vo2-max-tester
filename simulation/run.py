@@ -1,4 +1,4 @@
-"""Run every experiment and write results/*.csv, results/summary.json and results/*.png. Takes about a minute."""
+"""Run every experiment and write results/*.csv, results/summary.json and results/*.png. Takes about three minutes."""
 import csv
 import json
 import pathlib
@@ -58,7 +58,7 @@ def architectures(br):
             t = br.truth(w)[0]
             lo, hi = np.percentile(ab[:, i], [2.5, 97.5])
             te = float(rep[:, i].std())
-            rows.append({"design": d.name, "window": w, "true_l_min": float(t), "bias_pct": float(ab[:, i].mean()),
+            rows.append({"design": d.name, "window": w, "true_l_min": float(t), "bias_pct": float(ab[:, i].mean()), "sd_pct": float(ab[:, i].std()),
                          "abs_p2.5_pct": float(lo), "abs_p97.5_pct": float(hi),
                          "rmse_pct": float(np.sqrt((ab[:, i] ** 2).mean())),
                          "rmse_l_min": float(np.sqrt((ab[:, i] ** 2).mean()) * t / 100),
@@ -70,7 +70,7 @@ def architectures(br):
                tick_labels=list(dist), medianprops={"color": "black"})
     ax.axvline(0, color="0.6", lw=0.8)
     ax.invert_yaxis()
-    ax.set_xlabel("Simulated VO2 error at peak, % of true (whiskers: central 95%)")
+    ax.set_xlabel("VO2 error at peak, % (whiskers: central 95%)")
     fig.tight_layout()
     fig.savefig(OUT / "architectures.png", dpi=150)
     return rows
@@ -105,11 +105,12 @@ def stock(br):
     rows = []
     sets = {"as published": (), "fix density": ("density",), "fix syringe step": ("stpd_cal",),
             "fix water vapour": ("water",), "volume-weight breaths": ("weighting",),
-            "fix all four": ("density", "stpd_cal", "water", "weighting")}
+            "fix all four": ("density", "stpd_cal", "water", "weighting"),
+            "fix all four, instant oxygen cell": ("density", "stpd_cal", "water", "weighting")}
     for cal in (False, True):
         for name, fx in sets.items():
             for tc in (22.0, 28.0, 34.0):
-                e, v = zanppa_stock(br, t_cell=tc, syringe_calibrated=cal, fixes=fx)
+                e, v = zanppa_stock(br, t_cell=tc, syringe_calibrated=cal, fixes=fx, o2_tau=0.01 if "instant" in name else 6.5)
                 r = {"syringe_menu_used": cal, "variant": name, "gas_temp_at_cell_c": tc}
                 for w in WIN:
                     a, b = br.windows[w]
@@ -154,6 +155,24 @@ def sweeps(br):
         add("meter_temperature_error_c", dt, D.B, {"t_meter": dt}, "inspired side")
     for dr in (-0.2, -0.1, 0.1, 0.2):
         add("assumed_rer_error", dr, a, {"rer": dr})
+    for held in ("end-tidal", "mean"):      # unmeasured: which gas sits in a mask tube while the rider inhales
+        b2 = protocol(tube_holds=held)
+        for d in (D.COMPACT, D.A):
+            m = Rig(d, b2).measure(zero(d), rng)
+            rows.append({"sweep": "gas_held_in_mask_tube", "x": 0.0, "series": f"{held}, {d.name}",
+                         **{w: float(pct(m, b2, w)) for w in WIN + ["ramp_mid", "peak_30"]}})
+    for r in (0.85, 1.0):
+        m = {w: Rig(D.B_O2, br).measure({**zero(a), "rer": r - br.truth(w)[1] / br.truth(w)[0]}, rng, [w])[w] for w in WIN + ["ramp_mid", "peak_30"]}
+        rows.append({"sweep": "one_fixed_rer", "x": r, "series": D.B_O2.name, **{w: float(pct(m, br, w)) for w in m}})
+    for fall in (0.02, 0.05, 0.1, 0.2):
+        add("room_o2_fall_uncorrected_volpct", fall, D.B_O2, {"fio2": fall}, "O2 only")
+        add("room_o2_fall_uncorrected_volpct", fall, D.B, {"fio2": fall}, "two gases")
+    vo2 = np.diff(br.vo2_cum[::100]) * 60
+    for room in (15, 30, 50):
+        for ach in (0, 1, 5):
+            fall = ph.room_o2_fall(vo2, 1.0, room, ach)
+            rows.append({"sweep": "predicted_room_o2_fall_volpct", "x": float(room), "series": f"{ach} air changes/h",
+                         **{w: float(fall[int(br.windows[w][1]) - 1]) for w in WIN + ["ramp_mid", "peak_30"]}})
     for x in (-0.2, -0.1, 0.1, 0.2):
         add("o2_error_volpct", x, a, {"o2_span": x}, "O2 only")
         add("o2_error_volpct", x, D.C, {"o2_span": x}, "two gases")

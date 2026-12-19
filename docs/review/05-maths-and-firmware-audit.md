@@ -16,7 +16,9 @@ All volumes are litres per minute, dry, at 0 °C and 1013.25 hPa (STPD). Fractio
 8. **Averaging.** Expired fractions must be weighted by volume: `FE = ΣFE,i·VE,i / ΣVE,i`. A well-mixed chamber does this physically.
 9. **Gas stored in the chamber.** Over a window add `Vchamber·(FE,end - FE,start)` to the expired oxygen account.
 10. **Energy.** Weir: `kcal/min = 3.941·VO2 + 1.106·VCO2`. Without CO₂, an assumed RER costs at most about ±3.5%.
-11. **VO₂peak.** The highest 30 s or 60 s mean, with the window always stated. In 979 real maximal tests a 15 s window gave a median 1.7% more than a 60 s window, and more than 3.6% in one test in ten. Call it VO₂max only with a plateau or a verification stage.
+11. **Which RER to assume.** Without CO₂, use a curve by effort, not one number. Typical values from 979 tests: 0.82 at 40% of peak, 0.87 at 55%, 0.91 at 70%, 1.02 at 90% and 1.10 at peak, ±0.12. A fixed 0.85 reads 5.4% high at peak [sim].
+12. **Inlet air.** FIO2 is the measured room value, not 0.2093. See [file 7](07-validation-and-safety.md#room-air-is-part-of-the-instrument).
+13. **VO₂peak.** The highest 30 s or 60 s mean, with the window always stated. In 979 real maximal tests a 15 s window gave a median 1.7% more than a 60 s window, and more than 3.6% in one test in ten. Call it VO₂max only with a plateau or a verification stage.
 
 ## What each mistake costs
 
@@ -28,8 +30,9 @@ At about 3.6 L/min unless stated.
 | STPD missed altogether at 35 °C | about +19% | calc |
 | Syringe litres compared with an STPD volume | +19.5% | calc, see Z1 |
 | Equal inspired and expired volume assumed (RER 1) | -3.1% at RER 0.85, +2.1% at 1.10, +3.1% at 1.15 | calc |
-| 0.1 vol% oxygen error | 2.3% with oxygen only, 2.9% with two gases | sim |
+| 0.1 vol% oxygen error | 2.3% with oxygen only, 2.8% with two gases | sim |
 | 0.6 vol% CO₂ error | 3.5% | sim |
+| Room oxygen 0.1 vol% lower than assumed | +2.6% at peak | sim |
 | 1% loss of expired gas before the meter | -1% | sim |
 | Flow and gas 50 ms out of step, breath-by-breath | about ±6% at peak | sim |
 | Meter gas temperature wrong by 5 °C | 1 to 2% | sim |
@@ -63,6 +66,8 @@ The arithmetic was ported and fed a synthetic ramp with saturated gas at 28 °C 
 | **As published, after using its own syringe menu** | **+29%** | **+31%** | **+38%** |
 | Syringe menu used and corrected, water ignored | +7% | +8% | +14% |
 | Syringe, density and water corrected, breaths volume-weighted | -1% | 0% | +3% |
+
+**The last row is not proof that four fixes make it accurate.** It is near zero partly by cancellation: with an instant oxygen cell in place of the assumed 6.5 s lag, the same corrected code reads 13 to 14% high, because it samples oxygen at the end of each breath.
 
 **Following the published calibration instructions makes the reading worse.** The error also grows with intensity, so it would exaggerate VO₂max and distort a threshold. Z1 and Z3 follow from the code. The size of Z2 depends on how wet the gas really is at the cell, and that has not been measured.
 

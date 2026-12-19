@@ -1,5 +1,7 @@
 # DIY VO₂ Max Tester
 
+> **The [whole-system review](docs/review/README.md) is the current advice.** It supersedes the recommendation below to keep Zanppa as the reference.
+
 Can a home-built instrument track changes in oxygen uptake on an indoor bike?
 
 **Keep [Zanppa](https://github.com/zanppa/VO2Max/blob/fd9d4d23c226db82083edc773c42148b402ae845/README.md) as the bench reference. Hold the parts order.** Its pressure sensor fits a documented manifold and the firmware is available. The open question is whether the oxygen sensor sees a representative sample of all the air leaving the mask.

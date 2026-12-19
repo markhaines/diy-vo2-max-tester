@@ -50,6 +50,7 @@ NOMINAL = dict(
     p_cell=(0, 0),         # hPa uncorrected pressure difference since calibration
     co2_bias=(0, 0),       # vol%
     rer=(0, 0),            # error in the assumed RER (oxygen-only designs)
+    fio2=(0, 0),           # vol%, unmeasured fall of room O2 by the end of the session
     sync=(0, 0),           # s, residual flow-gas misalignment (breath-by-breath)
 )
 HALF_NORMAL = {"leak", "backflow"}
@@ -133,6 +134,7 @@ class Rig:
             x = x * (1 - w_cal) / (1 - w_hat)
         depth = (ph.FIO2 - self.fo2) / (ph.FIO2 - 0.165)
         x = x + 0.01 * depth * (e["o2_span"] + e["o2_drift"] * t / t[-1])
+        x = x - 0.01 * e["fio2"] * t / t[-1]       # expired O2 falls with the room, the sum still assumes fresh air
         if e["o2_noise"]:
             noise = rng.standard_normal(len(t) // 100 + 1) * e["o2_noise"] * 0.01
             x = x + np.repeat(noise, 100)[: len(t)]
@@ -144,7 +146,7 @@ class Rig:
         """VO2 in L/min STPD for each window."""
         d, b = self.d, self.b
         n, fo2 = self.flow(e), self.o2(e, rng)
-        fco2 = self.fco2 + 0.01 * e["co2_bias"]
+        fco2 = self.fco2 + 0.01 * (e["co2_bias"] + 0.9 * e["fio2"] * b.t / b.t[-1])     # the room gains CO2 as it loses O2
         if d.fast_sync:
             s = int(round(e["sync"] / DT))
             fo2, fco2 = np.roll(fo2, s), np.roll(fco2, s)
@@ -157,8 +159,6 @@ class Rig:
                 avg = lambda x: (x[i:j] * n[i:j]).sum() * DT / vol
             else:
                 avg = lambda x: x[i:j].mean()
-                if d.chamber_l:
-                    avg = lambda x: (x[i:j] * b.n_exp[i:j]).sum() / b.n_exp[i:j].sum()
             fe, fc = avg(fo2), avg(fco2)
             if d.endpoint_corrected and d.chamber_l:
                 store = d.chamber_l * ph.stpd_factor(d.t_cell, P_AMB) + vol / (minutes * 60) * d.o2_tau

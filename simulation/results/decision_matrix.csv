@@ -1,11 +1,12 @@
 option,balanced,cheapest,best tracking,best absolute value,least effort,enjoys building,ranked first
-Zanppa as published,2.2,2.85,2.05,1.55,2.4,2.0,0.002
-"Zanppa, maths and water fixed",2.65,3.15,2.6,2.25,2.5,2.65,0.005
-A: lowest-cost chamber,3.35,3.45,3.55,3.2,3.05,3.5,0.1
-"B: inspired flow, chamber",3.6,3.35,3.8,3.95,3.0,3.95,0.226
-C: highest realistic DIY,3.65,3.15,4.05,4.05,3.05,4.05,0.224
+Zanppa as published,2.2,2.85,2.05,1.55,2.4,2.0,0.0
+"Zanppa, maths and water fixed",2.65,3.15,2.6,2.25,2.5,2.65,0.001
+A: lowest-cost chamber,3.35,3.45,3.55,3.2,3.05,3.5,0.058
+"B: inspired flow, chamber",3.6,3.35,3.8,3.95,3.0,3.95,0.161
+C: highest realistic DIY,3.65,3.15,4.05,4.05,3.05,4.05,0.163
 DIY breath-by-breath,2.35,2.2,2.5,2.4,2.1,2.5,0.0
-Calibre (new owner),2.95,3.25,2.85,2.35,3.5,2.6,0.035
-VO2 Master,3.05,2.6,3.15,2.95,3.6,2.8,0.037
-Used commercial cart,3.1,3.05,3.2,3.1,2.9,3.2,0.023
-Lab test twice a year,3.7,3.9,3.35,3.85,3.95,3.55,0.349
+Calibre (new owner),2.95,3.25,2.85,2.35,3.5,2.6,0.015
+VO2 Master,3.05,2.6,3.15,2.95,3.6,2.8,0.02
+Used commercial cart,3.1,3.05,3.2,3.1,2.9,3.2,0.012
+Lab test twice a year,3.5,3.75,3.25,3.5,3.8,3.35,0.094
+Lab once a year plus power meter,4.05,4.35,4.0,3.8,4.25,3.95,0.475

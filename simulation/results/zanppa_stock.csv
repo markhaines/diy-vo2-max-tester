@@ -17,6 +17,9 @@ False,volume-weight breaths,34.0,15.483,15.3971,17.4089,25.5393,26.383
 False,fix all four,22.0,5.6167,5.6017,6.755,9.5733,10.3135
 False,fix all four,28.0,5.6167,5.6017,6.755,9.5733,10.3135
 False,fix all four,34.0,5.6167,5.6017,6.755,9.5733,10.3135
+False,"fix all four, instant oxygen cell",22.0,21.7655,20.1568,20.4776,21.5494,22.2552
+False,"fix all four, instant oxygen cell",28.0,21.7655,20.1568,20.4776,21.5494,22.2552
+False,"fix all four, instant oxygen cell",34.0,21.7655,20.1568,20.4776,21.5494,22.2552
 True,as published,22.0,24.6409,24.5939,26.2655,31.6754,32.5632
 True,as published,28.0,28.7016,28.6319,30.5868,37.7113,38.6385
 True,as published,34.0,34.2059,34.1056,36.4443,45.8932,46.8738
@@ -35,3 +38,6 @@ True,volume-weight breaths,34.0,34.2072,34.1073,36.4453,45.8939,46.8745
 True,fix all four,22.0,-0.9206,-0.9347,0.1472,2.7911,3.4855
 True,fix all four,28.0,-0.9206,-0.9347,0.1472,2.7911,3.4855
 True,fix all four,34.0,-0.9206,-0.9347,0.1472,2.7911,3.4855
+True,"fix all four, instant oxygen cell",22.0,14.2286,12.7195,13.0204,14.0259,14.688
+True,"fix all four, instant oxygen cell",28.0,14.2286,12.7195,13.0204,14.0259,14.688
+True,"fix all four, instant oxygen cell",34.0,14.2286,12.7195,13.0204,14.0259,14.688

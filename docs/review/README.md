@@ -4,25 +4,28 @@
 
 ## Answer
 
-**Do not build Zanppa, or any published design, unchanged. Develop our own chamber-based analyser in gated stages, and approve only the first £135 bench experiment now.**
+**For a trustworthy VO₂max and a sense of progress, do not build. One lab test a year plus a power meter is cheaper, safer and more certain, and it leads the decision matrix.**
 
-**If all that is wanted is a reliable VO₂max and a sense of progress, do not build.** One or two lab tests a year (£30 to £244 each) with a power meter do that better for less.
+**Build only if frequent measurements of real VO₂ are wanted, or the building itself is.** Then do not build Zanppa, or any published design, unchanged. Develop our own chamber-based analyser in gated stages, and approve only the first bench experiment now, about £155.
 
-| | Lab, twice a year | **B: recommended build** | Zanppa as published |
+| | Lab once a year, plus power meter | **B: recommended if building** | Zanppa as published |
 |---|---|---|---|
-| Cost | £60 to £490 a year | **£1,172**, £388 of it the analyser | £120 to £150 |
-| Likely absolute error at peak | about 4% | 2.8% simulated, **plan for 5%** | 11 to 38% high, simulated |
-| Can it be proved at home? | Not needed | **Yes, with metered nitrogen** | No |
-| Measurements a year | 2 | As many as wanted | As many as wanted |
+| Cost | £30 to £244 a year | **£1,283**, £409 of it the analyser. About £2,100 over five years | £120 to £150 |
+| Likely absolute error at peak | 4 to 6%: [57 systems in service averaged 4.4%, research labs 6.4%](02-commercial-systems.md) | 3.0% simulated, **plan for 5% or more** | 11 to 38% high, simulated |
+| Can it be proved at home? | Not needed | **On the bench, with weighed nitrogen** | No |
+| What shows progress | Power | Average of several VO₂ tests | Nothing reliable |
 
-## Six findings behind it
+Two lab tests a year will not show normal training gains either. That is the power meter's job.
+
+## Seven findings behind it
 
 1. **No DIY project has published data that supports an accuracy claim.** Three informal lab comparisons disagree, from "nearly identical" to 20% high. Most projects copy one sketch and share its errors.
 2. **The published firmware has large, hidden errors.** Zanppa's syringe routine adds 19.5%. No audited design with this oxygen cell corrects for water vapour, worth 7 to 17% if the gas is saturated. Both make the rider look fitter.
-3. **A mixing chamber beats sensors on the mask for a fixed bike.** It makes slow, cheap, stable sensors usable and removes the timing problem.
-4. **Oxygen accuracy matters most, then flow. CO₂ can wait.** The DFRobot sensor is unsuitable: one step of its reading is 3 to 5% of VO₂.
-5. **Biology limits tracking more than the instrument does.** One test before and one after can show only a change of about 10%. Averaging three each side brings it to about 6%. Spending £2,500 in place of £600 gains under two points.
-6. **Calibrating the parts does not prove the whole.** 57 calibrated professional carts still averaged 4.4% error, the worst 21.8%.
+3. **A mixing chamber suits a fixed bike better than sensors on the mask, but not because it is less noisy.** With the same good sensors both repeat equally well. The mask version carries a bias of about ±4% whose sign depends on which gas sits in the tube, and it puts warm, wet gas on the cell.
+4. **Oxygen accuracy matters most, then flow. CO₂ can wait**, though it helps repeatability slightly. The DFRobot sensor is unsuitable: one step of its reading is 3 to 5% of VO₂.
+5. **The rider changes the room.** In a sealed 30 m³ room, oxygen falls enough by the peak to read about 5% high. Inlet air must be measured. No project reviewed here documents a correction for it.
+6. **Biology limits tracking more than the instrument does.** One test before and one after can show only a change of about 10%. Averaging three each side brings it to about 6%. Spending £2,600 in place of £630 gains under two points.
+7. **Calibrating the parts does not prove the whole.** 57 calibrated systems in service still averaged 4.4% error. The worst reading, 21.8%, was a VO2 Master wearable.
 
 ## Read next
 
@@ -44,4 +47,4 @@
 
 **Safety:** bench equipment only. No breathing circuit may be worn before an independent assessment, and maximal testing needs professional supervision.
 
-This review builds on pull requests [1](https://github.com/markhaines/diy-vo2-max-tester/pull/1) and [2](https://github.com/markhaines/diy-vo2-max-tester/pull/2), and corrects some of their conclusions in files 4 and 5.
+This review builds on pull requests [1](https://github.com/markhaines/diy-vo2-max-tester/pull/1) and [2](https://github.com/markhaines/diy-vo2-max-tester/pull/2), and corrects some of their conclusions in files 4 and 5. Two independent critical reviews of the draft changed the room-air finding, the mask comparison, the lab figures, the stage 0 method and the costs.

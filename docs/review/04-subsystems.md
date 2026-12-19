@@ -8,8 +8,8 @@ The module carries a [Winsen ME2-O2-Ф20 cell](https://dfimg.dfrobot.com/wiki/19
 
 | Choice | Response | Price | Verdict |
 |---|---|---|---|
-| **R-17 type medical or diving cell, 24-bit converter** | [under 6 s](https://www.teledyne-ai.com/en-us/Products_/Documents/Brochures/broc_r17med.pdf) for the MED version [maker] | [£73.20](https://www.narkedat90.com/sensors/analyser-cells.html) seen | **First choice** |
-| AO2 CiTiceL | [under 5 s](https://dfimg.dfrobot.com/nobody/wiki/c5b6e77ef61f18172ffda4a2e4ebec19.pdf) [maker] | £48.75 excerpt | Cheapest credible. Confirm it is genuine |
+| R-17S1 diving cell, 24-bit converter | [under 6 s](https://www.teledyne-ai.com/en-us/Products_/Documents/Brochures/broc_r17med.pdf) for the related MED version [maker] | [£73.20](https://www.narkedat90.com/sensors/analyser-cells.html) seen | Second choice. No pressure range published |
+| **AO2 CiTiceL, 24-bit converter** | [under 5 s](https://dfimg.dfrobot.com/nobody/wiki/c5b6e77ef61f18172ffda4a2e4ebec19.pdf) [maker] | £48.75 excerpt | **First to test.** Rated 0.5 to 2.0 bar and tested against 16% CO₂ [maker]. Confirm it is genuine. Full settling takes up to 40 s |
 | [LOX-02-F](https://sstsensing.com/wp-content/uploads/2025/06/DS0145rev4_LOX-02-F.pdf), optical, flow-through | under 10 s [maker] | about $117 excerpt | Good independent second sensor |
 | [FDO2](https://www.pyroscience.com/en/downloads/legacy?file=files%2Fwebsite_data%2FDownloads%2FManuals%2FMeters%2FDatasheet_FDO2.pdf&cid=24471) | under 2 s | $600 excerpt | ±0.5 vol% is too coarse for the price |
 | [Paracube Sprint](https://cdck-file-uploads-europe1.s3.dualstack.eu-west-1.amazonaws.com/arduino/original/4X/7/6/8/7687ef48cf944fd42076ac943736cae3a95aee91.pdf), paramagnetic | 0.25 s | no price found | Breath-by-breath only |

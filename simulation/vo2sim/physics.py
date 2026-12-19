@@ -55,6 +55,17 @@ def energy_kcal_min(vo2, vco2):
     return 3.941 * vo2 + 1.106 * vco2
 
 
+def room_o2_fall(vo2, dt, room_m3, air_changes_h):
+    """Fall of O2 in a well-mixed room, vol%, at each step. vo2 in L STPD/min every dt seconds."""
+    litres = room_m3 * 1000 * stpd_factor(20, 1005, 0.5)
+    keep = np.exp(-air_changes_h * dt / 3600)
+    fall, out = 0.0, []
+    for v in vo2:
+        fall = fall * keep + 100 * v * dt / 60 / litres
+        out.append(fall)
+    return np.array(out)
+
+
 def n2_dilution_vo2(q_n2, air=None, rer=None):
     """Reading expected from a perfect analyser when pure N2 (STPD) is bled into room air before the chamber.
 

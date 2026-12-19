@@ -15,7 +15,8 @@ OPTIONS = {
     "Calibre (new owner)":            [2, 2, 4, 1, 4, 5, 5],
     "VO2 Master":                     [3, 3, 1, 2, 4, 5, 5],
     "Used commercial cart":           [3, 3, 3, 3, 4, 4, 2],
-    "Lab test twice a year":          [4, 3, 4, 4, 5, 1, 5],
+    "Lab test twice a year":          [3, 3, 4, 4, 5, 1, 5],
+    "Lab once a year plus power meter": [3, 4, 5, 4, 5, 3, 5],
 }
 WEIGHTS = {     # same order as CRITERIA
     "balanced":            [20, 20, 15, 15, 10, 10, 10],

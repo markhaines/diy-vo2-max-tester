@@ -1,29 +1,33 @@
-design,window,true_l_min,bias_pct,abs_p2.5_pct,abs_p97.5_pct,rmse_pct,rmse_l_min,rmse_ml_kg_min_at_80kg,session_sd_pct,instrument_mdc95_pct
-"Compact on the mask, corrected maths",steady_40,1.4169,4.9315,-8.2338,17.8225,8.2323,0.1166,1.458,3.6501,10.1176
-"Compact on the mask, corrected maths",steady_55,1.9742,5.0858,-8.0379,17.0772,8.2234,0.1623,2.0293,3.5843,9.9352
-"Compact on the mask, corrected maths",steady_70,2.5264,5.1184,-8.0608,17.4799,8.2838,0.2093,2.6161,3.6983,10.251
-"Compact on the mask, corrected maths",peak_60,3.6077,4.5815,-9.2659,18.0449,8.2549,0.2978,3.7227,4.149,11.5003
-"A: expired flow, chamber, O2 only",steady_40,1.4169,-1.3323,-9.0038,6.5764,4.1695,0.0591,0.7385,2.2917,6.3523
-"A: expired flow, chamber, O2 only",steady_55,1.9742,-0.4965,-7.9637,6.9693,3.8294,0.0756,0.945,2.2446,6.2218
-"A: expired flow, chamber, O2 only",steady_70,2.5264,-0.0963,-7.4166,7.0753,3.7611,0.095,1.1878,2.2517,6.2414
-"A: expired flow, chamber, O2 only",peak_60,3.6077,0.2792,-7.2194,7.7278,3.8128,0.1376,1.7195,2.2966,6.3657
-"B without CO2: inspired flow, spanned O2",steady_40,1.4169,-1.0005,-6.5353,4.1289,2.9089,0.0412,0.5152,1.8205,5.0463
-"B without CO2: inspired flow, spanned O2",steady_55,1.9742,-0.3636,-5.6421,4.6411,2.6254,0.0518,0.6479,1.7852,4.9484
-"B without CO2: inspired flow, spanned O2",steady_70,2.5264,-0.0505,-5.0866,5.0685,2.6081,0.0659,0.8237,1.8024,4.996
-"B without CO2: inspired flow, spanned O2",peak_60,3.6077,0.2859,-5.042,5.9025,2.8161,0.1016,1.2699,1.9075,5.2872
-B with thermal-conductivity CO2,steady_40,1.4169,-1.1293,-5.7561,3.4158,2.6278,0.0372,0.4654,1.4212,3.9392
-B with thermal-conductivity CO2,steady_55,1.9742,-0.4912,-4.8238,3.9293,2.3068,0.0455,0.5693,1.3981,3.8755
-B with thermal-conductivity CO2,steady_70,2.5264,-0.1797,-4.6473,4.259,2.3083,0.0583,0.729,1.4437,4.0017
-B with thermal-conductivity CO2,peak_60,3.6077,0.157,-4.8697,5.5071,2.7424,0.0989,1.2367,1.7067,4.7309
-"B: inspired flow, spanned O2 and NDIR CO2",steady_40,1.4169,-1.1391,-5.5556,3.0497,2.4781,0.0351,0.4389,1.3206,3.6604
-"B: inspired flow, spanned O2 and NDIR CO2",steady_55,1.9742,-0.5009,-4.6797,3.3915,2.1314,0.0421,0.526,1.2952,3.5902
-"B: inspired flow, spanned O2 and NDIR CO2",steady_70,2.5264,-0.19,-4.4287,3.7499,2.1089,0.0533,0.666,1.3309,3.689
-"B: inspired flow, spanned O2 and NDIR CO2",peak_60,3.6077,0.1426,-4.5653,4.8189,2.4203,0.0873,1.0915,1.5106,4.1873
-"C: B plus dried sample, certified gases",steady_40,1.4169,-0.7702,-3.7108,2.049,1.6181,0.0229,0.2866,0.9653,2.6756
-"C: B plus dried sample, certified gases",steady_55,1.9742,-0.1136,-2.8992,2.4963,1.3716,0.0271,0.3385,0.8938,2.4776
-"C: B plus dried sample, certified gases",steady_70,2.5264,0.2036,-2.6971,2.8519,1.3974,0.0353,0.4413,0.9019,2.5
-"C: B plus dried sample, certified gases",peak_60,3.6077,0.5432,-2.7325,3.562,1.6329,0.0589,0.7364,1.0255,2.8426
-"DIY breath-by-breath, fast two-gas",steady_40,1.4169,-2.3067,-10.3797,5.844,4.7274,0.067,0.8373,3.4775,9.639
-"DIY breath-by-breath, fast two-gas",steady_55,1.9742,-1.6102,-9.3711,6.4838,4.3403,0.0857,1.0711,3.4718,9.6233
-"DIY breath-by-breath, fast two-gas",steady_70,2.5264,-1.2697,-9.3091,7.0706,4.4238,0.1118,1.3971,3.697,10.2475
-"DIY breath-by-breath, fast two-gas",peak_60,3.6077,-0.9881,-9.8002,8.2981,4.7851,0.1726,2.1579,4.0922,11.3431
+design,window,true_l_min,bias_pct,sd_pct,abs_p2.5_pct,abs_p97.5_pct,rmse_pct,rmse_l_min,rmse_ml_kg_min_at_80kg,session_sd_pct,instrument_mdc95_pct
+"Compact on the mask, corrected maths",steady_40,1.4169,4.3014,6.8136,-8.6443,17.9188,8.0578,0.1142,1.4271,3.8832,10.7636
+"Compact on the mask, corrected maths",steady_55,1.9742,4.4471,6.7288,-8.6746,17.7785,8.0656,0.1592,1.9904,3.8619,10.7048
+"Compact on the mask, corrected maths",steady_70,2.5264,4.4843,6.797,-8.9326,17.8446,8.143,0.2057,2.5716,4.0055,11.1026
+"Compact on the mask, corrected maths",peak_60,3.6077,3.9433,7.1943,-10.1525,18.5885,8.2041,0.296,3.6998,4.5287,12.553
+"On the mask, with design A's cell and climate sensing",steady_40,1.4169,6.9563,4.4425,-1.8779,15.9799,8.2539,0.1169,1.4619,2.5925,7.1861
+"On the mask, with design A's cell and climate sensing",steady_55,1.9742,5.8158,4.2686,-2.5046,14.4071,7.2142,0.1424,1.7803,2.5612,7.0993
+"On the mask, with design A's cell and climate sensing",steady_70,2.5264,5.2623,4.2241,-2.9203,13.7723,6.7479,0.1705,2.131,2.5751,7.1379
+"On the mask, with design A's cell and climate sensing",peak_60,3.6077,4.2068,4.2688,-4.0625,12.8359,5.9933,0.2162,2.7028,2.6277,7.2836
+"A: expired flow, chamber, O2 only",steady_40,1.4169,-1.7011,4.054,-9.5839,6.3366,4.3964,0.0623,0.7787,2.3607,6.5436
+"A: expired flow, chamber, O2 only",steady_55,1.9742,-0.8726,3.9256,-8.5969,6.9469,4.0214,0.0794,0.9924,2.3234,6.44
+"A: expired flow, chamber, O2 only",steady_70,2.5264,-0.4787,3.905,-8.0916,7.4524,3.9343,0.0994,1.2425,2.3475,6.507
+"A: expired flow, chamber, O2 only",peak_60,3.6077,-0.1013,3.9903,-7.9292,8.0664,3.9916,0.144,1.8001,2.4334,6.7449
+"B without CO2: inspired flow, spanned O2",steady_40,1.4169,-1.203,2.8304,-6.8114,4.4161,3.0755,0.0436,0.5447,1.8734,5.1927
+"B without CO2: inspired flow, spanned O2",steady_55,1.9742,-0.5708,2.7199,-6.0367,4.8351,2.7791,0.0549,0.6858,1.8475,5.121
+"B without CO2: inspired flow, spanned O2",steady_70,2.5264,-0.2672,2.7393,-5.4145,5.0275,2.7523,0.0695,0.8692,1.8822,5.2171
+"B without CO2: inspired flow, spanned O2",peak_60,3.6077,0.0549,2.9712,-5.5481,5.9468,2.9717,0.1072,1.3401,2.0356,5.6424
+B with thermal-conductivity CO2,steady_40,1.4169,-1.2114,2.4125,-6.0407,3.4357,2.6995,0.0382,0.4781,1.4929,4.1381
+B with thermal-conductivity CO2,steady_55,1.9742,-0.5801,2.3101,-5.1204,3.7908,2.3818,0.047,0.5878,1.4887,4.1264
+B with thermal-conductivity CO2,steady_70,2.5264,-0.2798,2.3634,-5.0016,4.1876,2.3799,0.0601,0.7516,1.5632,4.3329
+B with thermal-conductivity CO2,peak_60,3.6077,0.0236,2.8048,-5.6982,5.4196,2.8049,0.1012,1.2649,1.9006,5.2682
+"B: inspired flow, spanned O2 and NDIR CO2",steady_40,1.4169,-1.1906,2.2721,-5.8206,3.0978,2.5651,0.0363,0.4543,1.3899,3.8525
+"B: inspired flow, spanned O2 and NDIR CO2",steady_55,1.9742,-0.5593,2.1603,-4.8809,3.641,2.2315,0.0441,0.5507,1.3847,3.8381
+"B: inspired flow, spanned O2 and NDIR CO2",steady_70,2.5264,-0.2577,2.196,-4.5979,3.8432,2.2111,0.0559,0.6983,1.4496,4.018
+"B: inspired flow, spanned O2 and NDIR CO2",peak_60,3.6077,0.0547,2.5316,-4.9414,4.7896,2.5322,0.0914,1.142,1.7132,4.7488
+"C: B plus dried sample, certified gases",steady_40,1.4169,-0.793,1.4468,-3.7113,2.0249,1.6499,0.0234,0.2922,0.9948,2.7576
+"C: B plus dried sample, certified gases",steady_55,1.9742,-0.1453,1.4159,-2.9253,2.6121,1.4233,0.0281,0.3512,0.946,2.6221
+"C: B plus dried sample, certified gases",steady_70,2.5264,0.1612,1.4496,-2.6792,2.9961,1.4585,0.0368,0.4606,0.9847,2.7295
+"C: B plus dried sample, certified gases",peak_60,3.6077,0.4796,1.6632,-2.8002,3.6748,1.731,0.0624,0.7806,1.2057,3.3419
+"DIY breath-by-breath, fast two-gas",steady_40,1.4169,-2.1668,4.4463,-10.85,6.731,4.9462,0.0701,0.876,3.4738,9.6288
+"DIY breath-by-breath, fast two-gas",steady_55,1.9742,-1.4657,4.3498,-9.6576,7.1712,4.5901,0.0906,1.1327,3.4903,9.6747
+"DIY breath-by-breath, fast two-gas",steady_70,2.5264,-1.1051,4.5663,-9.6791,7.6842,4.6982,0.1187,1.4837,3.7266,10.3295
+"DIY breath-by-breath, fast two-gas",peak_60,3.6077,-0.8097,5.0118,-10.1619,8.5185,5.0768,0.1832,2.2895,4.1485,11.4991
