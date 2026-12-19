@@ -2,6 +2,8 @@
 
 **All testing in this plan uses non-human bench equipment. Nobody breathes through any part of it until an independent person competent in breathing circuits has assessed it. Any later maximal test takes place under appropriate professional supervision.**
 
+**The [adopted £200 build](../build-plan.md#staged-tests-all-without-a-person) replaces the stage 0 to 4 methods with cheaper ones.** The stage 5 limits, the independent assessment and the failure modes here still apply. It uses a strapped mask, so the "spit out" control below does not work and quick release must be assessed.
+
 ## How accurate is accurate enough?
 
 | Evidence of day-to-day variation in one person | Size |

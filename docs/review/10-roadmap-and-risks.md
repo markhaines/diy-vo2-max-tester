@@ -1,5 +1,7 @@
 # 10. Roadmap, risks and open decisions
 
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: its staged tests replace the £180 experiment and the roadmap. The risk register still applies.
+
 ## The cheapest useful experiment
 
 **Question: can an affordable galvanic cell hold ±0.05 vol% in warm, humid gas?** Oxygen is the largest controllable error and the least proven part. If the answer is no, no chamber, valve or software can rescue the design.

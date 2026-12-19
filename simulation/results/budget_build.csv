@@ -1,0 +1,29 @@
+design,window,bias_pct,rmse_pct,session_sd_pct,mdc95_with_3pct_biology
+"Adopted: 5 L box, AO2, humidity corrected",steady_40,-1.9323,5.1269,2.5625,10.9362
+"Adopted: 5 L box, AO2, humidity corrected",steady_55,-1.1213,4.7815,2.5577,10.9275
+"Adopted: 5 L box, AO2, humidity corrected",steady_70,-0.7425,4.7002,2.6124,11.0265
+"Adopted: 5 L box, AO2, humidity corrected",peak_60,-0.3818,4.7655,2.7593,11.2981
+"Adopted, same fixed power each time",steady_40,-1.9406,4.8586,1.942,9.9058
+"Adopted, same fixed power each time",steady_55,-1.1292,4.4929,1.9367,9.8978
+"Adopted, same fixed power each time",steady_70,-0.75,4.4102,2.0141,10.0159
+"Adopted, same fixed power each time",peak_60,-0.3879,4.5028,2.2473,10.3899
+"Same box, no humidity correction",steady_40,3.9496,6.2917,2.6736,11.1386
+"Same box, no humidity correction",steady_55,4.6804,6.6899,2.6617,11.1166
+"Same box, no humidity correction",steady_70,5.3681,7.1826,2.7168,11.2187
+"Same box, no humidity correction",peak_60,7.8202,9.2336,2.8791,11.5254
+"Same box, SEN0322",steady_40,-2.138,6.9954,3.3816,12.5304
+"Same box, SEN0322",steady_55,-1.3256,6.785,3.478,12.7314
+"Same box, SEN0322",steady_70,-0.9617,6.7686,3.6529,13.1023
+"Same box, SEN0322",peak_60,-0.5977,6.9709,4.0724,14.0204
+"On the mask, SEN0322, humidity corrected",steady_40,3.8687,8.3307,3.9561,13.7622
+"On the mask, SEN0322, humidity corrected",steady_55,3.9984,8.3085,3.9638,13.7791
+"On the mask, SEN0322, humidity corrected",steady_70,4.0221,8.3653,4.1243,14.1365
+"On the mask, SEN0322, humidity corrected",peak_60,3.4895,8.4306,4.6521,15.3436
+"On the mask, SEN0322, no correction, gas at 33 degC",steady_40,15.6156,17.3055,3.9455,13.7388
+"On the mask, SEN0322, no correction, gas at 33 degC",steady_55,15.7249,17.3471,3.9272,13.6984
+"On the mask, SEN0322, no correction, gas at 33 degC",steady_70,16.447,18.0136,4.0766,14.0298
+"On the mask, SEN0322, no correction, gas at 33 degC",peak_60,20.3326,21.7047,4.4818,14.9492
+"On the mask, AO2, humidity corrected",steady_40,6.5735,8.3682,2.7806,11.3381
+"On the mask, AO2, humidity corrected",steady_55,5.417,7.3798,2.7725,11.3229
+"On the mask, AO2, humidity corrected",steady_70,4.8525,6.9461,2.8152,11.4035
+"On the mask, AO2, humidity corrected",peak_60,3.8004,6.2876,2.9222,11.6086

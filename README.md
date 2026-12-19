@@ -1,19 +1,54 @@
-# DIY VO₂ Max Tester
+# VO2MAX 3000
 
-> **The [whole-system review](docs/review/README.md) is the current advice.** For a VO₂max number and progress, use a yearly lab test and a power meter. If building, do not build Zanppa unchanged: start with one bench test of the oxygen cell. This replaces the recommendation below.
+**A home-built, 3D printed oxygen-uptake trend meter for an indoor bike, planned at £197.52 in parts against a hard £200 limit.**
 
-Can a home-built instrument track changes in oxygen uptake on an indoor bike?
+The rider wears a valved mask. A hose carries the exhaled air to a 5 litre box beside the bike, where it is mixed and measured. A computer does the maths.
 
-**Keep [Zanppa](https://github.com/zanppa/VO2Max/blob/fd9d4d23c226db82083edc773c42148b402ae845/README.md) as the bench reference. Hold the parts order.** Its pressure sensor fits a documented manifold and the firmware is available. The open question is whether the oxygen sensor sees a representative sample of all the air leaving the mask.
+> **Status, 19 December 2026: design adopted, nothing bought, printed or tested.** Accuracy figures are predictions. No dimensioned drawings exist yet. **Nobody should breathe through it until an independent person has assessed the breathing circuit.**
 
-[Design review](docs/design-review.md) · [Mask fit and UK parts](docs/parts-and-fit.md) · [Original video and sourcing notes](https://github.com/markhaines/diy-vo2-max-tester/blob/45970792cbf3b1eac05b49e57e4160cdef1b4ce1/README.md)
+**[Read the build plan](docs/build-plan.md)**: parts and prices, what to print, staged tests and limits.
 
-## Before Buying Anything
+```mermaid
+flowchart LR
+    M["Mask, tee and<br/>two one-way valves"] -->|32 mm hose| B["5 L box<br/>baffles, fan, drain"]
+    B --> S["Warmed pocket<br/>oxygen, humidity, pressure"]
+    B --> V["Printed Venturi<br/>flow and gas temperature"]
+    V --> X["Back to a<br/>ventilated room"]
+    S --> P["Pico 2"]
+    V --> P
+    P -->|USB| C["Computer<br/>logs and calculates"]
+```
 
-1. Check access to calibrated flow equipment, reference gases and an independent assessment of the breathing circuit. The three sensors alone cost about £87 including UK VAT.
-2. Reproduce the firmware build. Test the calculation with unequal breaths and missing samples. The [worked example](docs/design-review.md#two-calculations-need-checking-before-any-order) gives two different answers for the same four litres.
-3. Resolve the mask interface. The [3M HF-300 filter thread](docs/parts-and-fit.md#why-the-3m-hf-300-does-not-fit-the-plan) carries incoming air. The meter needs exhaled air.
+## Why this design
 
-## Project Status
+| Choice | Reason |
+|---|---|
+| **Box beside the bike** | Evens out single breaths, keeps weight off the face, lets wet gas cool before the sensors |
+| **AO2 oxygen cell** | Predicted to repeat better than the SEN0322, and its raw voltage can be checked |
+| **Humidity corrected in software** | Cuts predicted error at 70% effort from 7.2% to 4.7%. It does not fix lag, drift, flow error or leaks |
+| **Printed Venturi and fittings** | The build is part of the goal. Valves and mask are bought |
+| **One mask size** | Keeps the plan under £200. The rider's size and the valve bores are still unknown |
 
-Research only, reviewed 19 December 2026. No hardware has been validated here. Keep prototypes off the face. The [Matluck v0.8 mock-up](https://github.com/matluck/VO2Max_v2/blob/6cd449090b0bedcc29ae1ede677e926686eb643c/models/prototypes/v0.8/README.md) deliberately blocks the airway. Use a supervised exercise lab for a maximal test.
+## What to expect
+
+| It should | It will not |
+|---|---|
+| Show changes of about 11% between two single tests, or 6% between averages of three [predicted] | Show the small gains of one training block |
+| Estimate VO₂ at steady, repeatable power. Plan for ±10% until tested | Give a trustworthy VO₂max, or measure CO₂ or RER |
+| Prove the oxygen cell, flow and maths on a bench | Prove itself safe to wear |
+
+**For a trustworthy VO₂max, book a supervised lab test.** That advice has not changed.
+
+## Next step
+
+Test the oxygen cell on the bench, about £113 of parts that all go into the final build. Buy nothing else until it passes. [Test and pass marks](docs/build-plan.md#1-oxygen-cell-about-113).
+
+## Background
+
+| Document | Status |
+|---|---|
+| [Build plan](docs/build-plan.md) | **Current** |
+| [Whole-system review](docs/review/README.md) | Research behind the plan. Its £1,403 design B and £180 first experiment are superseded |
+| [Simulation](simulation/README.md) | Code for every predicted figure |
+| [Design review](docs/design-review.md), [mask fit and UK parts](docs/parts-and-fit.md) | Earlier notes. Their Zanppa recommendation is superseded |
+| [Original video and sourcing notes](https://github.com/markhaines/diy-vo2-max-tester/blob/45970792cbf3b1eac05b49e57e4160cdef1b4ce1/README.md) | Starting point |

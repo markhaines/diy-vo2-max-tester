@@ -1,5 +1,7 @@
 # Whole-system review
 
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: a £197.52 box-based trend meter with one mask size. The research below stands. Its recommendation, design B and £180 first experiment do not. A supervised lab test is still the route to a trustworthy VO₂max.
+
 **Should a home-built VO₂ analyser be made for indoor cycling, and if so which one?** Research completed 19 December 2026. Nothing was bought, built or tested on a person.
 
 ## Answer
@@ -28,6 +30,8 @@ Two lab tests a year will not show normal training gains either. That is the pow
 7. **Calibrating the parts does not prove the whole.** 57 calibrated systems in service still averaged 4.4% error. The worst reading, 21.8%, was a VO2 Master wearable.
 
 ## Read next
+
+**Start with the [adopted build plan](../build-plan.md).** The files below are its background.
 
 | File | Content |
 |---|---|

@@ -7,4 +7,5 @@ uv run pytest
 uv run python fit_reference_curves.py   # optional, downloads public data to data/raw (not redistributed)
 uv run python run.py                    # about three minutes
 uv run python decision.py
+uv run python budget.py                 # the adopted build, about a minute
 ```

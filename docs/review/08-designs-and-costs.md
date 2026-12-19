@@ -1,5 +1,7 @@
 # 8. Three designs, costed
 
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: it cuts design A down to a £200 limit. The three designs here were not adopted.
+
 Prices include VAT, read on 19 December 2026, delivery excluded. **S** seen on the page. **X** seen only as a search extract. **E** estimate. Nothing has been bought. The drawings are in [file 3](03-architectures.md).
 
 | Part | A: lowest credible | B: best balance | C: highest realistic |

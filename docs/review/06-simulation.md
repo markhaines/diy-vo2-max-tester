@@ -10,6 +10,7 @@ uv run pytest                          # 14 tests, seconds
 uv run python fit_reference_curves.py  # optional: downloads and fits the public data
 uv run python run.py                   # about three minutes, writes results/
 uv run python decision.py
+uv run python budget.py                # the adopted build, see docs/build-plan.md
 ```
 
 Seeds are fixed. Code: [simulation](../../simulation). Results: [simulation/results](../../simulation/results).

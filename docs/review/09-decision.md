@@ -1,5 +1,7 @@
 # 9. Decision
 
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: the owner wants the build itself, within £200. The matrix and the evidence against building still apply.
+
 ## Recommendation
 
 **If the aim is a trustworthy VO₂max and a sense of progress, do not build.** One lab test a year gives the absolute number, to about 4 to 6%. The power meter shows progress. Together they are cheaper than design B, safer and more certain, and they lead the matrix below.

@@ -1,3 +1,5 @@
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](build-plan.md)**: it uses one size of the Sporting Edge mask. This page is kept as background.
+
 # Mask Fit and UK Parts
 
 **Hold the mask order.** An airtight seal on the face and a way to collect expired gas are separate requirements. A correctly sized industrial respirator can still send the air past the measuring device.
