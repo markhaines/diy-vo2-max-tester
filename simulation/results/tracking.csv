@@ -1,0 +1,22 @@
+design,biology_cv_pct,instrument_session_sd_pct,total_sd_pct,mdc95_pct_1_tests_each_side,mdc95_pct_3_tests_each_side
+"Compact on the mask, corrected maths",1.5,4.149,4.4118,12.2289,7.0603
+"Compact on the mask, corrected maths",3.0,4.149,5.12,14.1918,8.1936
+"Compact on the mask, corrected maths",5.0,4.149,6.4972,18.0094,10.3977
+"A: expired flow, chamber, O2 only",1.5,2.2966,2.743,7.6033,4.3898
+"A: expired flow, chamber, O2 only",3.0,2.2966,3.7781,10.4724,6.0462
+"A: expired flow, chamber, O2 only",5.0,2.2966,5.5022,15.2513,8.8054
+"B without CO2: inspired flow, spanned O2",1.5,1.9075,2.4266,6.7262,3.8834
+"B without CO2: inspired flow, spanned O2",3.0,1.9075,3.5551,9.8541,5.6893
+"B without CO2: inspired flow, spanned O2",5.0,1.9075,5.3515,14.8336,8.5642
+B with thermal-conductivity CO2,1.5,1.7067,2.2722,6.2983,3.6363
+B with thermal-conductivity CO2,3.0,1.7067,3.4515,9.5671,5.5236
+B with thermal-conductivity CO2,5.0,1.7067,5.2833,14.6445,8.455
+"B: inspired flow, spanned O2 and NDIR CO2",1.5,1.5106,2.1289,5.9009,3.4069
+"B: inspired flow, spanned O2 and NDIR CO2",3.0,1.5106,3.3589,9.3103,5.3753
+"B: inspired flow, spanned O2 and NDIR CO2",5.0,1.5106,5.2232,14.478,8.3589
+"C: B plus dried sample, certified gases",1.5,1.0255,1.8171,5.0366,2.9079
+"C: B plus dried sample, certified gases",3.0,1.0255,3.1704,8.788,5.0738
+"C: B plus dried sample, certified gases",5.0,1.0255,5.1041,14.1478,8.1682
+"DIY breath-by-breath, fast two-gas",1.5,4.0922,4.3585,12.0811,6.975
+"DIY breath-by-breath, fast two-gas",3.0,4.0922,5.0741,14.0647,8.1202
+"DIY breath-by-breath, fast two-gas",5.0,4.0922,6.4611,17.9094,10.34

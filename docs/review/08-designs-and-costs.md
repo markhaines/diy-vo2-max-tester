@@ -1,0 +1,60 @@
+# 8. Three designs, costed
+
+Prices include VAT, read on 19 December 2026, delivery excluded. **S** seen on the page. **X** seen only as a search extract. **E** estimate. Nothing has been bought. The drawings are in [file 3](03-architectures.md).
+
+| Part | A: lowest credible | B: best balance | C: highest realistic |
+|---|---|---|---|
+| Oxygen cell | [AO2 CiTiceL](https://dfimg.dfrobot.com/nobody/wiki/c5b6e77ef61f18172ffda4a2e4ebec19.pdf) £48.75 X | [R-17 type](https://www.narkedat90.com/sensors/analyser-cells.html) £73.20 S | R-17 type £73.20 S |
+| Second oxygen sensor | | | [LOX-02-F](https://sstsensing.com/wp-content/uploads/2025/06/DS0145rev4_LOX-02-F.pdf) £115 E |
+| 24-bit converter | [NAU7802](https://thepihut.com/products/adafruit-nau7802-24-bit-adc-stemma-qt-qwiic) £5.60 S | £5.60 S | £5.60 S |
+| Pressure sensor for flow | [SDP810-500Pa](https://uk.farnell.com/sensirion/sdp810-500pa/pressure-sensor-diff-500pa-digital/dp/2886666) £32.92 X | £32.92 X | two, £65.84 X |
+| [BME280](https://thepihut.com/products/adafruit-bme280-i2c-or-spi-temperature-humidity-pressure-sensor), £14 each | two, £28.00 S | three, £42.00 S | three, £42.00 S |
+| [Pico 2 W](https://thepihut.com/products/raspberry-pi-pico-2-w) | £6.70 S | £6.70 S | £6.70 S |
+| Sample pump | £15 E | £40 E | £100 E |
+| Chamber, fan, heater, trap, filament | £40 E | £60 E | £60 E |
+| [Nafion tube](https://www.fluidcontrols.co.uk/products/nafion-tubing/), 1 m | | | £98.68 S |
+| [Mouthpiece](https://www.cranlea.co.uk/product/hans-rudolph-mouthpiece/) | £16.80 S | £16.80 S | £16.80 S |
+| Nose clip | £1.80 S | £18.00 S | £18.00 S |
+| Valves | [tee and two valves](https://www.trainingwithaltitude.co.uk/category/spares-and-attachments) £13.37 S | two tees, four valves £26.74 S | [Hans Rudolph 2700](https://www.cranlea.co.uk/product/hans-rudolph-nrb-valve/) £468.00 S |
+| [35 mm tube](https://www.cranlea.co.uk/product/breathing-tube-eva-35mm/) | £36.00 S | £36.00 S | £36.00 S |
+| Power, case, wiring | £20 E | £30 E | £30 E |
+| **Analyser** | **£265** | **£388** | **£1,136** |
+| 3 L syringe | £334.80 X | £334.80 X | £334.80 X |
+| Nitrogen, regulator, flow meter | | £200 E | £200 E |
+| [Certified gas](https://www.cranlea.co.uk/product/calibration-gas/) | | £249.60 S | £249.60 S, regulator £50 E |
+| [SprintIR-W CO₂](https://www.digikey.co.uk/en/products/detail/gas-sensing-solutions-ltd/SPRINTIR-WF-20/9952881) | | optional, £245.88 S | £245.88 S |
+| Douglas bag, gas meter | | | £184.80 S, £142.00 S |
+| **Total** | **£600** | **£1,172, or £1,418 with CO₂** | **£2,543** |
+
+If B's cheap valves fail the stage 5 test, the Hans Rudolph valve adds £441. A borrowed syringe saves £335 on any design. C has no price for an optional laboratory metabolic simulator session, which no supplier advertises.
+
+| | A | B | C |
+|---|---|---|---|
+| Predicted peak error, RMS [sim] | 3.8% | 2.8%, or 2.4% with CO₂ | 1.6% |
+| **Error to plan for until proved** [judgement] | 5 to 10% | 5% | 3 to 5% |
+| Smallest change seen, one test each side | 10.5% | 9.9%, or 9.3% | 8.8% |
+| Can prove itself without a person | Flow only | **Yes** | Yes, two ways |
+| Evidence behind it | Fitmate is oxygen-only with a galvanic cell and [matched Douglas bags](https://pubmed.ncbi.nlm.nih.gov/17365953) below maximum | Plus [COBRA](https://pmc.ncbi.nlm.nih.gov/articles/PMC10007297/), low-cost sensors on mixed gas | Plus standard laboratory practice |
+| Mechanical needs | Printed Venturi, sealed box | Same, plus heated sensor block | Same, plus dryer plumbing |
+| Electronic needs | I²C, one analogue cell | Same, plus heater control | Same, two flow channels |
+| Build and test effort [judgement] | 40 to 60 hours | 80 to 120 hours | 150 hours or more |
+| Main risk | Cannot show its absolute error | Safety of inhaling through a printed meter | Cost and complexity with little gain in tracking |
+| Upgrade path | Becomes B: move the meter, add nitrogen | Add CO₂, dryer, better valve | None worthwhile |
+
+Yearly consumables: one oxygen cell every one to two years (£49 to £73), mouthpieces and tube (about £50), nitrogen (£42 a refill), certified gas when it expires.
+
+## Against the alternatives
+
+| | First cost | Five years | Result |
+|---|---|---|---|
+| **Power meter and heart rate, already owned** | £0 | £0 | Best sign of improvement. VO₂ only estimated, to about 7 to 9% |
+| **Lab test twice a year** | £30 to £244 a visit | **£300 to £2,440** | Trusted number, ten data points |
+| Zanppa as proposed | £120 to £150 | about £300 | 11 to 38% high [sim]. No way to find out |
+| Zanppa rebuilt with correct maths and water | about £180 | about £350 | About 8% RMS, too noisy to track |
+| A | £600 | about £850 | Tracking, no proof of absolute value |
+| **B without CO₂** | **£1,172** | **about £1,600** | Frequent tests and a proved error |
+| C | £2,543 | about £3,200 | Small further gain |
+| Calibre | about £715 | £715 to £1,430 | Closed. Accuracy disputed |
+| VO2 Master | £5,950 or more | £8,000 or more | Closed, oxygen only |
+
+Five-year figures are estimates from the prices above. Hours are not costed. At Teesside's £40, design B costs the same as 29 combined tests.

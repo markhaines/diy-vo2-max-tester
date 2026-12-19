@@ -1,0 +1,37 @@
+syringe_menu_used,variant,gas_temp_at_cell_c,steady_40_err_pct,steady_55_err_pct,steady_70_err_pct,peak_60_err_pct,displayed_vo2max_err_pct
+False,as published,22.0,7.2514,7.211,8.6494,13.3045,14.0684
+False,as published,28.0,10.7455,10.6856,12.3677,18.4983,19.2961
+False,as published,34.0,15.4819,15.3956,17.408,25.5386,26.3824
+False,fix density,22.0,10.2756,10.2341,11.713,16.4994,17.2849
+False,fix density,28.0,13.8683,13.8067,15.5362,21.8396,22.66
+False,fix density,34.0,18.7383,18.6494,20.7186,29.0785,29.9461
+False,fix syringe step,22.0,7.2514,7.211,8.6494,13.3045,14.0684
+False,fix syringe step,28.0,10.7455,10.6856,12.3677,18.4983,19.2961
+False,fix syringe step,34.0,15.4819,15.3956,17.408,25.5386,26.3824
+False,fix water vapour,22.0,2.7191,2.7041,3.8264,6.5676,7.2876
+False,fix water vapour,28.0,2.7191,2.7041,3.8264,6.5676,7.2876
+False,fix water vapour,34.0,2.7191,2.7041,3.8264,6.5676,7.2876
+False,volume-weight breaths,22.0,7.2525,7.2125,8.6503,13.3051,14.069
+False,volume-weight breaths,28.0,10.7466,10.6871,12.3686,18.4989,19.2967
+False,volume-weight breaths,34.0,15.483,15.3971,17.4089,25.5393,26.383
+False,fix all four,22.0,5.6167,5.6017,6.755,9.5733,10.3135
+False,fix all four,28.0,5.6167,5.6017,6.755,9.5733,10.3135
+False,fix all four,34.0,5.6167,5.6017,6.755,9.5733,10.3135
+True,as published,22.0,24.6409,24.5939,26.2655,31.6754,32.5632
+True,as published,28.0,28.7016,28.6319,30.5868,37.7113,38.6385
+True,as published,34.0,34.2059,34.1056,36.4443,45.8932,46.8738
+True,fix density,22.0,24.6409,24.5939,26.2655,31.6754,32.5632
+True,fix density,28.0,28.7016,28.6319,30.5868,37.7113,38.6385
+True,fix density,34.0,34.2059,34.1056,36.4443,45.8932,46.8738
+True,fix syringe step,22.0,3.4499,3.411,4.7984,9.2884,10.0253
+True,fix syringe step,28.0,6.8202,6.7624,8.3849,14.2982,15.0677
+True,fix syringe step,34.0,11.3887,11.3054,13.2465,21.089,21.9029
+True,fix water vapour,22.0,19.3738,19.3563,20.6605,23.8463,24.683
+True,fix water vapour,28.0,19.3738,19.3563,20.6605,23.8463,24.683
+True,fix water vapour,34.0,19.3738,19.3563,20.6605,23.8463,24.683
+True,volume-weight breaths,22.0,24.6422,24.5957,26.2666,31.6762,32.5639
+True,volume-weight breaths,28.0,28.7028,28.6337,30.5878,37.7121,38.6393
+True,volume-weight breaths,34.0,34.2072,34.1073,36.4453,45.8939,46.8745
+True,fix all four,22.0,-0.9206,-0.9347,0.1472,2.7911,3.4855
+True,fix all four,28.0,-0.9206,-0.9347,0.1472,2.7911,3.4855
+True,fix all four,34.0,-0.9206,-0.9347,0.1472,2.7911,3.4855
