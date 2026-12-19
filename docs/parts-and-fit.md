@@ -18,6 +18,14 @@ For one known size, [Sporting Edge spares](https://www.trainingwithaltitude.co.u
 
 The cheapest UK fittings leave more engineering work. A [non-vented hospital mask](https://document.resmed.com/documents/products/mask/acucare/product-guide/1018200r3_acucare_product-guide_eur_eng.pdf#page=2) can rely on an external circuit for exhalation. Keep those masks out of this build. Never obstruct an exhaust, safety port or relief valve to collect a sample.
 
+## What Can Be Reused?
+
+**Sporting Edge sells the facepiece and harness separately.** The [kit photographs](https://www.trainingwithaltitude.co.uk/product-page/mask-kit-1) show interchangeable clear facepieces and a fabric holder. The [harness](https://www.trainingwithaltitude.co.uk/product-page/mask-harness) and [mask](https://www.trainingwithaltitude.co.uk/product-page/mask-medium) have separate listings. The facepieces resemble the green, orange and red [Intersurgical ClearLite range](https://www.intersurgical.co.uk/products/anaesthesia/clearlite-anaesthetic-face-masks), which Intersurgical labels single use. Appearance cannot confirm the model or establish which sizes correspond.
+
+Budget for replacement facepieces. Check the exact manufacturer and part codes, use limits and cleaning instructions for the mask, harness, tee and valves before relying on repeat use. The £9.76 price is per spare facepiece. How often it needs replacing is unresolved.
+
+**VacuMed describes [limited reuse by the same person](https://vacumed.com/products/pulmonary-and-respiratory-consumables/face-masks/ewot-mask-accessories/ewot-replacement-mask-head-gear-r20149x-series/)** for the KM400 even though it sells the mask as disposable. Check the instructions supplied with the actual unit. There is no verified number of sessions per mask. For either design, the [separate analyser](design-review.md#a-separate-analyser-for-indoor-cycling) still needs a hygienic way to deal with moisture and expired gas throughout the hose and chamber.
+
 ## What a Printed Adapter Would Have to Match
 
 Keep the valve assembly intact. Evaluate a separate, removable coupling on a **non-human flow bench** downstream of a documented exhaust. Support the meter independently so the coupling does not carry its weight on the face seal. Avoid adding a second set of valves in series.
