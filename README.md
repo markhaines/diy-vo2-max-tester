@@ -6,7 +6,7 @@ The rider wears a valved mask. A hose carries the exhaled air to a 5 litre box b
 
 > **Status, 19 December 2026: design adopted, nothing bought, printed or tested.** Accuracy figures are predictions. No dimensioned drawings exist yet. **Nobody should breathe through it until an independent person has assessed the breathing circuit.**
 
-**[Read the build plan](docs/build-plan.md)**: parts and prices, what to print, staged tests and limits.
+**[View the VO2MAX 3000 concept sheet](docs/VO2MAX-3000.pdf)** (one-page PDF) · **[Read the build plan](docs/build-plan.md)**
 
 ```mermaid
 flowchart LR
