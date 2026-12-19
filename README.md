@@ -10,7 +10,7 @@ Can a home-built instrument track changes in oxygen uptake on an indoor bike?
 
 1. Check access to calibrated flow equipment, reference gases and an independent assessment of the breathing circuit. The three sensors alone cost about £87 including UK VAT.
 2. Reproduce the firmware build. Test the calculation with unequal breaths and missing samples. The [worked example](docs/design-review.md#two-calculations-need-checking-before-any-order) gives two different answers for the same four litres.
-3. Resolve the mask interface. The [3M HF-300 filter thread](docs/parts-and-fit.md#why-the-3m-hf-300-does-not-fit-the-plan) carries incoming air. The meter needs exhaled air.
+3. Check the [VacuMed KM400 exhaust and Sporting Edge kit](docs/parts-and-fit.md#which-mask-to-investigate-first) before designing an adapter. The [3M HF-300 filter thread](docs/parts-and-fit.md#why-the-3m-hf-300-does-not-fit-the-plan) carries incoming air. The meter needs exhaled air.
 
 ## Project Status
 
