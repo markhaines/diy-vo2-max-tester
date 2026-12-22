@@ -1,5 +1,7 @@
 # Keep Zanppa on the Test Bench
 
+> **Superseded.** Early notes, kept for their sources. The advice to build Zanppa, and to leave CO₂ out, no longer holds. See the [current options](../../docs/options.md).
+
 **Keep [Zanppa](https://github.com/zanppa/VO2Max/blob/fd9d4d23c226db82083edc773c42148b402ae845/README.md#L1-L35) as the starting point for a cycling experiment. Hold the parts order.** Of the DIY designs reviewed on 19 December 2026, it has the clearest match between printable parts, obtainable sensors and firmware. The findings come from source code, build reports and published tests. Compilation and bench tests remain outstanding. Test a [separate analyser](#a-separate-analyser-for-indoor-cycling) alongside the compact design. The biggest uncertainty is whether the oxygen sensor sees a fair sample of all the exhaled air. Borrow the recording methods from the KTH projects and test that sampling question before committing to a wearable design. If the aim is a dependable cycling VO₂ max result this season, a [supervised cycle test](https://www.salford.ac.uk/our-facilities/exercise-physiology-testing) is a better use of the budget.
 
 ## How Other Builds Performed

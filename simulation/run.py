@@ -82,7 +82,7 @@ def tracking(arch):
     for a in arch:
         if a["window"] != "peak_60":
             continue
-        for bio in (1.5, 3.0, 5.0):     # % CV, see docs/review/07-validation-and-safety.md
+        for bio in (1.5, 3.0, 5.0):     # % CV, see research/07-validation-and-safety.md
             total = float(np.hypot(a["session_sd_pct"], bio))
             rows.append({"design": a["design"], "biology_cv_pct": bio, "instrument_session_sd_pct": a["session_sd_pct"],
                          "total_sd_pct": total, **{f"mdc95_pct_{k}_tests_each_side": 1.96 * 2 ** 0.5 * total / k ** 0.5 for k in (1, 3)}})
@@ -197,7 +197,7 @@ def sweeps(br):
 
 
 def upgrades(br):
-    """Change one thing on design A. Costs are the marginal figures used in docs/review/09-decision.md."""
+    """Change one thing on design A. Costs are the marginal figures used in research/09-decision.md."""
     base = D.A
     cases = [(c, name, d) for name, c, d in D.UPGRADES(base)]
     b_abs = monte_carlo(base, br)[:, 3]

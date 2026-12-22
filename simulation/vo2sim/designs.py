@@ -1,7 +1,7 @@
 """Error budgets. Each value is (build sd, session sd) with its basis: D datasheet, L literature, C calculation, J judgement.
 
 Build errors stay with the instrument. They bias the absolute VO2 but cancel when one person is tracked on it.
-Session errors are redrawn every test. See docs/review/06-simulation.md for links.
+Session errors are redrawn every test. See research/06-simulation.md for links.
 """
 import math
 from dataclasses import replace

@@ -1,4 +1,4 @@
-"""Weighted decision matrix. Scores are 1 (poor) to 5 (good) and are judgements: the reason for each is in docs/review/09-decision.md."""
+"""Weighted decision matrix. Scores are 1 (poor) to 5 (good) and are judgements: the reason for each is in research/09-decision.md."""
 import csv
 import pathlib
 

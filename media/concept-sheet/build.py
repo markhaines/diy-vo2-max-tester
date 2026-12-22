@@ -380,7 +380,7 @@ def main() -> None:
         "--output",
         type=Path,
         default=HERE.parent / "VO2MAX-3000.pdf",
-        help="PDF to write (default: docs/VO2MAX-3000.pdf)",
+        help="PDF to write (default: media/VO2MAX-3000.pdf)",
     )
     args = parser.parse_args()
     missing = [name for name in FONTS.values() if not (args.font_dir / name).is_file()]

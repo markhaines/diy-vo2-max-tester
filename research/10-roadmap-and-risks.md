@@ -1,6 +1,6 @@
 # 10. Roadmap, risks and open decisions
 
-> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: its staged tests replace the £180 experiment and the roadmap. The risk register still applies.
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../designs/2-box.md)**: its staged tests replace the £180 experiment and the roadmap. The risk register still applies.
 
 ## The cheapest useful experiment
 
@@ -43,7 +43,7 @@ Doing the same humid-air step with a SEN0322 would also settle how large the pub
 
 Stage sums are rounded up and allow some rework, so they exceed the parts table slightly.
 
-Software order: raw logger, then offline calculation using the [tested equations](../../simulation/vo2sim/physics.py), then session report with uncertainty. Zwift, Bluetooth and FIT come last.
+Software order: raw logger, then offline calculation using the [tested equations](../simulation/vo2sim/physics.py), then session report with uncertainty. Zwift, Bluetooth and FIT come last.
 
 ## Risk register
 

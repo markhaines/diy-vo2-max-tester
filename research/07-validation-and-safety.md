@@ -2,7 +2,7 @@
 
 **All testing in this plan uses non-human bench equipment. Nobody breathes through any part of it until an independent person competent in breathing circuits has assessed it. Any later maximal test takes place under appropriate professional supervision.**
 
-**The [adopted £200 build](../build-plan.md#staged-tests-all-without-a-person) replaces the stage 0 to 4 methods with cheaper ones.** The stage 5 limits, the independent assessment and the failure modes here still apply. It uses a strapped mask, so the "spit out" control below does not work and quick release must be assessed.
+**The [adopted £200 build](../designs/2-box.md#staged-tests-all-without-a-person) replaces the stage 0 to 4 methods with cheaper ones.** The stage 5 limits, the independent assessment and the failure modes here still apply. It uses a strapped mask, so the "spit out" control below does not work and quick release must be assessed.
 
 ## How accurate is accurate enough?
 
@@ -62,7 +62,7 @@ Adding nitrogen to air dilutes oxygen exactly as breathing does, so a metered fl
 | Oxygen only, RER 1 assumed, meter after the mixing point | `0.209 F` |
 | Oxygen only, assumed RER `r`, **meter at the inlet** with air flow `V` | `V·(FI - FE) / [1 - FE(1 - r)]`, with `FE = V·FI/(V + F)` |
 
-For design B at 90 L/min of air and 14.3 L/min of nitrogen, a perfect two-gas instrument reads 3.15 L/min and an oxygen-only one set to RER 0.85 reads 2.65. **Using the wrong row looks like a 20% fault.** `n2_dilution_vo2` in [physics.py](../../simulation/vo2sim/physics.py) gives the value.
+For design B at 90 L/min of air and 14.3 L/min of nitrogen, a perfect two-gas instrument reads 3.15 L/min and an oxygen-only one set to RER 0.85 reads 2.65. **Using the wrong row looks like a 20% fault.** `n2_dilution_vo2` in [physics.py](../simulation/vo2sim/physics.py) gives the value.
 
 **Weigh the nitrogen cylinder.** The nitrogen flow must be known within 1.5%, and a common rotameter is good only to about 5%. Ten minutes at 14.3 L/min STPD uses 179 g, so a bench scale reading to 1 g gives better than 1% [calc]. At the 1 L/min point the flow is only about 5 L/min, so run it for 30 minutes. The rotameter only sets the rate. One pass over four points uses roughly 550 to 650 L, so a 2 m³ cylinder allows three. The test covers flow, oxygen, mixing and arithmetic. It does **not** cover valves, mask leaks, hot wet breath or CO₂.
 

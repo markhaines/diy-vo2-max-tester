@@ -142,8 +142,8 @@ class Rig:
             x = np.round(x / (0.01 * d.o2_step)) * 0.01 * d.o2_step
         return x
 
-    def measure(self, e, rng, windows=None):
-        """VO2 in L/min STPD for each window."""
+    def measure(self, e, rng, windows=None, rer=False):
+        """VO2 in L/min STPD for each window. With rer=True, a two-gas design returns its measured RER instead."""
         d, b = self.d, self.b
         n, fo2 = self.flow(e), self.o2(e, rng)
         fco2 = self.fco2 + 0.01 * (e["co2_bias"] + 0.9 * e["fio2"] * b.t / b.t[-1])     # the room gains CO2 as it loses O2
@@ -169,7 +169,8 @@ class Rig:
             ve = vol / minutes
             if d.co2:
                 f = ph.vo2_dual_expired if d.flow_side == "expired" else ph.vo2_dual_inspired
-                out[w] = f(ve, fe, fc)[0]
+                o2, co2 = f(ve, fe, fc)
+                out[w] = co2 / o2 if rer else o2
             else:
                 o2t, co2t = b.truth(w)
                 r = co2t / o2t + e["rer"] if d.assumed_rer_error else 1.0

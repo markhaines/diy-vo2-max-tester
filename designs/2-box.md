@@ -1,8 +1,8 @@
-# VO2MAX 3000 build plan
+# Design 2: VO2MAX 3000, the box
 
-**Adopted 19 December 2026.** One box beside the bike, one mask size, £197.52 of parts against a hard £200 limit. This replaces the recommendations in the [review](review/README.md), which remains as background.
+**The leading design: one box beside the bike, one mask size, £197.52 of parts against a £200 limit.** It was chosen on 19 December 2026 as the best oxygen trend for the money. The choice is open again because CO₂ is now wanted: see [design 3](3-box-with-co2.md), which adds to this one, and the [comparison](../docs/options.md).
 
-**Nothing has been bought, printed or tested.** Figures marked [sim] are predictions from judged error budgets, not measurements.
+**Nothing has been bought, printed or tested.** Figures marked [sim] are predictions from judged error budgets, not measurements. "Adopted" in the tables below means this design.
 
 ## How it works
 
@@ -13,7 +13,7 @@
 5. **Venturi.** A printed 26 to 21 mm throat on the box outlet. Its pressure drop gives flow. A separate probe reads the gas temperature there, because the pocket is warmer.
 6. **Pico 2.** Sends raw readings over USB. The computer stores them and calculates.
 
-There is no CO₂ sensor, display or battery.
+There is no CO₂ sensor, display or battery. [Design 3](3-box-with-co2.md) adds the sensor. Print the pocket with a blanked third opening so it can go in later.
 
 ### The humidity correction
 
@@ -30,11 +30,11 @@ It works only if the humidity sensor shares the cell's gas and neither is wet. A
 - Read pressure at about 100 Hz and take the square root **before** averaging.
 - Zero the flow sensor with no flow at the start and end.
 - Use the last 2 minutes of 5-minute steady stages. Ignore ramps and 30-second peaks.
-- Ventilate the room. [A rider lowers its oxygen](review/07-validation-and-safety.md#room-air-is-part-of-the-instrument), which reads as false fitness.
+- Ventilate the room. [A rider lowers its oxygen](../research/07-validation-and-safety.md#room-air-is-part-of-the-instrument), which reads as false fitness.
 
 ## Parts and cost
 
-UK prices including VAT, 19 December 2026. **S** seen on the seller's page. **X** search extract, as the page blocks automated reading. **E** estimate.
+UK prices including VAT, 19 December 2026. The same lines are in [parts.csv](../costs/parts.csv). **S** seen on the seller's page. **X** search extract, as the page blocks automated reading. **E** estimate.
 
 | Item | £ | Basis |
 |---|---|---|
@@ -132,7 +132,7 @@ With RER set to 1, the meter should total `0.209 × CO₂ volume`. **Pass: withi
 
 ### 4. Mask and valves, on the bench
 
-Measure every bore before printing adapters. Then, with a blower, check pressure drop, back-leak, hose kinking and valve sticking, dry and wet, against the [review's limits](review/07-validation-and-safety.md#staged-plan). Pressures over 500 Pa need a borrowed gauge, **not in this budget**.
+Measure every bore before printing adapters. Then, with a blower, check pressure drop, back-leak, hose kinking and valve sticking, dry and wet, against the [review's limits](../research/07-validation-and-safety.md#staged-plan). Pressures over 500 Pa need a borrowed gauge, **not in this budget**.
 
 ### Gate: before anyone wears it
 
@@ -183,5 +183,5 @@ Adding 3% for the rider's own daily variation gives the smallest visible change:
 | Design B, £1,403 | A cut-down design A, £197.52, with less certainty |
 | £180 first experiment with a vacuum vessel | About £113, with a printed pot and syringe |
 | £335 syringe and £240 nitrogen kit | Upturned tub and weighed CO₂, both untested |
-| Mouthpiece | One-size mask, the owner's choice |
+| Mouthpiece | One-size mask. [Still open](../docs/open-questions.md) |
 | **Unchanged** | Box over mask-mounted sensors, no Zanppa as published, independent assessment before wearing |

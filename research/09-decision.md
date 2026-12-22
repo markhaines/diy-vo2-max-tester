@@ -1,6 +1,6 @@
 # 9. Decision
 
-> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: the owner wants the build itself, within £200. The matrix and the evidence against building still apply.
+> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../designs/2-box.md)**: the owner wants the build itself, within £200. The matrix and the evidence against building still apply.
 
 ## Recommendation
 

@@ -1,4 +1,4 @@
-"""Predict the £200 build in docs/build-plan.md and the options it rejected. Writes results/budget_build.csv in about a minute.
+"""Predict the £200 build in designs/2-box.md and the options it rejected. Writes results/budget_build.csv in about a minute.
 
 Design A with looser budgets, because a bucket replaces the 3 L syringe and cheaper climate sensors are used. All judgement.
 """

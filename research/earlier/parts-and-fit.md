@@ -1,5 +1,7 @@
 # Mask Fit and UK Parts
 
+> **Superseded.** Early notes, kept for their sources. The advice to build Zanppa, and to leave CO₂ out, no longer holds. See the [current options](../../docs/options.md).
+
 **Hold the mask order.** An airtight seal on the face and a way to collect expired gas are separate requirements. A correctly sized industrial respirator can still send the air past the measuring device.
 
 ## Which Mask to Investigate First

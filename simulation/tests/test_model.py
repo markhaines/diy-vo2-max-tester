@@ -111,3 +111,16 @@ def test_room_oxygen_fall(br):
     share = br.windows["peak_60"][1] / br.t[-1]
     expect = 100 * br.n_exp[i:j].mean() * 60 * 0.001 * share / br.truth("peak_60")[0]
     assert err(d, br, fio2=0.1) - err(d, br) == pytest.approx(expect, rel=0.06)
+
+
+def test_measured_rer(br):
+    """A perfect two-gas box recovers RER. A CO2 offset raises VCO2 and, through the inert-gas balance, lowers VO2."""
+    d = Design("x", chamber_l=80, o2_tau=0, co2_tau=0, co2=True)
+    w = "steady_70"
+    rer = lambda **e: Rig(d, br).measure({**ZERO, **e}, np.random.default_rng(0), [w], rer=True)[w]
+    o2, co2 = br.truth(w)
+    assert rer() == pytest.approx(co2 / o2, rel=0.002)
+    i, j = (np.searchsorted(br.t, x) for x in br.windows[w])
+    ve = br.n_exp[i:j].mean() * 60
+    expect = 0.001 * ve / co2 + 0.001 * ve / o2 * ph.FIO2 / (1 - ph.FIO2 - ph.FICO2)
+    assert rer(co2_bias=0.1) / rer() - 1 == pytest.approx(expect, rel=0.05)

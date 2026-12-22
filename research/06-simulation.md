@@ -6,14 +6,15 @@
 
 ```sh
 cd simulation
-uv run pytest                          # 14 tests, seconds
+uv run pytest                          # 15 tests, seconds
 uv run python fit_reference_curves.py  # optional: downloads and fits the public data
 uv run python run.py                   # about three minutes, writes results/
 uv run python decision.py
-uv run python budget.py                # the adopted build, see docs/build-plan.md
+uv run python budget.py                # designs 1 and 2
+uv run python co2.py                   # design 3, the box with CO2
 ```
 
-Seeds are fixed. Code: [simulation](../../simulation). Results: [simulation/results](../../simulation/results).
+Seeds are fixed. Code: [simulation](../simulation). Results: [simulation/results](../simulation/results).
 
 ## What is real, simulated and assumed
 
@@ -21,7 +22,7 @@ Seeds are fixed. Code: [simulation](../../simulation). Results: [simulation/resu
 |---|---|
 | **Real** | Breath-by-breath data from [992 maximal treadmill tests](https://doi.org/10.13026/7ezk-j442) (Málaga, CC BY-NC-SA 4.0) and [18 cycling ramps](https://doi.org/10.13026/2qs3-kh43) (ACTES, ODC-By). Raw files are downloaded, never redistributed here. Only fitted curves are stored |
 | **Simulated** | Breath waveforms at 100 Hz for one rider: rest, stages at 40, 55 and 70%, a 25 W/min ramp to 3.6 L/min. Gas transport, mixing, sensor response, all calculations |
-| **Assumed** | Every error budget in [designs.py](../../simulation/vo2sim/designs.py), each marked datasheet, literature, calculation or judgement. **Most are judgement** |
+| **Assumed** | Every error budget in [designs.py](../simulation/vo2sim/designs.py), each marked datasheet, literature, calculation or judgement. **Most are judgement** |
 
 Every architecture receives identical breaths. An ideal instrument with a very large chamber recovers the true value within 0.2%, which is the main test that the code is right. A real 6 L chamber with a lagging cell keeps a small bias of its own: design A reads -0.8 to +0.9% with every error set to zero.
 
@@ -42,7 +43,7 @@ Errors have two parts. **Build errors** stay with the instrument, bias the absol
 | B with calibrated infrared CO₂ | 2.5% | 0.09 | 1.1 | -5 to +5% | 1.7% |
 | C: dried sample, certified gases | 1.7% | 0.06 | 0.8 | -3 to +4% | 1.2% |
 
-![Error distribution by architecture](../../simulation/results/architectures.png)
+![Error distribution by architecture](../simulation/results/architectures.png)
 
 **The mask rows need care.** The first carries a worse sensor than A. The second is the fair comparison: same repeatability, plus 4.2% bias. That bias assumes the tube holds end-of-breath gas while the rider inhales. If it holds mixed gas the bias is about -3%.
 
@@ -65,7 +66,7 @@ One error at a time, design B with CO₂, SD at peak:
 
 Without CO₂, the assumed RER becomes the largest item at about 2.0%. Then flow, then oxygen. **If room oxygen were not measured it would beat them all**, at about 5% in a sealed 30 m³ room.
 
-![Chamber size and timing](../../simulation/results/sweeps.png)
+![Chamber size and timing](../simulation/results/sweeps.png)
 
 ## Accuracy bought per pound
 

@@ -1,6 +1,8 @@
 # Whole-system review
 
-> **Superseded on 19 December 2026 by the [VO2MAX 3000 build plan](../build-plan.md)**: a £197.52 box-based trend meter with one mask size. The research below stands. Its recommendation, design B and £180 first experiment do not. A supervised lab test is still the route to a trustworthy VO₂max.
+> **Background, completed 19 December 2026.** The research stands. Its recommendations, design B at £1,403 and a £180 first experiment, were replaced by the cheaper [box](../designs/2-box.md) and [box with CO₂](../designs/3-box-with-co2.md). A supervised lab test is still the route to a trustworthy VO₂max.
+
+**Names:** the review calls its designs A, B and C. The current [designs 1, 2 and 3](../designs) are different. Design 2 is a cut-down A.
 
 **Should a home-built VO₂ analyser be made for indoor cycling, and if so which one?** Research completed 19 December 2026. Nothing was bought, built or tested on a person.
 
@@ -31,7 +33,7 @@ Two lab tests a year will not show normal training gains either. That is the pow
 
 ## Read next
 
-**Start with the [adopted build plan](../build-plan.md).** The files below are its background.
+**For the current designs, start at the [options page](../docs/options.md).** The files below are the evidence behind them.
 
 | File | Content |
 |---|---|
@@ -46,6 +48,18 @@ Two lab tests a year will not show normal training gains either. That is the pow
 | [9. Decision](09-decision.md) | Matrix, evidence against, what would change it |
 | [10. Roadmap and risks](10-roadmap-and-risks.md) | First experiment, stages, open decisions |
 | [11. Sources](11-sources.md) | Primary sources and what was not accessible |
+
+## Earlier work
+
+Kept for its sources. Its recommendation to build Zanppa is superseded.
+
+| File | Content |
+|---|---|
+| [First sourcing notes](earlier/first-sourcing-notes.md) | What the video links to, and the first shopping list |
+| [Design comparison](earlier/design-review.md) | The other DIY builds, and a separate analyser against sensors on the mask |
+| [Mask fit and UK parts](earlier/parts-and-fit.md) | Masks compared, sizes, reuse and prices |
+
+## Quality and safety
 
 **Evidence quality:** firmware findings come from reading code. Accuracy figures for designs A, B and C are **simulated from mostly judged error budgets**, not measured. Some prices come from search extracts and are marked.
 

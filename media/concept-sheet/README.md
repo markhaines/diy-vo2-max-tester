@@ -1,8 +1,8 @@
 # VO2MAX 3000 Concept Sheet
 
-[Open the one-page PDF](../VO2MAX-3000.pdf) · [Read the build plan](../build-plan.md)
+[Open the one-page PDF](../VO2MAX-3000.pdf) · [Read the design](../../designs/2-box.md)
 
-The [product close-up](VO2MAX-3000-product.png) and [indoor cycling scene](VO2MAX-3000-cycling.png) are concept renders. The [image prompts](prompts.md) record the art direction. Any dimensions in the prompts describe the appearance only. The proposed breathing circuit still needs an independent safety review.
+The [product close-up](VO2MAX-3000-product.png) and [indoor cycling scene](VO2MAX-3000-cycling.png) are concept renders of design 2, without a CO₂ sensor. The [image prompts](prompts.md) record the art direction. Any dimensions in the prompts describe the appearance only. The proposed breathing circuit still needs an independent safety review.
 
 ## Rebuild the PDF
 
@@ -20,7 +20,7 @@ Put these six static TrueType files in one directory. The versions below match t
 Run this command from the repository root with [uv](https://github.com/astral-sh/uv). It reads the Python dependencies from the script.
 
 ```sh
-uv run docs/concept-sheet/build.py --font-dir /path/to/fonts --output proof.pdf
+uv run media/concept-sheet/build.py --font-dir /path/to/fonts --output proof.pdf
 ```
 
-Omit `--output` to replace the published copy in `docs/VO2MAX-3000.pdf`. The default font directory is `~/Library/Fonts`. Check the figures against the linked plan before publishing a revision.
+Omit `--output` to replace the published copy in `media/VO2MAX-3000.pdf`. The default font directory is `~/Library/Fonts`. Check the figures against the linked plan before publishing a revision.

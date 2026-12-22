@@ -14,7 +14,7 @@ The module carries a [Winsen ME2-O2-Ф20 cell](https://dfimg.dfrobot.com/wiki/19
 | [FDO2](https://www.pyroscience.com/en/downloads/legacy?file=files%2Fwebsite_data%2FDownloads%2FManuals%2FMeters%2FDatasheet_FDO2.pdf&cid=24471) | under 2 s | $600 excerpt | ±0.5 vol% is too coarse for the price |
 | [Paracube Sprint](https://cdck-file-uploads-europe1.s3.dualstack.eu-west-1.amazonaws.com/arduino/original/4X/7/6/8/7687ef48cf944fd42076ac943736cae3a95aee91.pdf), paramagnetic | 0.25 s | no price found | Breath-by-breath only |
 
-**Why 24 bits.** An 11 mV cell gives 5.3 µV for 0.01 vol%, below the 7.8 µV step of the common ADS1115 [calc]. A [£5.60 NAU7802 board](https://thepihut.com/products/adafruit-nau7802-24-bit-adc-stemma-qt-qwiic) is enough. The [adopted build](../build-plan.md#known-traps) uses it with the cell grounded and the amplifier bypassed.
+**Why 24 bits.** An 11 mV cell gives 5.3 µV for 0.01 vol%, below the 7.8 µV step of the common ADS1115 [calc]. A [£5.60 NAU7802 board](https://thepihut.com/products/adafruit-nau7802-24-bit-adc-stemma-qt-qwiic) is enough. The [adopted build](../designs/2-box.md#known-traps) uses it with the cell grounded and the amplifier bypassed.
 
 **What makes it accurate is conditioning.** A [laboratory analyser using a fuel cell](https://www.sablesys.com/wp-content/uploads/FC-10-vF.pdf) claims 0.1% accuracy and under 0.01% per hour drift at constant temperature with pressure compensation [maker]. Nobody appears to have published a linearity test of a hobby cell between 15 and 21%. **This is the largest open technical question, and the [first experiment](10-roadmap-and-risks.md) is designed to answer it.**
 

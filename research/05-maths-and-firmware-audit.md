@@ -1,6 +1,6 @@
 # 5. Mathematics and firmware audit
 
-The equations were derived independently, coded in [physics.py](../../simulation/vo2sim/physics.py) and tested in [test_model.py](../../simulation/tests/test_model.py). They were then compared with the published firmware.
+The equations were derived independently, coded in [physics.py](../simulation/vo2sim/physics.py) and tested in [test_model.py](../simulation/tests/test_model.py). They were then compared with the published firmware.
 
 ## The correct calculation
 
