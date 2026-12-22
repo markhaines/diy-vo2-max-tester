@@ -2,29 +2,42 @@ group,item,unit_gbp,basis,url,mask,box,box_co2_thermal,box_co2_infrared
 Oxygen,DFRobot SEN0322 oxygen module,48.55,X,https://www.mouser.co.uk/en/ProductDetail/DFRobot/SEN0322?qs=sPbYRqrBIVnCRTCgFw%2FJyQ%3D%3D,1,0,0,0
 Oxygen,AO2 oxygen cell,42.00,S,https://www.spantech.co.uk/shop/aa428-210-oxygen-sensor-type-ao2-55201,0,1,1,1
 Oxygen,Spantech delivery,8.00,E,,0,1,1,1
-Oxygen,NAU7802 converter,5.34,X,https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/4538/16584123,0,1,1,1
+Oxygen,"NAU7802 converter board, AliExpress",7.99,X,https://www.aliexpress.com/w/wholesale-nau7802.html,0,1,1,1
+Oxygen,Molex KK plug and crimps for the cell,2.00,E,,0,1,1,1
 Carbon dioxide,STC31-C evaluation board (thermal),71.00,X,https://www.digikey.co.uk/en/products/detail/sensirion-ag/SEK-STC31-C/24394080,0,0,1,0
 Carbon dioxide,ExplorIR-M-20 (infrared),153.84,X,https://uk.rs-online.com/web/p/environmental-sensor-ics/1809026,0,0,0,1
 Carbon dioxide,RS delivery,6.00,E,,0,0,0,1
 Flow,SDP801-500Pa pressure sensor (manifold mount),32.92,X,https://sensirion.com/products/catalog/SDP801-500Pa,1,0,0,0
-Flow,SDP810-500Pa pressure sensor (tube mount),29.32,X,https://www.digikey.co.uk/en/products/detail/sensirion-ag/SDP810-500PA/6605489,0,1,1,1
-Climate,BME280 humidity and pressure sensor,10.00,S,https://thepihut.com/products/bme280-environmental-sensor,1,1,1,1
-Climate,DS18B20 temperature probe,3.50,S,https://thepihut.com/products/waterproof-ds18b20-digital-temperature-sensor-extras,0,1,1,1
+Flow,"SDP810-500Pa pressure sensor (tube mount), AliExpress",15.89,X,https://www.aliexpress.com/w/wholesale-sdp810-500pa.html,0,1,1,1
+Climate,BME280 humidity and pressure sensor,10.00,S,https://thepihut.com/products/bme280-environmental-sensor,1,0,0,0
+Climate,"BME280 pressure and humidity board, 3.3 V, AliExpress",3.59,X,https://www.aliexpress.com/w/wholesale-bme280.html,0,1,1,1
+Climate,"SHT45 humidity board, AliExpress",2.92,X,https://www.aliexpress.com/w/wholesale-sht45.html,0,1,1,1
+Climate,"DS18B20 temperature sensor, TO-92, AliExpress",1.30,X,https://www.aliexpress.com/w/wholesale-ds18b20-to-92.html,0,1,1,1
 Electronics,Pico 2 W,6.70,S,https://thepihut.com/products/raspberry-pi-pico-2-w,1,0,0,0
-Electronics,Pico 2,5.48,X,https://www.digikey.co.uk/en/products/detail/raspberry-pi/SC1631/24627136,0,1,1,1
-Electronics,"Cell plug, resistors, headers",3.00,E,,0,1,1,1
-Electronics,"Fan, warming resistor, thermal fuse",4.00,E,,0,1,1,1
-Electronics,Pi Hut delivery,3.99,S,https://thepihut.com/pages/delivery,0,1,1,1
-Box and hose,5 litre clip-lid box,6.00,E,,0,1,1,1
-Box and hose,"32 mm hose, 1 m (bench use only)",3.10,S,https://www.poolpro.co.uk/pool-hose-1-25-inch-units-of-1-metre.html,0,1,1,1
-Box and hose,Hose delivery,5.90,E,,0,1,1,1
-Making,"Filament, about 500 g",8.00,E,,0,1,1,1
-Making,"O-rings, tube, sealant, wire, fixings",8.00,E,,0,1,1,1
+Electronics,"Waveshare ESP32-S3-LCD-2 computer with screen, AliExpress",15.29,X,https://www.aliexpress.com/w/wholesale-esp32-s3-lcd-2.html,0,1,1,1
+Electronics,"Lithium battery 103665, 3000 mAh, JST 1.25 plug, AliExpress",7.33,X,https://www.aliexpress.com/w/wholesale-103665-3000mah.html,0,1,1,1
+Electronics,"5 V boost board with enable pin, AliExpress",1.74,X,https://www.aliexpress.com/w/wholesale-5v-boost-enable.html,0,1,1,1
+Electronics,"Fan, 40 x 40 x 10 mm, 5 V, black, AliExpress",3.14,X,https://www.aliexpress.com/w/wholesale-4010-fan-5v.html,0,1,1,1
+Electronics,"Power switch, start button, 2 mm clear window",4.00,E,,0,1,1,1
+Electronics,"Warmer: two 47 ohm resistors, 50 C cut-out, driver board",3.00,E,,0,1,1,1
+Electronics,"Wire, plugs, heat-shrink",3.00,E,,0,1,1,1
+Electronics,AliExpress delivery,4.00,E,,0,1,1,1
+Box and hose,"Ensto Cubo D DPCP162412T box, clear lid",34.58,S,https://www.ilecsys.co.uk/manufacturers/ensto/cubo-d/dpcp162412t,0,1,1,1
+Box and hose,iLECSYS delivery,9.54,S,https://www.ilecsys.co.uk/,0,1,1,1
+Box and hose,"Breathing hose, 35 mm, 1.19 m, Cranlea",27.60,S,https://www.cranlea.co.uk/product/breathing-tube-eva-35mm/,0,1,1,1
+Box and hose,Cranlea delivery,8.00,E,,0,1,1,1
 Making,"Bench supplies: tubs, syringe, bicarbonate, citric acid",11.00,E,,0,1,1,1
 Making,"Printing, fittings, wiring and bench supplies, as one sum",25.00,E,,1,0,0,0
 Making,"Delivery, all suppliers, as one sum",15.00,E,,1,0,0,0
-Mask set,"Sporting Edge mask, one size",9.76,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,1,1,1
-Mask set,Harness,12.76,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,1,1,1
-Mask set,Tee,4.37,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,1,1,1
-Mask set,One-way valve,4.50,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,2,2,2,2
-Mask set,Sporting Edge delivery,5.00,E,,0,1,1,1
+Making,"PETG, about 0.9 kg with reprints, by weight",20.00,E,,0,1,1,1
+Making,"M2, M3 and M4 screws, nuts, brass inserts",8.00,E,,0,1,1,1
+Making,O-rings and silicone cord,5.00,E,,0,1,1,1
+Making,Silicone tube 4 x 6 mm and brass tube 5 mm,5.00,E,,0,1,1,1
+Making,"Rubber feet, foam pads, neutral-cure sealant",7.00,E,,0,1,1,1
+Making,44 mm hole saw (borrow one if you can),7.19,X,https://www.screwfix.com/p/338jl,0,1,1,1
+Mask set,"Sporting Edge mask, one size",9.76,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,0,0,0
+Mask set,Harness,12.76,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,0,0,0
+Mask set,Tee,4.37,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,0,0,0
+Mask set,One-way valve,4.50,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,2,0,0,0
+Mask set,"Sundstrom SR 100 half mask, M/L (valves and straps included)",48.78,S,https://www.thesafetysupplycompany.co.uk/p/8827764/sundstrom---sr100-adjustable-silicone-half-mask---mediumlarge---mask-only---sh-l10022a.html,0,1,1,1
+Mask set,Mask delivery,6.00,E,,0,1,1,1

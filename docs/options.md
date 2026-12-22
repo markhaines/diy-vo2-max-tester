@@ -1,13 +1,13 @@
 # Options and Trade-Offs
 
-**Recommended: [design 2](../designs/2-box.md), built with a spare port for the CO₂ sensor in [design 3](../designs/3-box-with-co2.md).** Both begin with the same oxygen test, so choosing between them can wait until it passes.
+**Chosen on 22 December 2026: [design 2](../designs/2-box.md), with a spare port for the CO₂ sensor in [design 3](../designs/3-box-with-co2.md).** This page records the comparison behind it.
 
 | If the aim is | Choose |
 |---|---|
 | One trustworthy VO₂max | **Path 4.** Book a lab test |
 | The simplest thing on the bike, or use away from it | Design 1, accepting a weaker number |
-| The best oxygen trend for about £200 | **Design 2** |
-| Fuel mix and a check on maximal effort | **Design 3**, with a budget of £270 to £360 |
+| The best oxygen trend for £256 to £323 | **Design 2** |
+| Fuel mix and a check on maximal effort | **Design 3**, with a budget of £395 to £485 |
 
 ## Side by Side
 
@@ -15,14 +15,16 @@ Figures are at 70% effort, 600 simulated runs each. "Error" is the typical dista
 
 | | 1. On the mask | 2. Box | 3. Box, thermal CO₂ | 3. Box, infrared CO₂ |
 |---|---|---|---|---|
-| Parts | £174.06 | £197.52 | £268.52 | £357.36 |
-| Of which estimated | £40.00 | £58.90 | £58.90 | £64.90 |
-| Reads high or low | +4.0% | -0.7% | about the same as 2 | about the same as 2 |
+| Parts | £174.06 | £322.88 | £393.88 | £482.72 |
+| Of which estimated | £40.00 | £94.00 | £94.00 | £100.00 |
+| Reads high or low | +4.0% | -0.4% | about the same as 2 | about the same as 2 |
 | VO₂ error | 8.4% | 4.7% | 4.6% | 4.5% |
 | Visible change in VO₂ | 14% | 11% | 10% | 10% |
 | RER error, on a true 0.91 | none measured | none measured | 0.06 | 0.04 |
 | Parts to go wrong | Fewest | More | Most | Most |
-| Weight on the face | Sensors and electronics | Mask, tee, valves | Mask, tee, valves | Mask, tee, valves |
+| Weight on the face | Sensors and electronics | Mask and hose | Mask and hose | Mask and hose |
+
+**The prices are not like for like.** Only the box has been drawn and priced in detail. Design 1 still has no proper case, and uses the [mask set now on hold](../designs/2-box.md#the-mask-and-its-valves), so expect it to rise too.
 
 Sources: [budget_build.csv](../simulation/results/budget_build.csv), [box_co2.csv](../simulation/results/box_co2.csv), [parts.csv](../costs/parts.csv). **The error budgets are mostly judgement.** Use them to rank the designs. Plan for ±10% from any of them until the bench tests pass.
 
@@ -32,7 +34,7 @@ Building the mask version with no humidity correction, as the published ones are
 
 **1. On the mask.** The cheapest and most compact. The sensor sits in warm, wet breath and samples each breath as it passes, so it depends on timing and stays harder to check. Each step of the oxygen module's reading is worth 3 to 5% of VO₂.
 
-**2. Box.** Cooler, steadier gas and a better oxygen cell. In return there is a hose to support, water to drain, and about a £2 reserve in the £200 plan. It must assume the ratio of CO₂ to oxygen.
+**2. Box.** Cooler, steadier gas and a better oxygen cell. In return there is a hose to support, water to drain, and a cost well above the first £200 plan. It must assume the ratio of CO₂ to oxygen.
 
 **3. Box with CO₂.** Measures that ratio, called RER. It barely improves VO₂. It costs £71 to £160 more and adds another sensor to calibrate.
 
@@ -55,7 +57,6 @@ None of these are in the totals.
 |---|---|---|
 | Independent breathing-circuit assessment | Unknown | Before anyone wears any version |
 | Supervised lab test for comparison | £30 to £244 | Recommended once |
-| Wrong mask size | about £15 | If the first does not fit |
-| Hose suitable for breathing | from £15.60 | Before anyone wears design 2 or 3 |
+| Wrong mask size | about £55 | If the first does not fit |
 | Certified CO₂ gas and regulator | roughly £250 to £300 | Only if a trustworthy RER is wanted |
 | Replacement oxygen cell | about £50 | Every two years or so |

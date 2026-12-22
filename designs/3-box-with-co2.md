@@ -1,10 +1,10 @@
 # Design 3: The Box With a CO₂ Sensor
 
-**[Design 2](2-box.md) with a carbon dioxide sensor in the box. About £269 with a thermal sensor or £357 with an infrared one.**
+**[Design 2](2-box.md) with a carbon dioxide sensor in the box. About £394 with a thermal sensor or £483 with an infrared one.**
 
 **Yes, a CO₂ sensor can go in the external box, and that is the right place for it.** The box mixes breaths together, so the sensor can be slow. The gas has cooled and most of the water has dropped out. On a mask, a cheap CO₂ sensor would face hot, wet, fast-changing gas.
 
-**Status: priced and simulated.** Nothing bought or tested.
+**Status: parked on 22 December 2026, and still possible.** Priced and simulated. Nothing bought or tested. Design 2 is being built with the port ready, so this can follow with no new holes in the box.
 
 ## What CO₂ Tells You
 
@@ -53,9 +53,9 @@ A fuel error of 14 points means a true 30% from fat could easily read as 16% or 
 
 | Part | Change |
 |---|---|
-| Sensor pocket | A third place beside the oxygen cell and humidity sensor, held at the same temperature |
+| Sensor pocket | Pull the lime plug from the third place and fit the sensor. It takes a 20 mm infrared cell directly. The thermal sensor needs a small printed adapter, not drawn yet |
 | Calculation | RER is measured. Inert gas in and out is balanced to find the inhaled volume |
-| Electronics | One more digital sensor on the Pico |
+| Electronics | One more digital sensor on the same computer |
 | Box, hose, mask, Venturi | None |
 
 The two-gas calculation:
@@ -66,7 +66,7 @@ The two-gas calculation:
 
 All fractions are dry. The code is in [physics.py](../simulation/vo2sim/physics.py).
 
-**Leave the port even if you build design 2 first.** Print the pocket with a blanked third opening and the sensor can go in later.
+**The port is in the model.** A sealed plug fills it until a sensor goes in: [see the pocket](../media/renders/sensors.jpg). To reach it, take off the clear lid, undo the four screws inside the console and lower the pocket out through the front. Check its seal again afterwards.
 
 ## Checking It Cheaply
 
@@ -87,16 +87,16 @@ Welding gas mixtures are not accurate enough. The thermal sensor also needs argo
 
 | | Thermal | Infrared |
 |---|---|---|
-| Design 2 | 197.52 | 197.52 |
+| Design 2 | 322.88 | 322.88 |
 | CO₂ sensor and delivery | 71.00 | 159.84 |
-| **Total** | **£268.52** | **£357.36** |
-| With certified gas, for an RER worth trusting | roughly £520 to £570 | roughly £610 to £660 |
+| **Total** | **£393.88** | **£482.72** |
+| With certified gas, for an RER worth trusting | roughly £645 to £695 | roughly £735 to £785 |
 
 Both sensor prices came from search results or automated page reads. Check them before ordering.
 
 ## Order of Work
 
-1. Build and pass the [oxygen test](2-box.md#1-oxygen-cell-about-113). Stop if it fails.
+1. Build and pass the [oxygen test](2-box.md#1-oxygen-cell-about-92). Stop if it fails.
 2. Buy the CO₂ sensor. Put it in the same pocket and run the zero and known-mixture checks.
 3. Continue with flow, whole-system and circuit tests as in design 2.
 4. The same [independent safety assessment](2-box.md#gate-before-anyone-wears-it) applies before anyone wears it.

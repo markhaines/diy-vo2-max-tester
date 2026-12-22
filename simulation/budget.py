@@ -13,7 +13,7 @@ from vo2sim.breathing import protocol
 LOOSE = dict(flow_gain=(0.02, 0.01), leak=(0.0, 0.015), o2_span=(0.10, 0.04), o2_drift=(0.0, 0.05),
              rh_cell=(0.02, 0.02), t_cell=(0.5, 0.3), t_meter=(0.5, 0.7))
 pick = lambda *k: {x: LOOSE[x] for x in k}
-BOX = replace(D.A, name="Adopted: 5 L box, AO2, humidity corrected", chamber_l=5, errors={**D.A.errors, **LOOSE})
+BOX = replace(D.A, name="Adopted: 3.7 L box, AO2, humidity corrected", chamber_l=3.7, errors={**D.A.errors, **LOOSE})
 MASK = replace(D.COMPACT, name="On the mask, SEN0322, humidity corrected", errors={**D.COMPACT.errors, **pick("flow_gain", "leak")})
 BUILDS = [
     BOX,

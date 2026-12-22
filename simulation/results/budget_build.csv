@@ -1,20 +1,20 @@
 design,window,bias_pct,rmse_pct,session_sd_pct,mdc95_with_3pct_biology
-"Adopted: 5 L box, AO2, humidity corrected",steady_40,-1.9323,5.1269,2.5625,10.9362
-"Adopted: 5 L box, AO2, humidity corrected",steady_55,-1.1213,4.7815,2.5577,10.9275
-"Adopted: 5 L box, AO2, humidity corrected",steady_70,-0.7425,4.7002,2.6124,11.0265
-"Adopted: 5 L box, AO2, humidity corrected",peak_60,-0.3818,4.7655,2.7593,11.2981
-"Adopted, same fixed power each time",steady_40,-1.9406,4.8586,1.942,9.9058
-"Adopted, same fixed power each time",steady_55,-1.1292,4.4929,1.9367,9.8978
-"Adopted, same fixed power each time",steady_70,-0.75,4.4102,2.0141,10.0159
-"Adopted, same fixed power each time",peak_60,-0.3879,4.5028,2.2473,10.3899
-"Same box, no humidity correction",steady_40,3.9496,6.2917,2.6736,11.1386
-"Same box, no humidity correction",steady_55,4.6804,6.6899,2.6617,11.1166
-"Same box, no humidity correction",steady_70,5.3681,7.1826,2.7168,11.2187
-"Same box, no humidity correction",peak_60,7.8202,9.2336,2.8791,11.5254
-"Same box, SEN0322",steady_40,-2.138,6.9954,3.3816,12.5304
-"Same box, SEN0322",steady_55,-1.3256,6.785,3.478,12.7314
-"Same box, SEN0322",steady_70,-0.9617,6.7686,3.6529,13.1023
-"Same box, SEN0322",peak_60,-0.5977,6.9709,4.0724,14.0204
+"Adopted: 3.7 L box, AO2, humidity corrected",steady_40,-1.5575,5.0147,2.5715,10.9524
+"Adopted: 3.7 L box, AO2, humidity corrected",steady_55,-0.7427,4.7242,2.567,10.9443
+"Adopted: 3.7 L box, AO2, humidity corrected",steady_70,-0.3619,4.6723,2.6219,11.0438
+"Adopted: 3.7 L box, AO2, humidity corrected",peak_60,0.0046,4.7676,2.769,11.3163
+"Adopted, same fixed power each time",steady_40,-1.5658,4.7371,1.9485,9.9156
+"Adopted, same fixed power each time",steady_55,-0.7506,4.4288,1.9435,9.908
+"Adopted, same fixed power each time",steady_70,-0.3695,4.3775,2.0212,10.0267
+"Adopted, same fixed power each time",peak_60,-0.0015,4.5023,2.2547,10.4022
+"Same box, no humidity correction",steady_40,4.3174,6.5422,2.6826,11.1552
+"Same box, no humidity correction",steady_55,5.0519,6.9667,2.671,11.1338
+"Same box, no humidity correction",steady_70,5.7416,7.4767,2.7263,11.2364
+"Same box, no humidity correction",peak_60,8.1995,9.5659,2.8889,11.5442
+"Same box, SEN0322",steady_40,-1.7526,6.9071,3.3928,12.5535
+"Same box, SEN0322",steady_55,-0.9535,6.739,3.4984,12.7742
+"Same box, SEN0322",steady_70,-0.5754,6.7476,3.6725,13.1443
+"Same box, SEN0322",peak_60,-0.2153,6.9588,4.0878,14.0547
 "On the mask, SEN0322, humidity corrected",steady_40,3.8687,8.3307,3.9561,13.7622
 "On the mask, SEN0322, humidity corrected",steady_55,3.9984,8.3085,3.9638,13.7791
 "On the mask, SEN0322, humidity corrected",steady_70,4.0221,8.3653,4.1243,14.1365

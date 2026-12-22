@@ -1,0 +1,131 @@
+# Design 2: Parts List
+
+**Everything needed to build [the box](2-box.md): about £323 including VAT and delivery.** Prices are from 22 December 2026. The same lines are in [parts.csv](../costs/parts.csv), and `python3 costs/total.py` adds them up.
+
+**Do not order yet.** Buy in [stages](2-box.md#staged-tests-all-without-a-person), starting with the oxygen cell.
+
+**S** seen on the seller's page. **X** from a search result, so check it. **E** estimate. AliExpress prices are listing prices that move daily, and the links open a search.
+
+## Where the money goes
+
+| Group | £ | Of which estimated |
+|---|---|---|
+| Oxygen cell and its converter | 59.99 | 10.00 |
+| Flow, humidity, pressure and temperature sensors | 23.70 | 0 |
+| Computer, screen, battery, fan and wiring | 41.50 | 14.00 |
+| Box and breathing hose | 79.72 | 8.00 |
+| Printing, fixings, seals and bench supplies | 63.19 | 56.00 |
+| Mask | 54.78 | 6.00 |
+| **Total** | **322.88** | **94.00** |
+
+### Ways to bring it down
+
+| Change | Saves | Cost of doing it |
+|---|---|---|
+| 3M 7502-pattern mask from AliExpress, £6.22 [X], in place of the Sundström | £48.56 | One outlet valve, not two. It may be too hard to breathe through at full effort, and a copy is possible |
+| Bench supplies from the kitchen | up to £11.00 | None |
+| Borrow a 44 mm hole saw | £7.19 | None |
+| **All three** | **about £67, leaving £256** | |
+
+## Bought parts
+
+### Sensors
+
+| Part | Qty | £ | Basis | Notes |
+|---|---|---|---|---|
+| [AO2 oxygen cell, AA428-210](https://www.spantech.co.uk/shop/aa428-210-oxygen-sensor-type-ao2-55201) | 1 | 42.00 | S | M16 thread. Similar "AO-02" parts differ. Lasts about two years |
+| Spantech delivery | | 8.00 | E | Not published |
+| [NAU7802 converter board](https://www.aliexpress.com/w/wholesale-nau7802.html) | 1 | 7.99 | X | £5.34 at DigiKey, but a small order there is likely to add £12 delivery |
+| Molex KK plug and crimps: 22-01-2035, 08-45-0110 | 1 | 2.00 | E | Never solder to the cell |
+| [SDP810-500Pa flow pressure sensor](https://www.aliexpress.com/w/wholesale-sdp810-500pa.html) | 1 | 15.89 | X | £28.88 at DigiKey. Must be the 500 Pa version with tube ports |
+| [BME280 board, 3.3 V](https://www.aliexpress.com/w/wholesale-bme280.html) | 1 | 3.59 | X | Gas pressure, and a second opinion on humidity. BMP280 boards look the same but have no humidity sensor |
+| [SHT45 board](https://www.aliexpress.com/w/wholesale-sht45.html) | 1 | 2.92 | X | Humidity beside the cell. [£10.50 plus delivery from Pimoroni](https://shop.pimoroni.com/products/adafruit-sensirion-sht45-precision-temperature-humidity-sensor-stemma-qt-qwiic) if the cheap one fails its check |
+| [DS18B20, TO-92](https://www.aliexpress.com/w/wholesale-ds18b20-to-92.html) | 1 | 1.30 | X | Gas temperature in the Venturi |
+
+**Check the cheap sensors before trusting them.** Seal each humidity board in a jar with damp table salt overnight. The air inside settles at about 75% humidity. Reject any that reads outside 72 to 78%. Compare the temperature sensors with each other in one closed box. Clones are common, and this finds a bad one for nothing.
+
+### Computer and power
+
+| Part | Qty | £ | Basis | Notes |
+|---|---|---|---|---|
+| [Waveshare ESP32-S3-LCD-2](https://www.aliexpress.com/w/wholesale-esp32-s3-lcd-2.html) | 1 | 15.29 | X | Computer, 2 inch screen, Wi-Fi, Bluetooth, USB-C and battery charger on one board. [Specification](https://www.waveshare.com/wiki/ESP32-S3-LCD-2) |
+| [Lithium battery 103665, 3,000 mAh](https://www.aliexpress.com/w/wholesale-103665-3000mah.html) | 1 | 7.33 | X | 65 × 36 × 10 mm, built-in protection, JST 1.25 plug. **Check the plug's polarity against the board first** |
+| [5 V boost board with an enable pin](https://www.aliexpress.com/w/wholesale-5v-boost-enable.html) | 1 | 1.74 | X | Feeds the fan and warmer |
+| [Fan, 40 × 40 × 10 mm, 5 V, black](https://www.aliexpress.com/w/wholesale-4010-fan-5v.html) | 1 | 3.14 | X | Ball bearing. Any with 32 mm hole spacing fits |
+| Rocker switch 13 × 8.7 mm, 12 mm lime push button, clear acrylic 50 × 38.5 × 2 mm | 1 each | 4.00 | E | |
+| Two 47 Ω 1 W resistors, 50 °C thermal cut-out, driver board | | 3.00 | E | The cut-out must break the warmer's supply by itself |
+| Wire, plugs, heat-shrink | | 3.00 | E | |
+| AliExpress delivery | | 4.00 | E | |
+
+### Box, hose and mask
+
+| Part | Qty | £ | Basis | Notes |
+|---|---|---|---|---|
+| [Ensto Cubo D DPCP162412T](https://www.ilecsys.co.uk/manufacturers/ensto/cubo-d/dpcp162412t) | 1 | 34.58 | S | 240 × 160 × 121 mm, light grey polycarbonate, clear lid with a seal. Six in stock |
+| iLECSYS delivery | | 9.54 | S | Their terms allow more for bulky items |
+| [Breathing hose, 35 mm, 1.19 m](https://www.cranlea.co.uk/product/breathing-tube-eva-35mm/) | 1 | 27.60 | S | Made for breathing equipment. Measure its cuff before printing the port |
+| Cranlea delivery | | 8.00 | E | |
+| [Sundström SR 100 half mask, M/L](https://www.thesafetysupplycompany.co.uk/p/8827764/sundstrom---sr100-adjustable-silicone-half-mask---mediumlarge---mask-only---sh-l10022a.html) | 1 | 48.78 | S | Silicone, one inlet valve, two outlet valves, straps included. Used with no filter. [Why this one](2-box.md#the-mask-and-its-valves) |
+| Mask delivery | | 6.00 | E | |
+
+### Making
+
+| Part | £ | Basis | Notes |
+|---|---|---|---|
+| PETG, about 0.9 kg with reprints | 20.00 | E | Counted by weight. Three full reels would be about £60 to £70 |
+| Screws, nuts and inserts | 8.00 | E | [Exact list below](#fixings-and-seals) |
+| O-rings and silicone cord | 5.00 | E | |
+| Silicone tube 4 × 6 mm, about 1 m, and brass tube 5 mm | 5.00 | E | |
+| Rubber feet, foam pads, neutral-cure silicone sealant | 7.00 | E | Not acetic sealant, which gives off vinegar fumes |
+| 44 mm hole saw | 7.19 | X | One saw cuts all three large holes |
+| Bench supplies: two tubs, 60 mL syringe, bicarbonate, citric acid | 11.00 | E | |
+
+## Fixings and seals
+
+Counted from the model. Black button-head screws throughout.
+
+| Item | Qty | Where |
+|---|---|---|
+| M3 × 12 | 8 | Inlet port and Venturi, four each, into their inner rings |
+| M3 × 10 | 12 | Console to cartridge 4, console cover 4, splash guard 4 |
+| M3 × 16, with M3 nuts | 4 | Fan to baffle |
+| M3 × 8 | 2 | Baffle to cartridge |
+| M4 × 8 | 2 | Feet, through the box's own wall-mounting holes |
+| M2 × 8 self-tapping | 4 | Screen frame to cover |
+| M2 × 5 | 4 | Frame to the computer board. Check the thread in its brass pillars |
+| M2 × 5 self-tapping | about 10 | Small circuit boards |
+| M3 brass inserts, 5 mm deep or less | 22 | Rings 8, cartridge 8, baffle mount 2, console 4 |
+| M4 brass inserts | 2 | Feet |
+| O-ring 48 × 3 mm | 4 | Both sides of the wall at the inlet and outlet |
+| O-ring 16 × 1.5 mm | 1 | Drain |
+| O-ring 18 × 2 mm | 1 | CO₂ blanking plug |
+| Silicone cord, 1.5 mm | 300 mm | Between the cartridge and the box roof |
+| Brass tube, 5 mm outside, 0.45 mm wall | about 60 mm | Two pressure taps and the drain |
+
+## Printed parts
+
+Eighteen files, about 600 g if solid. All fit a 256 mm bed, and each STL lies print side down. PETG throughout, because PLA softens near a warm sensor pocket.
+
+| Colour | Parts |
+|---|---|
+| Graphite | [Venturi](../cad/stl/venturi.stl), [sensor cartridge](../cad/stl/sensor_cartridge.stl), [splash guard](../cad/stl/splash_guard.stl), [inlet ring](../cad/stl/inlet_ring.stl), [outlet ring](../cad/stl/outlet_ring.stl), [console tray](../cad/stl/pod_tray.stl), [console cover](../cad/stl/pod_cover.stl), [screen frame](../cad/stl/screen_frame.stl), [left foot](../cad/stl/foot_left.stl), [right foot](../cad/stl/foot_right.stl), [drain](../cad/stl/drain_body.stl) |
+| Lime | [Inlet port](../cad/stl/inlet_port.stl), [outlet guard](../cad/stl/outlet_trim.stl), [CO₂ blanking plug](../cad/stl/co2_blank.stl), [console trim](../cad/stl/pod_trim.stl), [lettering](../cad/stl/pod_lettering.stl), [drain nut](../cad/stl/drain_nut.stl) |
+| Clear | [Baffle](../cad/stl/baffle.stl) |
+
+- **The lettering is inlaid.** Print it with the cover in one two-colour job.
+- **Print gas-tight parts slowly,** with at least four walls. Test the cartridge and ports for leaks.
+- **Not drawn yet:** the shroud that joins the mask to the hose. It needs the real mask in hand to measure.
+
+## Wiring
+
+| From | To | Link |
+|---|---|---|
+| Oxygen cell | NAU7802, in the console | Its own plug and a short shielded or twisted pair |
+| NAU7802, BME280, SHT45, SDP810 | Computer | One shared I²C bus. Their addresses do not clash |
+| DS18B20 | Computer | One wire, with a 4.7 kΩ resistor to 3.3 V |
+| Battery | Rocker switch, then the computer's battery socket | The computer charges it |
+| Battery line | 5 V boost, enabled by the computer | Fan, and the warmer through the driver and cut-out |
+
+**The power switch must be on to charge,** because it sits in the battery's own lead. The screen should say so when USB is connected.
+
+The socket pins freed by leaving off the board's camera carry the sensors. Pin numbers will be fixed with the first firmware.

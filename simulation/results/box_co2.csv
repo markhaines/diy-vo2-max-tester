@@ -1,17 +1,17 @@
 design,window,vo2_rmse_pct,vo2_session_sd_pct,true_rer,rer_rmse,rer_session_sd,fat_share_rmse_points
-"Adopted: 5 L box, AO2, humidity corrected",steady_40,5.1269,2.5625,0.818,nan,nan,nan
-"Adopted: 5 L box, AO2, humidity corrected",steady_55,4.7815,2.5577,0.868,nan,nan,nan
-"Adopted: 5 L box, AO2, humidity corrected",steady_70,4.7002,2.6124,0.91,nan,nan,nan
-"Adopted: 5 L box, AO2, humidity corrected",peak_60,4.7655,2.7593,1.1,nan,nan,nan
-"Thermal CO2 (STC31-C), maker's breath accuracy",steady_40,4.9417,2.1189,0.818,0.0568,0.0363,18.9266
-"Thermal CO2 (STC31-C), maker's breath accuracy",steady_55,4.6311,2.1569,0.868,0.0582,0.0371,19.4057
-"Thermal CO2 (STC31-C), maker's breath accuracy",steady_70,4.6192,2.2951,0.91,0.062,0.0398,20.6595
-"Thermal CO2 (STC31-C), maker's breath accuracy",peak_60,5.0156,2.759,1.1,0.0844,0.0554,28.1201
-"Infrared CO2 (ExplorIR), as delivered",steady_40,4.8553,2.0188,0.818,0.0376,0.0212,12.5438
-"Infrared CO2 (ExplorIR), as delivered",steady_55,4.5359,2.0551,0.868,0.0395,0.0223,13.1576
-"Infrared CO2 (ExplorIR), as delivered",steady_70,4.5112,2.1866,0.91,0.0423,0.0245,14.1054
-"Infrared CO2 (ExplorIR), as delivered",peak_60,4.8402,2.6024,1.1,0.0573,0.0351,19.0885
-"Either CO2 sensor, checked against known mixtures",steady_40,4.8337,1.9928,0.818,0.0313,0.0155,10.4382
-"Either CO2 sensor, checked against known mixtures",steady_55,4.5117,2.028,0.868,0.0334,0.0167,11.1363
-"Either CO2 sensor, checked against known mixtures",steady_70,4.4832,2.1573,0.91,0.036,0.0189,11.9937
-"Either CO2 sensor, checked against known mixtures",peak_60,4.7939,2.5599,1.1,0.0485,0.0279,16.1573
+"Adopted: 3.7 L box, AO2, humidity corrected",steady_40,5.0147,2.5715,0.818,nan,nan,nan
+"Adopted: 3.7 L box, AO2, humidity corrected",steady_55,4.7242,2.567,0.868,nan,nan,nan
+"Adopted: 3.7 L box, AO2, humidity corrected",steady_70,4.6723,2.6219,0.91,nan,nan,nan
+"Adopted: 3.7 L box, AO2, humidity corrected",peak_60,4.7676,2.769,1.1,nan,nan,nan
+"Thermal CO2 (STC31-C), maker's breath accuracy",steady_40,4.8184,2.1247,0.818,0.0566,0.0362,18.8689
+"Thermal CO2 (STC31-C), maker's breath accuracy",steady_55,4.5649,2.1632,0.868,0.058,0.037,19.3484
+"Thermal CO2 (STC31-C), maker's breath accuracy",steady_70,4.5839,2.3018,0.91,0.0618,0.0397,20.599
+"Thermal CO2 (STC31-C), maker's breath accuracy",peak_60,5.0115,2.7665,1.1,0.0841,0.0553,28.0365
+"Infrared CO2 (ExplorIR), as delivered",steady_40,4.7305,2.0249,0.818,0.0376,0.0212,12.518
+"Infrared CO2 (ExplorIR), as delivered",steady_55,4.4691,2.0617,0.868,0.0394,0.0222,13.1321
+"Infrared CO2 (ExplorIR), as delivered",steady_70,4.4759,2.1936,0.91,0.0422,0.0244,14.0787
+"Infrared CO2 (ExplorIR), as delivered",peak_60,4.8369,2.6103,1.1,0.0572,0.035,19.0512
+"Either CO2 sensor, checked against known mixtures",steady_40,4.7086,1.999,0.818,0.0313,0.0154,10.4249
+"Either CO2 sensor, checked against known mixtures",steady_55,4.4447,2.0347,0.868,0.0334,0.0167,11.123
+"Either CO2 sensor, checked against known mixtures",steady_70,4.448,2.1644,0.91,0.0359,0.0188,11.9798
+"Either CO2 sensor, checked against known mixtures",peak_60,4.791,2.5679,1.1,0.0484,0.0278,16.1376
