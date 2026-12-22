@@ -6,9 +6,9 @@ Answer these first. They change the design or the cost.
 
 | # | Question | Why it matters | Current assumption |
 |---|---|---|---|
-| 1 | What should it tell you? A VO₂max figure, a trend, fuel mix, or the fun of building it? | Picks the path. See [options](options.md) | A trend, plus the fun |
-| 2 | What is the most you would spend, including a £50 to £100 margin? | Design 2 is £198, design 3 is £269 to £357 | £200, set before CO₂ was wanted |
-| 3 | Is CO₂ essential, or nice to have? | Adds £71 to £160. A trustworthy figure may also need £250 to £300 of certified gas | Leave a port, decide after the oxygen test |
+| 1 | What should it tell you? A VO₂max figure, a trend, fuel mix, or the fun of building it? | Picks the path. See [options](options.md) | A trend and training thresholds, plus the fun |
+| 2 | What is the most you would spend, including a £50 to £100 margin? | Design 2 is £198, design 3 is £269 to £357 | £200, which fits design 2 only just |
+| 3 | Is CO₂ essential, or nice to have? | Adds £71 to £160. A trustworthy figure may also need £250 to £300 of certified gas | Probably not needed. Leave a blanked port. [Lactate](lactate.md) gives thresholds, but not fuel mix |
 | 4 | **Mask or mouthpiece?** | A mouthpiece with a nose clip has no face seal to leak and can be spat out if a valve sticks. A mask is more comfortable and lets you talk | Mask |
 | 5 | Which mask size? | A second one costs about £15 | One size, not chosen |
 | 6 | Indoors on one bike only? | Moving about rules out the box | Yes |

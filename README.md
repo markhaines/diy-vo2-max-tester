@@ -2,7 +2,7 @@
 
 **A home-built, 3D printed meter that estimates how much oxygen a cyclist uses on an indoor bike.** This repository holds the research, three possible designs, a priced parts list for each, and a simulation that predicts how well each would work.
 
-> **Status, 22 December 2026: choosing a design.** Nothing has been bought, printed or tested. Every accuracy figure is a prediction. **Nobody should breathe through any version until an independent person has assessed the breathing circuit.**
+> **Status, 22 December 2026: leaning towards design 2, without CO₂.** The rider's own lactate meter would supply the thresholds instead: [how lactate fits in](docs/lactate.md). Nothing has been bought, printed or tested. Every accuracy figure is a prediction. **Nobody should breathe through any version until an independent person has assessed the breathing circuit.**
 
 **Want to explore it with your own AI?** Copy the prompt in [HANDOFF.md](HANDOFF.md) into ChatGPT, Claude or similar.
 
@@ -19,7 +19,7 @@
 
 Errors are at 70% effort. How they were worked out, and why the lab is still the best route to one trustworthy number: [options and trade-offs](docs/options.md).
 
-**Current recommendation:** build the box, with room for a CO₂ sensor. Test the oxygen cell first. Buy the CO₂ sensor once the cell passes, because a poor oxygen reading spoils the CO₂ result too.
+**Current recommendation:** build the box, with a blanked port so a CO₂ sensor could be added later. Test the oxygen cell first.
 
 ## How the Box Works
 
@@ -45,6 +45,7 @@ flowchart LR
 | [docs/story.md](docs/story.md) | What was done, in order, and what changed our minds |
 | [docs/options.md](docs/options.md) | The paths compared: cost, accuracy, weaknesses |
 | [docs/open-questions.md](docs/open-questions.md) | Decisions to make and facts still missing |
+| [docs/lactate.md](docs/lactate.md) | Plan for lactate, power, heart rate and VO₂ in one report |
 | [designs/](designs) | One page per design |
 | [costs/](costs) | [parts.csv](costs/parts.csv) prices every design. `python3 costs/total.py` adds them up |
 | [research/](research/README.md) | The full review: other projects, lab systems, sensors, maths, safety, sources |

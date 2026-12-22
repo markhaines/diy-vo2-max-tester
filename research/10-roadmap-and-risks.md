@@ -43,7 +43,7 @@ Doing the same humid-air step with a SEN0322 would also settle how large the pub
 
 Stage sums are rounded up and allow some rework, so they exceed the parts table slightly.
 
-Software order: raw logger, then offline calculation using the [tested equations](../simulation/vo2sim/physics.py), then session report with uncertainty. Zwift, Bluetooth and FIT come last.
+Software order: raw logger, then offline calculation using the [tested equations](../simulation/vo2sim/physics.py), then session report with uncertainty. Zwift and Bluetooth come last. FIT import moves earlier, because the [lactate report](../docs/lactate.md) needs power and heart rate and can be built before the box.
 
 ## Risk register
 
