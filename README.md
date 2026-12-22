@@ -1,17 +1,55 @@
-# DIY VO₂ Max Tester
+# VO2MAX 3000
 
-Can a home-built instrument track changes in oxygen uptake on an indoor bike?
+**A home-built, 3D printed meter that estimates how much oxygen a cyclist uses on an indoor bike.** This repository holds the research, three possible designs, a priced parts list for each, and a simulation that predicts how well each would work.
 
-**Keep [Zanppa](https://github.com/zanppa/VO2Max/blob/fd9d4d23c226db82083edc773c42148b402ae845/README.md) as the bench reference. Hold the parts order.** Its pressure sensor fits a documented manifold and the firmware is available. The open question is whether the oxygen sensor sees a representative sample of all the air leaving the mask.
+> **Status, 22 December 2026: choosing a design.** Nothing has been bought, printed or tested. Every accuracy figure is a prediction. **Nobody should breathe through any version until an independent person has assessed the breathing circuit.**
 
-[Design review](docs/design-review.md) · [Mask fit and UK parts](docs/parts-and-fit.md) · [Original video and sourcing notes](https://github.com/markhaines/diy-vo2-max-tester/blob/45970792cbf3b1eac05b49e57e4160cdef1b4ce1/README.md)
+**Want to explore it with your own AI?** Copy the prompt in [HANDOFF.md](HANDOFF.md) into ChatGPT, Claude or similar.
 
-## Before Buying Anything
+## The Paths
 
-1. Check access to calibrated flow equipment, reference gases and an independent assessment of the breathing circuit. The three sensors alone cost about £87 including UK VAT.
-2. Reproduce the firmware build. Test the calculation with unequal breaths and missing samples. The [worked example](docs/design-review.md#two-calculations-need-checking-before-any-order) gives two different answers for the same four litres.
-3. Resolve the mask interface. The [3M HF-300 filter thread](docs/parts-and-fit.md#why-the-3m-hf-300-does-not-fit-the-plan) carries incoming air. The meter needs exhaled air.
+| | [1. On the mask](designs/1-mask-mounted.md) | [2. Box](designs/2-box.md) | [3. Box with CO₂](designs/3-box-with-co2.md) | 4. Park it |
+|---|---|---|---|---|
+| What it is | The original idea: sensors on the face, with the maths fixed | A hose carries breath to a box beside the bike | Design 2 plus a CO₂ sensor in the box | One lab test a year and a power meter |
+| Parts | £174 | £198 | **£269** thermal, **£357** infrared | £30 to £244 a test |
+| Likely error in VO₂ [sim] | 8.4% | **4.7%** | 4.5 to 4.6% | 4 to 6%, from published tests |
+| Change it can show between two tests [sim] | 14% | **11%** | about 10 to 11% | Power shows progress |
+| Shows fuel mix and effort (RER) | No | No | **Yes, roughly** | Yes, in the lab |
+| Main weakness | Warm, wet breath on the sensors | Bulky, with a hose to manage | RER is only as good as the oxygen cell | No gadget |
 
-## Project Status
+Errors are at 70% effort. How they were worked out, and why the lab is still the best route to one trustworthy number: [options and trade-offs](docs/options.md).
 
-Research only, reviewed 19 December 2026. No hardware has been validated here. Keep prototypes off the face. The [Matluck v0.8 mock-up](https://github.com/matluck/VO2Max_v2/blob/6cd449090b0bedcc29ae1ede677e926686eb643c/models/prototypes/v0.8/README.md) deliberately blocks the airway. Use a supervised exercise lab for a maximal test.
+**Current recommendation:** build the box, with room for a CO₂ sensor. Test the oxygen cell first. Buy the CO₂ sensor once the cell passes, because a poor oxygen reading spoils the CO₂ result too.
+
+## How the Box Works
+
+```mermaid
+flowchart LR
+    M["Mask or mouthpiece<br/>two one-way valves"] -->|32 mm hose| B["5 L box<br/>baffles, fan, drain"]
+    B --> S["Warmed pocket<br/>oxygen, humidity, pressure"]
+    B -.-> C2["CO₂ sensor<br/>design 3 only"]
+    B --> V["Printed Venturi<br/>flow and gas temperature"]
+    V --> X["Back to a<br/>ventilated room"]
+    S --> P["Pico 2"]
+    C2 -.-> P
+    V --> P
+    P -->|USB| C["Computer<br/>logs and calculates"]
+```
+
+[See the illustrated one-page concept sheet](media/VO2MAX-3000.pdf) (PDF, design 2).
+
+## Find Your Way Around
+
+| Folder | What is in it |
+|---|---|
+| [docs/story.md](docs/story.md) | What was done, in order, and what changed our minds |
+| [docs/options.md](docs/options.md) | The paths compared: cost, accuracy, weaknesses |
+| [docs/open-questions.md](docs/open-questions.md) | Decisions to make and facts still missing |
+| [designs/](designs) | One page per design |
+| [costs/](costs) | [parts.csv](costs/parts.csv) prices every design. `python3 costs/total.py` adds them up |
+| [research/](research/README.md) | The full review: other projects, lab systems, sensors, maths, safety, sources |
+| [simulation/](simulation/README.md) | Code behind every figure marked [sim] |
+| [media/](media/concept-sheet/README.md) | Concept sheet, artwork and prompts |
+| [AGENTS.md](AGENTS.md) | Rules for any AI working in this repository |
+
+**Labels used throughout:** [sim] simulated from mostly judged error budgets, [calc] calculated, [maker] the manufacturer's claim. Prices are UK, including VAT.

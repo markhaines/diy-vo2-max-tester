@@ -1,0 +1,9 @@
+change,cost_gbp,peak_rmse_pct,peak_session_sd_pct,rmse_points_gained_per_100gbp
+design A as drawn,0.0,3.9916,2.4334,
+SEN0322 in place of the medical cell,-25.0,6.3769,3.876,
+leak check that halves the leak,0.0,3.9678,2.3922,
+flow element moved to the inspired side,0.0,3.7658,2.2036,
+nitrogen rig and one certified O2 check,540.0,3.2552,2.2718,0.1364
+own 3 L syringe used every session instead of borrowed once,335.0,3.7811,2.3794,0.0628
+thermal-conductivity CO2,61.0,4.2363,2.3348,-0.4011
+"NDIR CO2, span-calibrated",546.0,3.9699,2.1044,0.004

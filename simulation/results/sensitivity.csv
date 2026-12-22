@@ -1,0 +1,111 @@
+design,error,build_sd,session_sd,vo2_sd_pct_absolute,vo2_sd_pct_session
+"Compact on the mask, corrected maths",flow_gain,0.01,0.007,1.3005,0.7866
+"Compact on the mask, corrected maths",cd_re,2.0,0.0,0.6891,0.0
+"Compact on the mask, corrected maths",dp_zero,0.0,0.1,0.1505,0.1495
+"Compact on the mask, corrected maths",leak,0.0,0.01,0.646,0.6186
+"Compact on the mask, corrected maths",fio2,0.0,0.02,0.0199,0.0697
+"Compact on the mask, corrected maths",rer,0.083,0.083,2.5098,1.7997
+"Compact on the mask, corrected maths",o2_span,0.2,0.1,5.3819,2.34
+"Compact on the mask, corrected maths",o2_drift,0.0,0.1,2.2402,2.2233
+"Compact on the mask, corrected maths",o2_noise,0.0,0.05,0.1635,0.1725
+"Compact on the mask, corrected maths",t_cell,1.0,2.0,2.359,2.1809
+"Compact on the mask, corrected maths",rh_cell,0.0,0.05,0.488,0.4094
+"Compact on the mask, corrected maths",t_meter,0.5,1.0,0.4972,0.4144
+"Compact on the mask, corrected maths",p_cell,0.0,0.5,0.0,0.0
+"Compact on the mask, corrected maths",backflow,0.0,0.01,0.5683,0.6088
+"On the mask, with design A's cell and climate sensing",flow_gain,0.01,0.007,1.3032,0.7882
+"On the mask, with design A's cell and climate sensing",cd_re,2.0,0.0,0.6936,0.0
+"On the mask, with design A's cell and climate sensing",dp_zero,0.0,0.03,0.0514,0.0514
+"On the mask, with design A's cell and climate sensing",leak,0.0,0.01,0.6425,0.6153
+"On the mask, with design A's cell and climate sensing",fio2,0.0,0.02,0.4361,0.4246
+"On the mask, with design A's cell and climate sensing",rer,0.083,0.083,2.5149,1.8034
+"On the mask, with design A's cell and climate sensing",o2_span,0.1,0.04,2.5906,0.9388
+"On the mask, with design A's cell and climate sensing",o2_drift,0.0,0.04,0.8848,0.885
+"On the mask, with design A's cell and climate sensing",o2_noise,0.0,0.02,0.0702,0.0711
+"On the mask, with design A's cell and climate sensing",t_cell,0.2,0.2,0.2869,0.2051
+"On the mask, with design A's cell and climate sensing",rh_cell,0.01,0.01,0.1465,0.1014
+"On the mask, with design A's cell and climate sensing",t_meter,0.5,1.0,0.4982,0.4152
+"On the mask, with design A's cell and climate sensing",p_cell,0.0,0.3,0.1358,0.1349
+"On the mask, with design A's cell and climate sensing",backflow,0.0,0.01,0.565,0.6051
+"A: expired flow, chamber, O2 only",flow_gain,0.01,0.007,1.2607,0.7626
+"A: expired flow, chamber, O2 only",cd_re,2.0,0.0,0.6268,0.0
+"A: expired flow, chamber, O2 only",dp_zero,0.0,0.03,0.0846,0.0844
+"A: expired flow, chamber, O2 only",leak,0.0,0.01,0.621,0.5947
+"A: expired flow, chamber, O2 only",fio2,0.0,0.02,0.4375,0.4259
+"A: expired flow, chamber, O2 only",rer,0.083,0.083,2.4331,1.7447
+"A: expired flow, chamber, O2 only",o2_span,0.1,0.04,2.5062,0.9082
+"A: expired flow, chamber, O2 only",o2_drift,0.0,0.04,0.8594,0.8596
+"A: expired flow, chamber, O2 only",o2_noise,0.0,0.02,0.0746,0.0769
+"A: expired flow, chamber, O2 only",t_cell,0.2,0.2,0.2293,0.1639
+"A: expired flow, chamber, O2 only",rh_cell,0.01,0.01,0.2332,0.1661
+"A: expired flow, chamber, O2 only",p_cell,0.0,0.3,0.1367,0.1358
+"A: expired flow, chamber, O2 only",t_meter,0.5,1.0,0.3957,0.3298
+"B without CO2: inspired flow, spanned O2",flow_gain,0.01,0.007,1.2617,0.7631
+"B without CO2: inspired flow, spanned O2",cd_re,2.0,0.0,0.755,0.0
+"B without CO2: inspired flow, spanned O2",dp_zero,0.0,0.03,0.0716,0.071
+"B without CO2: inspired flow, spanned O2",leak,0.0,0.01,0.6225,0.596
+"B without CO2: inspired flow, spanned O2",fio2,0.0,0.02,0.4392,0.4276
+"B without CO2: inspired flow, spanned O2",rer,0.083,0.083,1.9902,1.4286
+"B without CO2: inspired flow, spanned O2",o2_span,0.04,0.03,1.1489,0.6843
+"B without CO2: inspired flow, spanned O2",o2_drift,0.0,0.03,0.6474,0.6475
+"B without CO2: inspired flow, spanned O2",o2_noise,0.0,0.02,0.0746,0.0769
+"B without CO2: inspired flow, spanned O2",t_cell,0.2,0.2,0.1911,0.1366
+"B without CO2: inspired flow, spanned O2",rh_cell,0.01,0.01,0.3667,0.2613
+"B without CO2: inspired flow, spanned O2",p_cell,0.0,0.3,0.1372,0.1363
+"B without CO2: inspired flow, spanned O2",t_meter,0.3,0.3,0.1004,0.0665
+B with thermal-conductivity CO2,flow_gain,0.01,0.007,1.2617,0.7631
+B with thermal-conductivity CO2,cd_re,2.0,0.0,0.755,0.0
+B with thermal-conductivity CO2,dp_zero,0.0,0.03,0.0716,0.071
+B with thermal-conductivity CO2,leak,0.0,0.01,0.6225,0.596
+B with thermal-conductivity CO2,fio2,0.0,0.02,0.4564,0.4444
+B with thermal-conductivity CO2,rer,0.083,0.083,0.0,0.0
+B with thermal-conductivity CO2,o2_span,0.04,0.03,1.4222,0.8469
+B with thermal-conductivity CO2,o2_drift,0.0,0.03,0.8013,0.8014
+B with thermal-conductivity CO2,o2_noise,0.0,0.02,0.0924,0.0952
+B with thermal-conductivity CO2,t_cell,0.2,0.2,0.2366,0.1691
+B with thermal-conductivity CO2,rh_cell,0.01,0.01,0.4538,0.3234
+B with thermal-conductivity CO2,p_cell,0.0,0.3,0.1698,0.1688
+B with thermal-conductivity CO2,t_meter,0.3,0.3,0.1004,0.0665
+B with thermal-conductivity CO2,co2_bias,0.15,0.15,1.1395,0.8396
+"B: inspired flow, spanned O2 and NDIR CO2",flow_gain,0.01,0.007,1.2617,0.7631
+"B: inspired flow, spanned O2 and NDIR CO2",cd_re,2.0,0.0,0.755,0.0
+"B: inspired flow, spanned O2 and NDIR CO2",dp_zero,0.0,0.03,0.0716,0.071
+"B: inspired flow, spanned O2 and NDIR CO2",leak,0.0,0.01,0.6225,0.596
+"B: inspired flow, spanned O2 and NDIR CO2",fio2,0.0,0.02,0.4564,0.4444
+"B: inspired flow, spanned O2 and NDIR CO2",rer,0.083,0.083,0.0,0.0
+"B: inspired flow, spanned O2 and NDIR CO2",o2_span,0.04,0.03,1.4222,0.8469
+"B: inspired flow, spanned O2 and NDIR CO2",o2_drift,0.0,0.03,0.8013,0.8014
+"B: inspired flow, spanned O2 and NDIR CO2",o2_noise,0.0,0.02,0.0924,0.0952
+"B: inspired flow, spanned O2 and NDIR CO2",t_cell,0.2,0.2,0.2366,0.1691
+"B: inspired flow, spanned O2 and NDIR CO2",rh_cell,0.01,0.01,0.4538,0.3234
+"B: inspired flow, spanned O2 and NDIR CO2",p_cell,0.0,0.3,0.1698,0.1688
+"B: inspired flow, spanned O2 and NDIR CO2",t_meter,0.3,0.3,0.1004,0.0665
+"B: inspired flow, spanned O2 and NDIR CO2",co2_bias,0.05,0.05,0.3801,0.2799
+"C: B plus dried sample, certified gases",flow_gain,0.005,0.005,0.727,0.5451
+"C: B plus dried sample, certified gases",cd_re,0.5,0.0,0.1897,0.0
+"C: B plus dried sample, certified gases",dp_zero,0.0,0.03,0.0716,0.071
+"C: B plus dried sample, certified gases",leak,0.0,0.005,0.3105,0.2973
+"C: B plus dried sample, certified gases",fio2,0.0,0.02,0.4564,0.4444
+"C: B plus dried sample, certified gases",rer,0.083,0.083,0.0,0.0
+"C: B plus dried sample, certified gases",o2_span,0.03,0.02,1.029,0.5646
+"C: B plus dried sample, certified gases",o2_drift,0.0,0.02,0.5342,0.5343
+"C: B plus dried sample, certified gases",o2_noise,0.0,0.01,0.0462,0.0476
+"C: B plus dried sample, certified gases",t_cell,0.2,0.2,0.0774,0.0554
+"C: B plus dried sample, certified gases",rh_cell,0.01,0.01,0.4457,0.3176
+"C: B plus dried sample, certified gases",p_cell,0.0,0.3,0.1698,0.1688
+"C: B plus dried sample, certified gases",t_meter,0.3,0.3,0.1004,0.0665
+"C: B plus dried sample, certified gases",co2_bias,0.03,0.03,0.2281,0.168
+"DIY breath-by-breath, fast two-gas",flow_gain,0.01,0.007,1.2484,0.7551
+"DIY breath-by-breath, fast two-gas",cd_re,2.0,0.0,0.7105,0.0
+"DIY breath-by-breath, fast two-gas",dp_zero,0.0,0.03,0.0691,0.0688
+"DIY breath-by-breath, fast two-gas",leak,0.0,0.01,0.6156,0.5894
+"DIY breath-by-breath, fast two-gas",fio2,0.0,0.02,0.4568,0.4447
+"DIY breath-by-breath, fast two-gas",o2_span,0.03,0.02,1.0582,0.5807
+"DIY breath-by-breath, fast two-gas",o2_drift,0.0,0.02,0.5474,0.5475
+"DIY breath-by-breath, fast two-gas",o2_noise,0.0,0.01,0.0457,0.0465
+"DIY breath-by-breath, fast two-gas",co2_bias,0.05,0.05,0.4644,0.3418
+"DIY breath-by-breath, fast two-gas",t_cell,0.2,0.2,0.0543,0.0388
+"DIY breath-by-breath, fast two-gas",rh_cell,0.01,0.01,0.2944,0.2097
+"DIY breath-by-breath, fast two-gas",p_cell,0.0,0.3,0.1769,0.1758
+"DIY breath-by-breath, fast two-gas",t_meter,0.5,1.0,0.4773,0.3978
+"DIY breath-by-breath, fast two-gas",sync,0.02,0.03,4.4397,3.7024
