@@ -1,6 +1,6 @@
 # The Story So Far
 
-All of this happened on paper between 19 and 22 December 2026. No parts have been bought and nobody has been tested.
+All of this happened on paper between 19 and 23 December 2026. No parts have been bought and nobody has been tested.
 
 | Step | What was done | What came out |
 |---|---|---|
@@ -12,7 +12,9 @@ All of this happened on paper between 19 and 22 December 2026. No parts have bee
 | 6. Back to the video | Read the lab comparison off the video's own graphs | The home reading was about 21% high. That moved the humidity test to the front |
 | 7. CO₂ | Priced and simulated a CO₂ sensor in the box | [Design 3](../designs/3-box-with-co2.md). It is practical because the box is slow and cool enough for cheaper sensors |
 | 8. Lactate | Found that a lactate step test and the box need the same 5-minute stages | [One report for both](lactate.md). CO₂ probably dropped |
-| **9. Now** | Leaning towards design 2 | **Agree the plan, then test the oxygen cell** |
+| 9. The hardware | Chose design 2, parked CO₂, added a screen and battery, and drew every printed part | [Model](../cad/README.md), [renders](../designs/2-box.md#detailed-views) and [parts list](../designs/2-box-parts.md). The honest price came to about £323 |
+| 10. Version 1 | Took the savings: a £6 mask, a borrowed hole saw and kitchen supplies | About £260. The better mask is a later upgrade |
+| **11. Now** | Hardware drawn, nothing bought | **Buy and test the oxygen cell** |
 
 ## What Changed Our Minds
 
@@ -20,7 +22,9 @@ All of this happened on paper between 19 and 22 December 2026. No parts have bee
 - **Water vapour matters more than expected.** The oxygen cell responds to pressure, and moisture takes up some of it. Left uncorrected, the reading comes out 7 to 17% high [calc].
 - **The box does not win on noise.** With the same good oxygen cell, box and mask repeat equally well [sim]. The box wins on dry sensors, a steadier average, weight off the face and room to test each part.
 - **The video cuts both ways.** One scale factor made its later readings match the lab within about 2%. A simple mask can therefore show a trend within one session. It was one rider on separate days with no repeat, so it does not prove accuracy.
-- **£1,403 bought proof.** Most of the gap to £198 is calibration equipment. The cheap version measures the same things with less certainty about the answer.
+- **£1,403 bought proof.** Most of the gap to the box is calibration equipment. The cheap version measures the same things with less certainty about the answer.
+- **£198 was too low.** It counted a £6 food box, a pool hose for bench use only, and guesses for screws and filament. Drawing the parts showed the real list.
+- **The first mask valves were probably too narrow.** No seller published how hard they are to breathe through. A respirator mask replaced them, because its valves have been measured.
 - **CO₂ was left out for cost.** The review priced only a fast £246 sensor. Behind a mixing box a slower one is enough, and that reopened the question.
 
 ## How Sure We Are
@@ -32,4 +36,4 @@ These are judgements.
 | The published designs should not be built unchanged | 90% |
 | A box suits a fixed bike better than sensors on the mask | 75%, down from 80% after the video |
 | Uncorrected water vapour explains much of the video's 21% | 65% |
-| A £200 build will track changes as well as the simulation says | Unknown until the bench tests |
+| The box will track changes as well as the simulation says | Unknown until the bench tests |

@@ -2,7 +2,7 @@
 
 [Open the one-page PDF](../VO2MAX-3000.pdf) · [Read the design](../../designs/2-box.md)
 
-The [product close-up](VO2MAX-3000-product.png) and [indoor cycling scene](VO2MAX-3000-cycling.png) are concept renders of design 2, without a CO₂ sensor. The [image prompts](prompts.md) record the art direction. Any dimensions in the prompts describe the appearance only. The proposed breathing circuit still needs an independent safety review.
+The [product close-up](VO2MAX-3000-product.png) and [indoor cycling scene](VO2MAX-3000-cycling.png) are concept renders of design 2, without a CO₂ sensor. The [image prompts](prompts.md) record the art direction. Any dimensions in the prompts describe the appearance only.
 
 ## Rebuild the PDF
 

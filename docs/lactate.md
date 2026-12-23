@@ -1,6 +1,6 @@
 # Lactate in the Analysis
 
-**Blood lactate joins VO₂, power and heart rate in one session report.** The rider already owns a handheld meter, so it adds no parts to the box. This is a plan: no analysis software exists yet.
+**A side project, separate from the hardware.** Blood lactate joins VO₂, power and heart rate in one session report. The rider already owns a handheld meter, so it adds no parts to the box. This is a plan: no analysis software exists yet.
 
 ## Why It Fits Design 2
 
@@ -16,7 +16,7 @@ A lactate step test uses 5-minute steady stages. [Design 2](../designs/2-box.md#
 
 | Data | Source |
 |---|---|
-| Raw box readings | USB log, as already planned |
+| Raw box readings | The box's own log, over Wi-Fi or USB-C |
 | Power and heart rate | FIT file from the training app, lined up with the box log by time |
 | Lactate | Typed in: stage, mmol/L, and a flag for a suspect sample |
 | Conditions | Food, caffeine, room temperature, strip batch |

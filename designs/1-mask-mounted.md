@@ -74,7 +74,6 @@ The uncorrected version reads about 20% high at peak. The video's home reading w
 - **It has to match each oxygen reading to the right part of a breath,** with a sensor slower than the breath.
 - Weight and wires on the face at maximal effort.
 - **A poor place for CO₂.** A cheap thermal sensor needs steady temperature and no condensation. A mask offers neither.
-- The same [independent safety assessment](../research/07-validation-and-safety.md) is needed before anyone wears it.
 
 ## If You Choose This One
 

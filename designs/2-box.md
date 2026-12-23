@@ -1,19 +1,46 @@
 # Design 2: VO2MAX 3000, the box
 
-**The leading design: one box beside the bike, one mask size, £197.52 of parts against a £200 limit.** It was chosen on 19 December 2026 as the best oxygen trend for the money. CO₂ was considered again on 22 December and is probably not needed: [design 3](3-box-with-co2.md) can still be added later. [Lactate readings](../docs/lactate.md) would join the analysis at no parts cost.
+![The box on a bench: light grey case with a clear front, lime hose port on the left, screen on top, outlet tube on the right](../media/renders/hero.jpg)
 
-**Nothing has been bought, printed or tested.** Figures marked [sim] are predictions from judged error budgets, not measurements. "Adopted" in the tables below means this design.
+**The chosen design: one box beside the bike, with its own screen and battery. About £260 of parts for version 1.** [Full parts list](2-box-parts.md). [Upgrades for later](2-box-parts.md#upgrades-for-later).
+
+**Nothing has been bought, printed or tested.** The model has been checked for overlaps, sealed parts and print size. No firmware has been written. Figures marked [sim] are predictions from judged error budgets, not measurements.
+
+Decided on 22 and 23 December 2026:
+
+- **Design 2 goes ahead.** CO₂ is parked. A blanked port in the sensor pocket keeps [design 3](3-box-with-co2.md) open.
+- **It runs without a computer.** It has a 2 inch screen, a rechargeable battery and USB-C.
+- **Version 1 is the cheaper build.** It starts with a £6 mask. A better one is an optional upgrade.
+- **[Lactate](../docs/lactate.md) is a separate software project.** It changes nothing in the hardware.
 
 ## How it works
 
-1. **Mask.** Fresh air enters through one valve. Exhaled air leaves through the other.
-2. **Hose.** 32 mm, about 1 m, falling all the way to the box so water runs away from the face.
-3. **Box.** 5 litres with a lid, a baffle and a small fan to mix breaths, and a drain at the lowest point.
+1. **Mask.** Fresh air enters through two valves. Exhaled air leaves through a third into the hose.
+2. **Hose.** 35 mm, 1.19 m, falling all the way to the box so water runs away from the face.
+3. **Box.** An [Ensto Cubo D](https://www.legrand.fi/en/catalog/products/mounting-enclosure-pc-160-x-240-x-121-mm-dpcp162412t) case with a clear, sealed lid. A baffle and small fan mix the breaths. A drain sits in the floor.
 4. **Sensor pocket.** The oxygen cell and humidity sensor sit side by side, warmed about 5 °C above the box gas so nothing condenses on them.
 5. **Venturi.** A printed 26 to 21 mm throat on the box outlet. Its pressure drop gives flow. A separate probe reads the gas temperature there, because the pocket is warmer.
-6. **Pico 2.** Sends raw readings over USB. The computer stores them and calculates.
+6. **Console.** Computer, screen, battery and flow sensor sit on the roof, outside the gas. It shows live figures, stores raw readings and sends them over Wi-Fi or USB-C.
 
-There is no CO₂ sensor, display or battery. [Design 3](3-box-with-co2.md) adds the sensor. Print the pocket with a blanked third opening so it can go in later.
+![The box cut open through both ports](../media/renders/section.jpg)
+
+| Size and power | |
+|---|---|
+| Overall, without the hose | 391 × 127 × 240 mm |
+| Gas space, parts fitted | 3.7 L [calc]. The first plan said 5 L. The simulation shows almost no difference |
+| Battery | 3,000 mAh, about 4 hours [calc] at an estimated 2.5 W. **Not measured** |
+| Charging | USB-C, with the power switch on. The charge rate has not been checked |
+
+### Detailed views
+
+| | |
+|---|---|
+| ![Every part spread out](../media/renders/exploded.jpg) Every part | ![Front](../media/renders/front.jpg) Front |
+| ![Screen and start button](../media/renders/screen.jpg) Screen, with made-up figures | ![Inside the console](../media/renders/electronics.jpg) Inside the console |
+| ![Hose port](../media/renders/inlet.jpg) Hose port | ![Venturi outlet](../media/renders/outlet.jpg) Venturi outlet |
+| ![Sensor pocket parts](../media/renders/sensors.jpg) Sensor pocket. The lime plug is the CO₂ port | ![Back](../media/renders/rear.jpg) Back, with the power switch |
+
+The files are in [cad/](../cad/README.md).
 
 ### The humidity correction
 
@@ -32,50 +59,39 @@ It works only if the humidity sensor shares the cell's gas and neither is wet. A
 - Use the last 2 minutes of 5-minute steady stages. Ignore ramps and 30-second peaks.
 - Ventilate the room. [A rider lowers its oxygen](../research/07-validation-and-safety.md#room-air-is-part-of-the-instrument), which reads as false fitness.
 
-## Parts and cost
+## Cost
 
-UK prices including VAT, 19 December 2026. The same lines are in [parts.csv](../costs/parts.csv). **S** seen on the seller's page. **X** search extract, as the page blocks automated reading. **E** estimate.
+**£260.26 including VAT and delivery, of which £79.00 is estimated.** Line by line in the [parts list](2-box-parts.md).
 
-| Item | £ | Basis |
+| Change since the £197.52 plan | £ |
+|---|---|
+| A proper sealed case for a £6 food box | +38.12 |
+| Screws, seals and filament, now counted from the model | +29.00 |
+| A hose made for breathing for a pool hose | +26.60 |
+| Computer with screen, battery and charging for a bare Pico | +25.03 |
+| A £6 mask for the first mask set | -34.67 |
+| Oxygen cell plug and converter | +4.65 |
+| Flow, humidity and temperature sensors from AliExpress | -19.12 |
+| Bench supplies mostly from the kitchen | -6.87 |
+| **Total change** | **+62.74** |
+
+Assumed owned or borrowed: 44 mm hole saw, 3D printer, hand tools, soldering iron, computer, USB-C charger, kitchen scale, hairdryer with a cool setting.
+
+## The mask and its valves
+
+**The first mask set is on hold.** Its tee and valves are probably 22 mm wide. At a hard 565 L/min peak that suggests 20 to 30 cmH₂O of resistance [calc], against a target of about 14. The seller publishes no figures.
+
+| Mask | Breathing out at 565 L/min [calc] | Price |
 |---|---|---|
-| [AO2 oxygen cell, Spantech](https://www.spantech.co.uk/shop/aa428-210-oxygen-sensor-type-ao2-55201) | 42.00 | S, £35.00 plus VAT |
-| Spantech delivery | 8.00 | E, charge not published |
-| [SDP810-500Pa flow pressure sensor, DigiKey](https://www.digikey.co.uk/en/products/detail/sensirion-ag/SDP810-500PA/6605489) | 29.32 | X, £24.43 plus VAT |
-| [NAU7802 converter, DigiKey](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/4538/16584123) | 5.34 | X, £4.45 plus VAT |
-| [Pico 2, DigiKey](https://www.digikey.co.uk/en/products/detail/raspberry-pi/SC1631/24627136) | 5.48 | X, £4.57 plus VAT |
-| Molex plug for the cell, resistors, headers | 3.00 | E, same DigiKey order |
-| [BME280 humidity and pressure sensor, The Pi Hut](https://thepihut.com/products/bme280-environmental-sensor) | 10.00 | S |
-| [DS18B20 probe for the Venturi, The Pi Hut](https://thepihut.com/products/waterproof-ds18b20-digital-temperature-sensor-extras) | 3.50 | S |
-| [Pi Hut delivery](https://thepihut.com/pages/delivery) | 3.99 | S |
-| Fan, warming resistor, thermal fuse | 4.00 | E |
-| 5 litre clip-lid box | 6.00 | E |
-| [32 mm hose, 1 m](https://www.poolpro.co.uk/pool-hose-1-25-inch-units-of-1-metre.html) | 9.00 | S £3.10, rest is estimated delivery. **Bench use only** |
-| Filament, about 500 g including reprints | 8.00 | E |
-| O-rings, silicone tube, sealant, wire, fixings | 8.00 | E |
-| Bench supplies: two tubs, 60 mL syringe, bicarbonate, citric acid | 11.00 | E |
-| **Box, sensors and bench tests** | **156.63** | |
-| [Sporting Edge](https://www.trainingwithaltitude.co.uk/category/spares-and-attachments) mask, one size | 9.76 | S |
-| Harness | 12.76 | S |
-| Tee | 4.37 | S |
-| Two one-way valves at £4.50 | 9.00 | S |
-| Sporting Edge delivery | 5.00 | E, free only from £100 |
-| **Mask set** | **40.89** | |
-| **Total** | **197.52** | |
-| **Reserve to £200** | **2.48** | |
+| **Version 1: 3M 7502 type**, one outlet valve | 7.5 to 19 cmH₂O, scaled from [tests of the real 3M mask at 85 L/min](https://www.cdc.gov/niosh/docs/2022-109/pdfs/2022-109.pdf) | £6.22 for a copy or import, £29.50 from a UK shop |
+| **Upgrade: Sundström SR 100**, two outlet valves | 5 to 9 cmH₂O, scaled from [about 70 Pa at 160 L/min](https://toplicht.imgbolt.de/media/fe/bd/52/1731618568/2405613_EN.pdf) [maker] | £54.78 delivered |
 
-Assumed already owned: 3D printer, hand tools, soldering iron, computer, USB supply and cable, kitchen scale, hairdryer with a cool setting.
+**Start with the £6 mask.** It may pass, and it costs little to find out. What to know:
 
-### The reserve is too small
-
-£58.90 of the total is estimated. **A 20% overrun on those lines alone would break the limit by about £9.** Any one of these would too:
-
-| Surprise | Effect | Total |
-|---|---|---|
-| Wrong mask size, buy another with delivery | +£14.76 | £212.28 |
-| DigiKey charges delivery. It is [reported](https://www.digikey.co.uk/en/help/free-shipping) as free from £33, and this order is about £36 before VAT | +£12.00 | £209.52 |
-| Pool hose replaced by the [supplier's mask tube](https://www.trainingwithaltitude.co.uk/category/spares-and-attachments) before anyone wears it | +£6.60 or more | £204.12 or more |
-
-**Make room first.** Using a box, tubs, bicarbonate and citric acid already in the house saves up to £17 and gives a working reserve of up to about £19. Fill every basket and check the true totals before placing the first order. If they pass £200, stop and decide again.
+- **These are estimates for the valve alone.** The hose, shroud and box add more. A copy may be better or worse than the real 3M mask. An [older leaflet](https://afcintl.com/wp-content/uploads/docs/Sundstrom/SR100.pdf) gives worse figures for the SR 100, 9 to 23 cmH₂O when scaled.
+- **Leave the filters off.** They add resistance to breathing in, and there is no dust to stop.
+- **It needs a printed shroud** over the outlet valve, leading to the hose. The valves stay as bought. The shroud is not drawn yet, because it needs the real mask.
+- **It stops being protective equipment** once changed. Do not use it for dust or paint afterwards.
 
 ## Print or buy
 
@@ -83,18 +99,19 @@ Assumed already owned: 3D printer, hand tools, soldering iron, computer, USB sup
 |---|---|
 | Venturi with pressure taps. Smooth the throat and measure it | Valves, mask and harness. **Never print a breathing valve** |
 | Pocket for the oxygen cell and humidity sensor | Hose |
-| Box ports, baffle and fan mount | Box with a sealing lid |
-| Adapters between mask, hose and box, after measuring the real parts | O-rings and tube |
-| Test pot of about 100 mL, stand, electronics case | All electronics |
+| Box ports, baffle, drain and feet | Box with a sealing lid |
+| Shroud between mask and hose, after measuring the real mask | O-rings and tube |
+| Test pot of about 100 mL, electronics console | All electronics |
 
-No dimensioned drawings exist. Print small fit rings before whole parts. Keep the pressure sensor above the Venturi with its tubes sloping down, so water cannot reach it.
+**Print test rings first.** The hose cuff, circuit boards and brass inserts were drawn from published sizes, so measure the real ones before printing whole parts. The pressure sensor sits above the Venturi with its tubes sloping down, so water cannot reach it.
 
 ## Known traps
 
 - **Cell:** use its plug. [Soldering to the pins damages it, and it must not get wet](https://dfimg.dfrobot.com/nobody/wiki/c5b6e77ef61f18172ffda4a2e4ebec19.pdf). Expect about two years of life, then another £42 plus delivery. Similar-looking AO-02 parts are not the same.
 - **Converter:** at gain 64 or 128 the [NAU7802](https://www.chipcad.hu/letoltes/NAU7802.pdf) needs its inputs at least 1.5 V from each supply rail. Ground the cell's negative pin and bypass the amplifier. Check the noise first: 0.01 vol% is about 5 µV.
 - **Flow range [calc]:** the Venturi gives about 3 Pa at 60 L/min, 78 Pa at 300 and 277 Pa at 565. The sensor stops at 500 Pa. A 19 mm throat would overrun it.
-- **Stock:** The Pi Hut had no NAU7802 on 19 December 2026.
+- **Battery:** plug polarity varies between sellers. Check it with a meter, or it can destroy the board.
+- **Cheap sensors:** clones are common. [Check them](2-box-parts.md#sensors) with a jar of damp salt.
 
 ## Staged tests, all without a person
 
@@ -102,13 +119,13 @@ Stop at the first failure. Each stage reuses parts from the final build.
 
 | Stage | Adds | Running total |
 |---|---|---|
-| 1. Oxygen cell | about £113 | £113 |
-| 2. Flow, and 3. whole system | about £44 | £157 |
-| 4. Mask and valves | about £41 | £198 |
+| 1. Oxygen cell | about £92 | £92 |
+| 2. Flow, and 3. whole system | about £126 | £218 |
+| 4. Mask, valves and hose | about £42 | £260 |
 
-### 1. Oxygen cell, about £113
+### 1. Oxygen cell, about £92
 
-Buys the cell, all the electronics and a syringe. The pressure sensor is included to reach the DigiKey delivery threshold. Put the **whole** cell and the humidity sensor in the printed pot.
+Buys the cell, converter, humidity sensors, computer board and a syringe. Runs from USB. Put the **whole** cell and the humidity sensor in the printed pot.
 
 | Test | Method | Pass |
 |---|---|---|
@@ -132,20 +149,22 @@ With RER set to 1, the meter should total `0.209 × CO₂ volume`. **Pass: withi
 
 ### 4. Mask and valves, on the bench
 
-Measure every bore before printing adapters. Then, with a blower, check pressure drop, back-leak, hose kinking and valve sticking, dry and wet, against the [review's limits](../research/07-validation-and-safety.md#staged-plan). Pressures over 500 Pa need a borrowed gauge, **not in this budget**.
+Order the mask with the first AliExpress batch, so the shroud can be drawn early. Then, with a blower, check pressure drop, back-leak, hose kinking and valve sticking, dry and wet, against the [review's limits](../research/07-validation-and-safety.md#staged-plan). Pressures over 500 Pa need a borrowed gauge, **not in this budget**.
+
+**If breathing out takes more than about 14 cmH₂O at 565 L/min, fit the SR 100.** Only its shroud has to be printed again. The hose and box stay.
 
 ### Gate: before anyone wears it
 
-**An independent person competent in breathing circuits must assess the finished circuit in writing.** No UK price or provider has been found, and the cost is outside the £200. Any maximal test after that needs professional supervision.
+**An independent person competent in breathing circuits must assess the finished circuit in writing.** No UK price or provider has been found, and the cost is outside this budget. Any maximal test after that needs professional supervision.
 
-**The mask raises the stakes.** The review preferred a mouthpiece because it can be spat out if a valve sticks. A strapped mask cannot, so quick release must be part of the assessment.
+**The mask raises the stakes.** The review preferred a mouthpiece because it can be spat out if a valve sticks. A strapped mask cannot, so the assessment must cover quick release and the altered mask.
 
 ## What is still unknown
 
 | Unknown | Why it matters |
 |---|---|
-| Rider's mask size, and whether this mask seals | A leak reads as lower fitness. The supplier page gives no size guide |
-| Bores and resistance of the tee and valves | Adapters cannot be designed, and breathing effort is unknown |
+| Whether the £6 mask fits and seals on the rider | A leak reads as lower fitness |
+| Resistance of the whole mask, shroud, hose and box | Decides whether it can be worn at full effort. Stage 4 measures it |
 | Whether all exhaled air reaches the hose | The flow reading depends on it |
 | Cell drift and linearity near 16% oxygen | Stage 1 decides |
 | Whether the tub and CO₂ methods reach their targets | Calculated only, never tried here |
@@ -156,9 +175,9 @@ Error against the true value at 70% effort, 600 runs each. Reproduce with [`budg
 
 | Design | Bias | Total error, RMS | Test-to-test SD |
 |---|---|---|---|
-| **Adopted** | -0.7% | **4.7%** | **2.6%** |
-| Adopted, without humidity correction | +5.4% | 7.2% | 2.7% |
-| Same box with a SEN0322 | -1.0% | 6.8% | 3.7% |
+| **Adopted** | -0.4% | **4.7%** | **2.6%** |
+| Adopted, without humidity correction | +5.7% | 7.5% | 2.7% |
+| Same box with a SEN0322 | -0.6% | 6.7% | 3.7% |
 | On the mask, SEN0322, corrected | +4.0% | 8.4% | 4.1% |
 | On the mask, AO2, corrected | +4.9% | 6.9% | 2.8% |
 
@@ -180,8 +199,8 @@ Adding 3% for the rider's own daily variation gives the smallest visible change:
 | Before | Now |
 |---|---|
 | Do not build unless the build is wanted | **The build is wanted.** The lab remains the route to a trustworthy VO₂max |
-| Design B, £1,403 | A cut-down design A, £197.52, with less certainty |
-| £180 first experiment with a vacuum vessel | About £113, with a printed pot and syringe |
+| Design B, £1,403 | A cut-down design A, about £260, with less certainty |
+| £180 first experiment with a vacuum vessel | About £92, with a printed pot and syringe |
 | £335 syringe and £240 nitrogen kit | Upturned tub and weighed CO₂, both untested |
-| Mouthpiece | One-size mask. [Still open](../docs/open-questions.md) |
-| **Unchanged** | Box over mask-mounted sensors, no Zanppa as published, independent assessment before wearing |
+| Mouthpiece | Half mask. [Still open](../docs/open-questions.md) |
+| **Unchanged** | Box over mask-mounted sensors, no Zanppa as published |

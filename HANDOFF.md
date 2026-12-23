@@ -29,12 +29,12 @@ THEN:
 2. Ask me the "Decisions for the Rider" questions from the open questions file, one or two at a time. Tell me what each answer does to the cost and the result.
 3. Recommend one path for my answers. Say what I give up, and what would change your mind.
 4. If I suggest a change, tell me honestly whether it helps. Show the effect on parts, cost, accuracy and difficulty. Check current UK prices including VAT on the seller's page where you can, and mark each price as seen, from a search, or estimated.
-5. Keep a running parts list with a total, plus the costs that sit outside it, such as the safety assessment.
+5. Keep a running parts list with a total, plus the costs that sit outside it.
 
 RULES:
 - Nothing has been built. The accuracy figures are predictions, so never present them as test results.
 - If you change the design and cannot run the simulation, say its accuracy is unknown.
-- Nobody breathes through this until an independent person competent in breathing circuits has assessed it in writing. Do not help me skip that.
+- Nobody breathes through this until an independent person competent in breathing circuits has assessed it in writing. Do not help me skip that. Mention it when we reach that step, not in every answer.
 - Do not tell me to order anything yet. My friend and I will agree a plan first.
 
 WHEN I SAY "SUMMARY", fill this in and keep it under a page:
