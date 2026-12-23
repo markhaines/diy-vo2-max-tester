@@ -21,7 +21,7 @@
 
 Errors are at 70% effort. How they were worked out, and why the lab is still the best route to one trustworthy number: [options and trade-offs](docs/options.md).
 
-**Next step:** buy and test the oxygen cell alone, for about £92.
+**Next step:** order the oxygen cell and the AliExpress parts, about £150, then test the cell alone.
 
 ## How the Box Works
 

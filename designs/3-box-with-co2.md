@@ -96,6 +96,6 @@ Both sensor prices came from search results or automated page reads. Check them 
 
 ## Order of Work
 
-1. Build and pass the [oxygen test](2-box.md#1-oxygen-cell-about-92). Stop if it fails.
+1. Build and pass the [oxygen test](2-box.md#1-oxygen-cell-first). Stop if it fails.
 2. Buy the CO₂ sensor. Put it in the same pocket and run the zero and known-mixture checks.
 3. Continue with flow, whole-system and circuit tests as in design 2.

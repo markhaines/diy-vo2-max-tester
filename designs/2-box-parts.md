@@ -2,7 +2,9 @@
 
 **Everything needed to build [the box](2-box.md): about £260 including VAT and delivery.** Prices are from 22 and 23 December 2026. The same lines are in [parts.csv](../costs/parts.csv), and `python3 costs/total.py` adds them up.
 
-**Do not order yet.** Buy in [stages](2-box.md#staged-tests-all-without-a-person), starting with the oxygen cell.
+**Buy in two rounds.** First the oxygen cell and everything from AliExpress, in one order because delivery is slow. Then the box, hose and filament, once the cell [passes its test](2-box.md#1-oxygen-cell-first).
+
+**Match each listing against the notes below before paying.** One AliExpress listing often covers several versions, and the price shown is for the cheapest.
 
 **S** seen on the seller's page. **X** from a search result, so check it. **E** estimate. AliExpress prices are listing prices that move daily, and the links open a search.
 
