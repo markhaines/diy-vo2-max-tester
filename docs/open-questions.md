@@ -32,7 +32,7 @@ Answer these first. They change the design or the cost.
 
 | Unknown | How to find out | Affects |
 |---|---|---|
-| Is the oxygen cell steady and straight down to 16%? | [Stage 1 bench test](../designs/2-box.md#1-oxygen-cell-about-92) | Everything |
+| Is the oxygen cell steady and straight down to 16%? | [Stage 1 bench test](../designs/2-box.md#1-oxygen-cell-first) | Everything |
 | Breathing resistance of the mask, shroud, hose and box together | [Stage 4 bench test](../designs/2-box.md#4-mask-and-valves-on-the-bench) | All designs |
 | Size of the hose cuff, circuit boards and brass inserts | Measure them, then print test rings | Design 2 |
 | Real battery life and charge rate | Run it and time it | Design 2 |
@@ -47,5 +47,5 @@ Answer these first. They change the design or the cost.
 | Path | Next step | Spend |
 |---|---|---|
 | 1 | Draw the sensor housing round a real mask | about £36 for the mask set |
-| 2 or 3 | Test the oxygen cell on the bench | about £92 |
+| 2 or 3 | Order the cell and AliExpress parts, then test the cell on the bench | about £150 |
 | 4 | Ring a lab and book | £30 to £244 |

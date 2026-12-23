@@ -162,15 +162,16 @@ Two changes to make, neither drawn nor written yet:
 
 Stop at the first failure. Each stage reuses parts from the final build.
 
-| Stage | Adds | Running total |
+| Buy | When | About |
 |---|---|---|
-| 1. Oxygen cell | about £92 | £92 |
-| 2. Flow, and 3. whole system | about £126 | £218 |
-| 4. Mask, valves and hose | about £42 | £260 |
+| Oxygen cell, and everything from AliExpress including the mask | Now, before stage 1 | £150 |
+| Box, hose, filament, sealant and citric acid | When stage 1 passes | £110 |
 
-### 1. Oxygen cell, about £92
+All the AliExpress parts go in one order, because delivery is slow. That puts about £50 more at risk if the cell fails, but most of those parts would suit another cell.
 
-Buys the cell, converter, humidity sensors, computer board and a syringe. Runs from USB. Put the **whole** cell and the humidity sensor in the printed pot.
+### 1. Oxygen cell first
+
+Uses the cell, converter, humidity sensors, computer board and a syringe. Runs from USB. Put the **whole** cell and the humidity sensor in the printed pot.
 
 | Test | Method | Pass |
 |---|---|---|
@@ -194,7 +195,7 @@ With RER set to 1, the meter should total `0.209 × CO₂ volume`. **Pass: withi
 
 ### 4. Mask and valves, on the bench
 
-Order the mask with the first AliExpress batch, so the shroud can be drawn early. Then, with a blower, check pressure drop, back-leak, hose kinking and valve sticking, dry and wet, against the [review's limits](../research/07-validation-and-safety.md#staged-plan). Pressures over 500 Pa need a borrowed gauge, **not in this budget**.
+The mask comes with the AliExpress order, so the shroud can be drawn early. With a blower, check pressure drop, back-leak, hose kinking and valve sticking, dry and wet, against the [review's limits](../research/07-validation-and-safety.md#staged-plan). Pressures over 500 Pa need a borrowed gauge, **not in this budget**.
 
 **If breathing out takes more than about 14 cmH₂O at 565 L/min, fit the SR 100.** Only its shroud has to be printed again. The hose and box stay.
 
@@ -245,7 +246,7 @@ Adding 3% for the rider's own daily variation gives the smallest visible change:
 |---|---|
 | Do not build unless the build is wanted | **The build is wanted.** The lab remains the route to a trustworthy VO₂max |
 | Design B, £1,403 | A cut-down design A, about £260, with less certainty |
-| £180 first experiment with a vacuum vessel | About £92, with a printed pot and syringe |
+| £180 first experiment with a vacuum vessel | Under £100, with a printed pot and syringe |
 | £335 syringe and £240 nitrogen kit | Upturned tub and weighed CO₂, both untested |
 | Mouthpiece | Half mask, [on cost](#why-a-mask-and-not-a-mouthpiece). The rider has yet to confirm |
 | **Unchanged** | Box over mask-mounted sensors, no Zanppa as published |
