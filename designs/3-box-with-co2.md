@@ -1,6 +1,6 @@
 # Design 3: The Box With a CO₂ Sensor
 
-**[Design 2](2-box.md) with a carbon dioxide sensor in the box. About £394 with a thermal sensor or £483 with an infrared one.**
+**[Design 2](2-box.md) with a carbon dioxide sensor in the box. About £331 with a thermal sensor or £420 with an infrared one.**
 
 **Yes, a CO₂ sensor can go in the external box, and that is the right place for it.** The box mixes breaths together, so the sensor can be slow. The gas has cooled and most of the water has dropped out. On a mask, a cheap CO₂ sensor would face hot, wet, fast-changing gas.
 
@@ -87,10 +87,10 @@ Welding gas mixtures are not accurate enough. The thermal sensor also needs argo
 
 | | Thermal | Infrared |
 |---|---|---|
-| Design 2 | 322.88 | 322.88 |
+| Design 2, version 1 | 260.26 | 260.26 |
 | CO₂ sensor and delivery | 71.00 | 159.84 |
-| **Total** | **£393.88** | **£482.72** |
-| With certified gas, for an RER worth trusting | roughly £645 to £695 | roughly £735 to £785 |
+| **Total** | **£331.26** | **£420.10** |
+| With certified gas, for an RER worth trusting | roughly £580 to £630 | roughly £670 to £720 |
 
 Both sensor prices came from search results or automated page reads. Check them before ordering.
 
@@ -99,4 +99,3 @@ Both sensor prices came from search results or automated page reads. Check them 
 1. Build and pass the [oxygen test](2-box.md#1-oxygen-cell-about-92). Stop if it fails.
 2. Buy the CO₂ sensor. Put it in the same pocket and run the zero and known-mixture checks.
 3. Continue with flow, whole-system and circuit tests as in design 2.
-4. The same [independent safety assessment](2-box.md#gate-before-anyone-wears-it) applies before anyone wears it.

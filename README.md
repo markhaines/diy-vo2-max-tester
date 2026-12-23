@@ -4,7 +4,7 @@
 
 ![VO2MAX 3000: a light grey box with a clear front, a breathing hose on the left and a screen on top](media/renders/hero.jpg)
 
-> **Status, 22 December 2026: [design 2](designs/2-box.md) is chosen and drawn.** CO₂ is parked, with a port left ready. [Lactate](docs/lactate.md) is a separate software project. Nothing has been bought, printed or tested. Every accuracy figure is a prediction. **Nobody should breathe through any version until an independent person has assessed the breathing circuit.**
+> **Status, 23 December 2026: [design 2](designs/2-box.md) is chosen and drawn.** CO₂ is parked, with a port left ready. Version 1 is the cheaper build, about £260. [Lactate](docs/lactate.md) is a separate software project. Nothing has been bought, printed or tested. Every accuracy figure is a prediction.
 
 **Want to explore it with your own AI?** Copy the prompt in [HANDOFF.md](HANDOFF.md) into ChatGPT, Claude or similar.
 
@@ -13,7 +13,7 @@
 | | [1. On the mask](designs/1-mask-mounted.md) | [2. Box](designs/2-box.md) | [3. Box with CO₂](designs/3-box-with-co2.md) | 4. Park it |
 |---|---|---|---|---|
 | What it is | The original idea: sensors on the face, with the maths fixed | A hose carries breath to a box beside the bike | Design 2 plus a CO₂ sensor in the box | One lab test a year and a power meter |
-| Parts | £174, not yet priced in detail | **£323**, or about £256 with savings | £394 thermal, £483 infrared | £30 to £244 a test |
+| Parts | £174, not yet priced in detail | **£260** | £331 thermal, £420 infrared | £30 to £244 a test |
 | Likely error in VO₂ [sim] | 8.4% | **4.7%** | 4.5 to 4.6% | 4 to 6%, from published tests |
 | Change it can show between two tests [sim] | 14% | **11%** | about 10 to 11% | Power shows progress |
 | Shows fuel mix and effort (RER) | No | No | **Yes, roughly** | Yes, in the lab |
@@ -21,7 +21,7 @@
 
 Errors are at 70% effort. How they were worked out, and why the lab is still the best route to one trustworthy number: [options and trade-offs](docs/options.md).
 
-**Next step:** agree the cost, then buy and test the oxygen cell alone, for about £92.
+**Next step:** buy and test the oxygen cell alone, for about £92.
 
 ## How the Box Works
 

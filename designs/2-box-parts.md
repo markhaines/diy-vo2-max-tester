@@ -1,6 +1,6 @@
 # Design 2: Parts List
 
-**Everything needed to build [the box](2-box.md): about £323 including VAT and delivery.** Prices are from 22 December 2026. The same lines are in [parts.csv](../costs/parts.csv), and `python3 costs/total.py` adds them up.
+**Everything needed to build [the box](2-box.md): about £260 including VAT and delivery.** Prices are from 22 and 23 December 2026. The same lines are in [parts.csv](../costs/parts.csv), and `python3 costs/total.py` adds them up.
 
 **Do not order yet.** Buy in [stages](2-box.md#staged-tests-all-without-a-person), starting with the oxygen cell.
 
@@ -14,18 +14,21 @@
 | Flow, humidity, pressure and temperature sensors | 23.70 | 0 |
 | Computer, screen, battery, fan and wiring | 41.50 | 14.00 |
 | Box and breathing hose | 79.72 | 8.00 |
-| Printing, fixings, seals and bench supplies | 63.19 | 56.00 |
-| Mask | 54.78 | 6.00 |
-| **Total** | **322.88** | **94.00** |
+| Printing, fixings, seals and bench supplies | 49.13 | 47.00 |
+| Mask | 6.22 | 0 |
+| **Total** | **260.26** | **79.00** |
 
-### Ways to bring it down
+**This is version 1, the cheaper build.** It uses a £6 mask, a borrowed 44 mm hole saw, and tubs and bicarbonate from the kitchen.
 
-| Change | Saves | Cost of doing it |
+### Upgrades for later
+
+None of these change the box.
+
+| Upgrade | Adds | Do it when |
 |---|---|---|
-| 3M 7502-pattern mask from AliExpress, £6.22 [X], in place of the Sundström | £48.56 | One outlet valve, not two. It may be too hard to breathe through at full effort, and a copy is possible |
-| Bench supplies from the kitchen | up to £11.00 | None |
-| Borrow a 44 mm hole saw | £7.19 | None |
-| **All three** | **about £67, leaving £256** | |
+| [Sundström SR 100 half mask](https://www.thesafetysupplycompany.co.uk/p/8827764/sundstrom---sr100-adjustable-silicone-half-mask---mediumlarge---mask-only---sh-l10022a.html), two outlet valves | £54.78 delivered | The £6 mask is too hard to breathe out through, or does not seal. It needs its own printed shroud |
+| [CO₂ sensor](3-box-with-co2.md) | £71.00 thermal, £159.84 infrared | Fuel mix is wanted. The port is ready |
+| [44 mm hole saw](https://www.screwfix.com/p/338jl) | £7.19 | Nobody can lend one |
 
 ## Bought parts
 
@@ -55,7 +58,7 @@
 | Rocker switch 13 × 8.7 mm, 12 mm lime push button, clear acrylic 50 × 38.5 × 2 mm | 1 each | 4.00 | E | |
 | Two 47 Ω 1 W resistors, 50 °C thermal cut-out, driver board | | 3.00 | E | The cut-out must break the warmer's supply by itself |
 | Wire, plugs, heat-shrink | | 3.00 | E | |
-| AliExpress delivery | | 4.00 | E | |
+| AliExpress delivery | | 4.00 | E | Everything from there, mask and syringe included |
 
 ### Box, hose and mask
 
@@ -65,8 +68,7 @@
 | iLECSYS delivery | | 9.54 | S | Their terms allow more for bulky items |
 | [Breathing hose, 35 mm, 1.19 m](https://www.cranlea.co.uk/product/breathing-tube-eva-35mm/) | 1 | 27.60 | S | Made for breathing equipment. Measure its cuff before printing the port |
 | Cranlea delivery | | 8.00 | E | |
-| [Sundström SR 100 half mask, M/L](https://www.thesafetysupplycompany.co.uk/p/8827764/sundstrom---sr100-adjustable-silicone-half-mask---mediumlarge---mask-only---sh-l10022a.html) | 1 | 48.78 | S | Silicone, one inlet valve, two outlet valves, straps included. Used with no filter. [Why this one](2-box.md#the-mask-and-its-valves) |
-| Mask delivery | | 6.00 | E | |
+| [3M 7502 type half mask, medium](https://www.aliexpress.com/item/1005009105088850.html) | 1 | 6.22 | X | Silicone, two inlet valves, one outlet valve, straps. Leave the filters off. Over 2,000 sold, but it may be a copy. 7501 is small and 7503 large. [What to expect](2-box.md#the-mask-and-its-valves) |
 
 ### Making
 
@@ -77,8 +79,9 @@
 | O-rings and silicone cord | 5.00 | E | |
 | Silicone tube 4 × 6 mm, about 1 m, and brass tube 5 mm | 5.00 | E | |
 | Rubber feet, foam pads, neutral-cure silicone sealant | 7.00 | E | Not acetic sealant, which gives off vinegar fumes |
-| 44 mm hole saw | 7.19 | X | One saw cuts all three large holes |
-| Bench supplies: two tubs, 60 mL syringe, bicarbonate, citric acid | 11.00 | E | |
+| 44 mm hole saw | 0 | | Borrowed. One saw cuts all three large holes |
+| [60 mL syringe](https://www.aliexpress.com/w/wholesale-60ml-syringe.html) | 2.13 | X | |
+| Citric acid | 2.00 | E | Sold as descaler. Two tubs and bicarbonate come from the kitchen |
 
 ## Fixings and seals
 

@@ -1,12 +1,14 @@
 # Open Questions
 
-## Decided on 22 December 2026
+## Decided on 22 and 23 December 2026
 
 | Question | Answer |
 |---|---|
 | Which design? | [Design 2, the box](../designs/2-box.md) |
 | CO₂? | Parked. The port is there for later |
 | Computer beside the bike? | No. It has a screen and a battery with USB-C charging |
+| Budget? | Version 1 is the cheaper build, [about £260](../designs/2-box-parts.md). Upgrade later |
+| Which mask? | A £6 3M 7502 type. The [Sundström SR 100](../designs/2-box-parts.md#upgrades-for-later) is an optional upgrade |
 | Lactate? | A separate software project. It changes no hardware |
 
 ## Decisions for the Rider
@@ -16,13 +18,11 @@ Answer these first. They change the design or the cost.
 | # | Question | Why it matters | Current assumption |
 |---|---|---|---|
 | 1 | What should it tell you? A VO₂max figure, a trend, fuel mix, or the fun of building it? | Picks the path. See [options](options.md) | A trend and training thresholds, plus the fun |
-| 2 | What is the most you would spend, including a £50 to £100 margin? | Design 2 is now about £323, or about £256 with savings | £200, which no longer covers it |
-| 3 | Which mask: Sundström SR 100, or a cheaper one-valve 3M type? | £48.56 between them. [The cheaper one may be hard to breathe through](../designs/2-box.md#the-mask-and-its-valves) | SR 100 |
-| 4 | **Mask or mouthpiece?** | A mouthpiece with a nose clip has no face seal to leak and can be spat out if a valve sticks. A mask is more comfortable and lets you talk | Mask |
-| 5 | Does the SR 100 in M/L fit? | A second mask costs about £55 | M/L, not tried on |
-| 6 | Indoors on one bike only? | Moving about rules out the box | Yes |
-| 7 | How big is the room, and can it be ventilated? | A small closed room makes readings drift high | Window open, fan on |
-| 8 | Who prints, solders, writes the code and keeps it? | The parts are drawn. No device code exists yet | Not agreed |
+| 2 | **Mask or mouthpiece?** | A mouthpiece with a nose clip has no face seal to leak and can be spat out if a valve sticks. A mask is more comfortable and lets you talk | Mask |
+| 3 | Does a medium mask fit? | Another size costs about £6 | Medium, not tried on |
+| 4 | Indoors on one bike only? | Moving about rules out the box | Yes |
+| 5 | How big is the room, and can it be ventilated? | A small closed room makes readings drift high | Window open, fan on |
+| 6 | Who prints, solders, writes the code and keeps it? | The parts are drawn. No device code exists yet | Not agreed |
 
 **Swapping the mask for a mouthpiece:** a [£16.80 mouthpiece](https://www.cranlea.co.uk/product/hans-rudolph-mouthpiece/) and a nose clip from £1.80 come from the same supplier as the hose. They also need a wide two-way valve. None under £120 was found with a published resistance low enough.
 

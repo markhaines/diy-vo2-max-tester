@@ -6,8 +6,8 @@
 |---|---|
 | One trustworthy VO₂max | **Path 4.** Book a lab test |
 | The simplest thing on the bike, or use away from it | Design 1, accepting a weaker number |
-| The best oxygen trend for £256 to £323 | **Design 2** |
-| Fuel mix and a check on maximal effort | **Design 3**, with a budget of £395 to £485 |
+| The best oxygen trend for about £260 | **Design 2** |
+| Fuel mix and a check on maximal effort | **Design 3**, with a budget of £330 to £420 |
 
 ## Side by Side
 
@@ -15,8 +15,8 @@ Figures are at 70% effort, 600 simulated runs each. "Error" is the typical dista
 
 | | 1. On the mask | 2. Box | 3. Box, thermal CO₂ | 3. Box, infrared CO₂ |
 |---|---|---|---|---|
-| Parts | £174.06 | £322.88 | £393.88 | £482.72 |
-| Of which estimated | £40.00 | £94.00 | £94.00 | £100.00 |
+| Parts | £174.06 | £260.26 | £331.26 | £420.10 |
+| Of which estimated | £40.00 | £79.00 | £79.00 | £85.00 |
 | Reads high or low | +4.0% | -0.4% | about the same as 2 | about the same as 2 |
 | VO₂ error | 8.4% | 4.7% | 4.6% | 4.5% |
 | Visible change in VO₂ | 14% | 11% | 10% | 10% |
@@ -47,7 +47,6 @@ Building the mask version with no humidity correction, as the published ones are
 - **Leaks look like lost fitness.** A mask that does not seal lets breath escape unmeasured.
 - **The rider changes the room.** Breathing hard in a closed room lowers its oxygen, which reads as extra fitness. Open a window and measure the room air before and after.
 - **The oxygen cell wears out** in about two years.
-- **Safety assessment is not priced.** An independent person must assess the breathing circuit before anyone wears it. No UK provider or price has been found, and they may say no. The project would then end as a bench instrument.
 
 ## Extra Costs to Expect
 
@@ -55,8 +54,8 @@ None of these are in the totals.
 
 | Item | Cost | When |
 |---|---|---|
-| Independent breathing-circuit assessment | Unknown | Before anyone wears any version |
+| Independent breathing-circuit assessment | Unknown. No UK provider or price found | [Before it is worn](../designs/2-box.md#gate-before-anyone-wears-it) |
 | Supervised lab test for comparison | £30 to £244 | Recommended once |
-| Wrong mask size | about £55 | If the first does not fit |
+| Wrong mask size | about £6, or £55 for the upgrade | If the first does not fit |
 | Certified CO₂ gas and regulator | roughly £250 to £300 | Only if a trustworthy RER is wanted |
 | Replacement oxygen cell | about £50 | Every two years or so |

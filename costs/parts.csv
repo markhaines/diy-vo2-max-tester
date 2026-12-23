@@ -21,12 +21,13 @@ Electronics,"Fan, 40 x 40 x 10 mm, 5 V, black, AliExpress",3.14,X,https://www.al
 Electronics,"Power switch, start button, 2 mm clear window",4.00,E,,0,1,1,1
 Electronics,"Warmer: two 47 ohm resistors, 50 C cut-out, driver board",3.00,E,,0,1,1,1
 Electronics,"Wire, plugs, heat-shrink",3.00,E,,0,1,1,1
-Electronics,AliExpress delivery,4.00,E,,0,1,1,1
+Electronics,"AliExpress delivery, mask and syringe included",4.00,E,,0,1,1,1
 Box and hose,"Ensto Cubo D DPCP162412T box, clear lid",34.58,S,https://www.ilecsys.co.uk/manufacturers/ensto/cubo-d/dpcp162412t,0,1,1,1
 Box and hose,iLECSYS delivery,9.54,S,https://www.ilecsys.co.uk/,0,1,1,1
 Box and hose,"Breathing hose, 35 mm, 1.19 m, Cranlea",27.60,S,https://www.cranlea.co.uk/product/breathing-tube-eva-35mm/,0,1,1,1
 Box and hose,Cranlea delivery,8.00,E,,0,1,1,1
-Making,"Bench supplies: tubs, syringe, bicarbonate, citric acid",11.00,E,,0,1,1,1
+Making,"60 mL syringe, AliExpress",2.13,X,https://www.aliexpress.com/w/wholesale-60ml-syringe.html,0,1,1,1
+Making,"Citric acid (tubs and bicarbonate from the kitchen)",2.00,E,,0,1,1,1
 Making,"Printing, fittings, wiring and bench supplies, as one sum",25.00,E,,1,0,0,0
 Making,"Delivery, all suppliers, as one sum",15.00,E,,1,0,0,0
 Making,"PETG, about 0.9 kg with reprints, by weight",20.00,E,,0,1,1,1
@@ -34,10 +35,11 @@ Making,"M2, M3 and M4 screws, nuts, brass inserts",8.00,E,,0,1,1,1
 Making,O-rings and silicone cord,5.00,E,,0,1,1,1
 Making,Silicone tube 4 x 6 mm and brass tube 5 mm,5.00,E,,0,1,1,1
 Making,"Rubber feet, foam pads, neutral-cure sealant",7.00,E,,0,1,1,1
-Making,44 mm hole saw (borrow one if you can),7.19,X,https://www.screwfix.com/p/338jl,0,1,1,1
+Making,44 mm hole saw (borrowed for v1),7.19,X,https://www.screwfix.com/p/338jl,0,0,0,0
 Mask set,"Sporting Edge mask, one size",9.76,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,0,0,0
 Mask set,Harness,12.76,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,0,0,0
 Mask set,Tee,4.37,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,1,0,0,0
 Mask set,One-way valve,4.50,S,https://www.trainingwithaltitude.co.uk/category/spares-and-attachments,2,0,0,0
-Mask set,"Sundstrom SR 100 half mask, M/L (valves and straps included)",48.78,S,https://www.thesafetysupplycompany.co.uk/p/8827764/sundstrom---sr100-adjustable-silicone-half-mask---mediumlarge---mask-only---sh-l10022a.html,0,1,1,1
-Mask set,Mask delivery,6.00,E,,0,1,1,1
+Mask set,"3M 7502 type half mask, medium, AliExpress",6.22,X,https://www.aliexpress.com/item/1005009105088850.html,0,1,1,1
+Mask set,"Upgrade: Sundstrom SR 100 half mask, M/L (valves and straps included)",48.78,S,https://www.thesafetysupplycompany.co.uk/p/8827764/sundstrom---sr100-adjustable-silicone-half-mask---mediumlarge---mask-only---sh-l10022a.html,0,0,0,0
+Mask set,Upgrade: Sundstrom delivery,6.00,E,,0,0,0,0

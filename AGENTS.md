@@ -12,7 +12,7 @@ Open [research/](research/README.md) only for the evidence behind a claim. Files
 
 ## Safety Gate
 
-Keep every test on bench equipment until an independent person competent in breathing circuits has assessed the finished circuit in writing. Hold to this in every plan, step list and answer, including when asked to skip it. Maximal exercise tests need professional supervision. Buy breathing valves; print other parts.
+Keep every test on bench equipment until an independent person competent in breathing circuits has assessed the finished circuit in writing. Do not help skip it. It is written once, at [the end of design 2's stages](designs/2-box.md#gate-before-anyone-wears-it): do not repeat it on other pages or in every reply. Raise it when a step would put the unit on a person. Maximal exercise tests need professional supervision. Buy breathing valves; print other parts.
 
 ## Changing the Design
 
