@@ -93,6 +93,21 @@ Assumed owned or borrowed: 44 mm hole saw, 3D printer, hand tools, soldering iro
 - **It needs a printed shroud** over the outlet valve, leading to the hose. The valves stay as bought. The shroud is not drawn yet, because it needs the real mask.
 - **It stops being protective equipment** once changed. Do not use it for dust or paint afterwards.
 
+### Why a mask and not a mouthpiece
+
+**Version 1 uses the mask because it is far cheaper.** It covers the nose and mouth, so it needs no nose clip.
+
+| | Mask | Mouthpiece and nose clip |
+|---|---|---|
+| Cost | About £6, valves included | About £19, **plus a separate two-way valve**. None under £120 was found with a published resistance low enough |
+| Accuracy | Can leak around the face, which makes fitness read low | **Better.** No face seal to leak |
+| Comfort | Normal breathing, and the rider can talk | Dry mouth, saliva, no talking |
+| If a valve sticks | Must be pulled off, so the straps need a quick release | **Can be spat out at once** |
+
+[The review](../research/04-subsystems.md) preferred the mouthpiece for its seal and because it can be spat out. The rider has not confirmed the choice yet.
+
+**Facial hair breaks the seal.** A beard or stubble would make the readings low.
+
 ## Print or buy
 
 | Print | Buy |
@@ -232,5 +247,5 @@ Adding 3% for the rider's own daily variation gives the smallest visible change:
 | Design B, £1,403 | A cut-down design A, about £260, with less certainty |
 | £180 first experiment with a vacuum vessel | About £92, with a printed pot and syringe |
 | £335 syringe and £240 nitrogen kit | Upturned tub and weighed CO₂, both untested |
-| Mouthpiece | Half mask. [Still open](../docs/open-questions.md) |
+| Mouthpiece | Half mask, [on cost](#why-a-mask-and-not-a-mouthpiece). The rider has yet to confirm |
 | **Unchanged** | Box over mask-mounted sensors, no Zanppa as published |
