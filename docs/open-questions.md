@@ -34,6 +34,7 @@ Answer these first. They change the design or the cost.
 | Breathing resistance of the mask, shroud, hose and box together | [Stage 4 bench test](../designs/2-box.md#4-mask-and-valves-on-the-bench) | All designs |
 | Size of the hose cuff, circuit boards and brass inserts | Measure them, then print test rings | Design 2 |
 | Real battery life and charge rate | Run it and time it | Design 2 |
+| Will the hose, printed parts and mask survive repeated Milton soaks? | Ask the hose seller, then soak spare pieces. [Cleaning routine](../designs/2-box.md#cleaning) | Design 2 |
 | Will an independent assessor accept a home-made circuit, and at what price? | Ask a university exercise physiology department or a clinical engineering team | All designs |
 | Can the CO₂ sensor be checked without certified gas? | Try the [cheap checks](../designs/3-box-with-co2.md#checking-it-cheaply) | Design 3 |
 | Does the thermal CO₂ board connect directly to the ESP32 board? | Get the cable pinout before ordering | Design 3 |
