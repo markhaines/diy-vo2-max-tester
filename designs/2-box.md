@@ -113,6 +113,36 @@ Assumed owned or borrowed: 44 mm hole saw, 3D printer, hand tools, soldering iro
 - **Battery:** plug polarity varies between sellers. Check it with a meter, or it can destroy the board.
 - **Cheap sensors:** clones are common. [Check them](2-box-parts.md#sensors) with a jar of damp salt.
 
+## Cleaning
+
+**Wash the mask, shroud and hose. Only wipe the box.** The mask matters most: fresh air enters through its own valves, so the hose and box carry only air already breathed out. The box holds electronics, so never soak or rinse it.
+
+This routine is for one rider. Nothing here has been tried on the real parts.
+
+After every session:
+
+1. **Take it apart.** Remove the mask, shroud and hose. Empty the box drain.
+2. **Wash those three parts** in lukewarm water with a little plain washing-up liquid. Use a soft brush on the mask and its valves, then rinse.
+3. **Disinfect them.** Soak for 15 minutes in Milton, [30 ml in 5 litres of water](https://groceries.morrisons.com/products/Milton-Sterilising-Fluid/100732022), with no air trapped in the hose. Rinse well.
+4. **Air dry fully.** Hang the hose straight down, overnight if possible. Never store it damp.
+5. **Open the box window and wipe inside** with a damp, soapy cloth, then a clean damp one. Keep water off the sensor pocket, fan and pressure tubes. Leave it open to dry.
+
+| Avoid | Why |
+|---|---|
+| Boiling water, dishwasher, steam | May warp the hose and printed parts |
+| Alcohol and solvents | May crack the clear window and upset the humidity sensor |
+| Milton on metal | [It corrodes metal](https://groceries.morrisons.com/products/Milton-Sterilising-Fluid/100732022) |
+| **Milton with citric acid**, used in [stage 3](#3-whole-system) | **Gives off chlorine gas** |
+
+**Replace** any part with mould, cracks, stickiness or a valve that will not lie flat.
+
+[3M's instructions for the real mask](https://images.carid.com/3m/items/pdf/37082-instruction-sheet.pdf) allow a dilute bleach soak, then a rinse and air drying. A copy may differ. The [hose seller](https://www.cranlea.co.uk/product/breathing-tube-eva-35mm/) gives no cleaning advice, so ask before buying. Milton and a soft brush are not in the budget.
+
+Two changes to make, neither drawn nor written yet:
+
+- **A shroud that comes off the mask without tools.**
+- **A drying mode** that runs the mixing fan with the window open until the humidity sensor matches the room.
+
 ## Staged tests, all without a person
 
 Stop at the first failure. Each stage reuses parts from the final build.
