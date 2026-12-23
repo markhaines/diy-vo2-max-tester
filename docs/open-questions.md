@@ -19,10 +19,12 @@ Answer these first. They change the design or the cost.
 |---|---|---|---|
 | 1 | What should it tell you? A VO₂max figure, a trend, fuel mix, or the fun of building it? | Picks the path. See [options](options.md) | A trend and training thresholds, plus the fun |
 | 2 | **Mask or mouthpiece?** | A mouthpiece with a nose clip has no face seal to leak and can be spat out if a valve sticks. A mask is more comfortable and lets you talk | Mask |
-| 3 | Does a medium mask fit? | Another size costs about £6 | Medium, not tried on |
+| 3 | Does a medium mask fit, and is the rider clean-shaven? | Another size costs about £6. Facial hair breaks the seal | Medium, not tried on |
 | 4 | Indoors on one bike only? | Moving about rules out the box | Yes |
 | 5 | How big is the room, and can it be ventilated? | A small closed room makes readings drift high | Window open, fan on |
 | 6 | Who prints, solders, writes the code and keeps it? | The parts are drawn. No device code exists yet | Not agreed |
+
+[Mask and mouthpiece compared](../designs/2-box.md#why-a-mask-and-not-a-mouthpiece).
 
 **Swapping the mask for a mouthpiece:** a [£16.80 mouthpiece](https://www.cranlea.co.uk/product/hans-rudolph-mouthpiece/) and a nose clip from £1.80 come from the same supplier as the hose. They also need a wide two-way valve. None under £120 was found with a published resistance low enough.
 
