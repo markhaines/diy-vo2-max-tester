@@ -1,6 +1,6 @@
 # Design 2: VO2MAX 3000, the box
 
-**The leading design: one box beside the bike, one mask size, £197.52 of parts against a £200 limit.** It was chosen on 19 December 2026 as the best oxygen trend for the money. The choice is open again because CO₂ is now wanted: see [design 3](3-box-with-co2.md), which adds to this one, and the [comparison](../docs/options.md).
+**The leading design: one box beside the bike, one mask size, £197.52 of parts against a £200 limit.** It was chosen on 19 December 2026 as the best oxygen trend for the money. CO₂ was considered again on 22 December and is probably not needed: [design 3](3-box-with-co2.md) can still be added later. [Lactate readings](../docs/lactate.md) would join the analysis at no parts cost.
 
 **Nothing has been bought, printed or tested.** Figures marked [sim] are predictions from judged error budgets, not measurements. "Adopted" in the tables below means this design.
 

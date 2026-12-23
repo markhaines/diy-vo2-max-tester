@@ -11,7 +11,8 @@ All of this happened on paper between 19 and 22 December 2026. No parts have bee
 | 5. The budget | Cut the recommended £1,403 design to a £200 limit | [Design 2, the box](../designs/2-box.md), at £197.52. Named VO2MAX 3000 |
 | 6. Back to the video | Read the lab comparison off the video's own graphs | The home reading was about 21% high. That moved the humidity test to the front |
 | 7. CO₂ | Priced and simulated a CO₂ sensor in the box | [Design 3](../designs/3-box-with-co2.md). It is practical because the box is slow and cool enough for cheaper sensors |
-| **8. Now** | Three designs laid out side by side | **Choose one, or park it** |
+| 8. Lactate | Found that a lactate step test and the box need the same 5-minute stages | [One report for both](lactate.md). CO₂ probably dropped |
+| **9. Now** | Leaning towards design 2 | **Agree the plan, then test the oxygen cell** |
 
 ## What Changed Our Minds
 
