@@ -47,5 +47,5 @@ Answer these first. They change the design or the cost.
 | Path | Next step | Spend |
 |---|---|---|
 | 1 | Draw the sensor housing round a real mask | about £36 for the mask set |
-| 2 or 3 | Order the cell and AliExpress parts, then test the cell on the bench | about £150 |
+| 2 or 3 | Order the AliExpress parts, then test the cell on the bench | about £109 |
 | 4 | Ring a lab and book | £30 to £244 |
