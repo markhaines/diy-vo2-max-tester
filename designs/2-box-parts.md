@@ -1,24 +1,34 @@
 # Design 2: Parts List
 
-**Everything needed to build [the box](2-box.md): about £260 including VAT and delivery.** Prices are from 22 and 23 December 2026. The same lines are in [parts.csv](../costs/parts.csv), and `python3 costs/total.py` adds them up.
+**Everything needed to build [the box](2-box.md): about £260 including VAT and delivery.** Prices are from 22 and 23 December 2026. The same lines are in [parts.csv](../costs/parts.csv), and `python3 costs/total.py` adds them up and shows what is paid, on order and still to buy.
 
 **Buy in two rounds.** First the oxygen cell and everything from AliExpress, in one order because delivery is slow. Then the box, hose and filament, once the cell [passes its test](2-box.md#1-oxygen-cell-first).
 
 **Match each listing against the notes below before paying.** One AliExpress listing often covers several versions, and the price shown is for the cheapest.
 
-**S** seen on the seller's page. **X** from a search result, so check it. **E** estimate. AliExpress prices are listing prices that move daily, and the links open a search.
+**S** seen on the seller's page. **X** from a search result, so check it. **E** estimate. **P** paid. AliExpress prices are listing prices that move daily, and the links open a search.
+
+## Orders
+
+**£48.75 paid, about £210 still to buy.**
+
+| Part | Seller | Ordered | Paid, delivered | Due | Received |
+|---|---|---|---|---|---|
+| AO2 oxygen cell | [Amazon](https://www.amazon.co.uk/dp/B08CC8QFS4) | 30 December 2026 | £48.75 | 19 to 27 January 2027 | |
+
+**When the cell arrives:** look for a date code, then measure its output with a multimeter. It should read 9 to 13 mV in normal air. Send it back if it does not.
 
 ## Where the money goes
 
 | Group | £ | Of which estimated |
 |---|---|---|
-| Oxygen cell and its converter | 59.99 | 10.00 |
+| Oxygen cell and its converter | 58.74 | 2.00 |
 | Flow, humidity, pressure and temperature sensors | 23.70 | 0 |
 | Computer, screen, battery, fan and wiring | 41.50 | 14.00 |
 | Box and breathing hose | 79.72 | 8.00 |
 | Printing, fixings, seals and bench supplies | 49.13 | 47.00 |
 | Mask | 6.22 | 0 |
-| **Total** | **260.26** | **79.00** |
+| **Total** | **259.01** | **71.00** |
 
 **This is version 1, the cheaper build.** It uses a £6 mask, a borrowed 44 mm hole saw, and tubs and bicarbonate from the kitchen.
 
@@ -38,8 +48,7 @@ None of these change the box.
 
 | Part | Qty | £ | Basis | Notes |
 |---|---|---|---|---|
-| [AO2 oxygen cell, AA428-210](https://www.spantech.co.uk/shop/aa428-210-oxygen-sensor-type-ao2-55201) | 1 | 42.00 | S | M16 thread. Similar "AO-02" parts differ. Lasts about two years |
-| Spantech delivery | | 8.00 | E | Not published |
+| [AO2 oxygen cell, AA428-210](https://www.amazon.co.uk/dp/B08CC8QFS4) | 1 | 48.75 | P | Delivered. [Spantech](https://www.spantech.co.uk/shop/aa428-210-oxygen-sensor-type-ao2-55201) sells it for £42, but delivery took it to £72. M16 thread. Similar "AO-02" parts differ. Lasts about two years |
 | [NAU7802 converter board](https://www.aliexpress.com/w/wholesale-nau7802.html) | 1 | 7.99 | X | £5.34 at DigiKey, but a small order there is likely to add £12 delivery |
 | Molex KK plug and crimps: 22-01-2035, 08-45-0110 | 1 | 2.00 | E | Never solder to the cell |
 | [SDP810-500Pa flow pressure sensor](https://www.aliexpress.com/w/wholesale-sdp810-500pa.html) | 1 | 15.89 | X | £28.88 at DigiKey. Must be the 500 Pa version with tube ports |

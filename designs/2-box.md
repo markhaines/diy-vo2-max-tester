@@ -4,7 +4,7 @@
 
 **The chosen design: one box beside the bike, with its own screen and battery. About £260 of parts for version 1.** [Full parts list](2-box-parts.md). [Upgrades for later](2-box-parts.md#upgrades-for-later).
 
-**Nothing has been bought, printed or tested.** The model has been checked for overlaps, sealed parts and print size. No firmware has been written. Figures marked [sim] are predictions from judged error budgets, not measurements.
+**The oxygen cell is ordered. Nothing has been printed or tested.** The model has been checked for overlaps, sealed parts and print size. No firmware has been written. Figures marked [sim] are predictions from judged error budgets, not measurements.
 
 Decided on 22 and 23 December 2026:
 
@@ -61,7 +61,7 @@ It works only if the humidity sensor shares the cell's gas and neither is wet. A
 
 ## Cost
 
-**£260.26 including VAT and delivery, of which £79.00 is estimated.** Line by line in the [parts list](2-box-parts.md).
+**£259.01 including VAT and delivery, of which £71.00 is estimated and £48.75 is paid.** Line by line in the [parts list](2-box-parts.md).
 
 | Change since the £197.52 plan | £ |
 |---|---|
@@ -122,7 +122,7 @@ Assumed owned or borrowed: 44 mm hole saw, 3D printer, hand tools, soldering iro
 
 ## Known traps
 
-- **Cell:** use its plug. [Soldering to the pins damages it, and it must not get wet](https://dfimg.dfrobot.com/nobody/wiki/c5b6e77ef61f18172ffda4a2e4ebec19.pdf). Expect about two years of life, then another £42 plus delivery. Similar-looking AO-02 parts are not the same.
+- **Cell:** use its plug. [Soldering to the pins damages it, and it must not get wet](https://dfimg.dfrobot.com/nobody/wiki/c5b6e77ef61f18172ffda4a2e4ebec19.pdf). Expect about two years of life, then about another £49. Similar-looking AO-02 parts are not the same.
 - **Converter:** at gain 64 or 128 the [NAU7802](https://www.chipcad.hu/letoltes/NAU7802.pdf) needs its inputs at least 1.5 V from each supply rail. Ground the cell's negative pin and bypass the amplifier. Check the noise first: 0.01 vol% is about 5 µV.
 - **Flow range [calc]:** the Venturi gives about 3 Pa at 60 L/min, 78 Pa at 300 and 277 Pa at 565. The sensor stops at 500 Pa. A 19 mm throat would overrun it.
 - **Battery:** plug polarity varies between sellers. Check it with a meter, or it can destroy the board.
@@ -164,7 +164,8 @@ Stop at the first failure. Each stage reuses parts from the final build.
 
 | Buy | When | About |
 |---|---|---|
-| Oxygen cell, and everything from AliExpress including the mask | Now, before stage 1 | £150 |
+| Oxygen cell | Ordered 30 December 2026 | £48.75 paid |
+| Everything from AliExpress, including the mask | Now, before stage 1 | £109 |
 | Box, hose, filament, sealant and citric acid | When stage 1 passes | £110 |
 
 All the AliExpress parts go in one order, because delivery is slow. That puts about £50 more at risk if the cell fails, but most of those parts would suit another cell.

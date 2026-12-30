@@ -15,8 +15,8 @@ Figures are at 70% effort, 600 simulated runs each. "Error" is the typical dista
 
 | | 1. On the mask | 2. Box | 3. Box, thermal CO₂ | 3. Box, infrared CO₂ |
 |---|---|---|---|---|
-| Parts | £174.06 | £260.26 | £331.26 | £420.10 |
-| Of which estimated | £40.00 | £79.00 | £79.00 | £85.00 |
+| Parts | £174.06 | £259.01 | £330.01 | £418.85 |
+| Of which estimated | £40.00 | £71.00 | £71.00 | £77.00 |
 | Reads high or low | +4.0% | -0.4% | about the same as 2 | about the same as 2 |
 | VO₂ error | 8.4% | 4.7% | 4.6% | 4.5% |
 | Visible change in VO₂ | 14% | 11% | 10% | 10% |

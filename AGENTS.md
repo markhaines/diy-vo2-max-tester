@@ -1,6 +1,6 @@
 # Working in This Repository
 
-VO2MAX 3000 is a paper design for a home-built meter that estimates a cyclist's oxygen use on an indoor bike. Design 2, the box, was chosen on 22 December 2026 and its parts are drawn. Nothing is bought or built.
+VO2MAX 3000 is a paper design for a home-built meter that estimates a cyclist's oxygen use on an indoor bike. Design 2, the box, was chosen on 22 December 2026 and its parts are drawn. The oxygen cell is ordered. Nothing is built.
 
 ## Read First
 
@@ -17,7 +17,8 @@ Keep every test on bench equipment until an independent person competent in brea
 ## Changing the Design
 
 - **Costs:** [costs/parts.csv](costs/parts.csv) is the source of truth. Each design is a column of quantities. Add a row for a new part or a column for a new design, then run `python3 costs/total.py`. Copy the new totals into the README, the options page and the design page.
-- **Prices:** open the seller's page. Mark the basis `S` if you saw the price there, `X` if it came from a search result, `E` if estimated. Include VAT and delivery.
+- **Prices:** open the seller's page. Mark the basis `S` if you saw the price there, `X` if it came from a search result, `E` if estimated, `P` once paid. Include VAT and delivery.
+- **Orders:** when a part is ordered, put the price paid in its row, set the basis to `P`, and fill in `ordered` and `due`. Fill in `received` when it arrives. `total.py` then shows what is paid and what is left. Leave out order numbers and addresses.
 - **Performance:** add a variant in [simulation/budget.py](simulation/budget.py) or [simulation/co2.py](simulation/co2.py), and run `uv run pytest` in `simulation/`. If you cannot run code, say that the performance of a new idea is unknown.
 - **Shape:** edit [cad/vo2max.py](cad/vo2max.py), never the exported files. Run it, then `cad/check.py`, then render again. [How](cad/README.md).
 - **A new idea** gets its own page in `designs/`, numbered next, with status, parts, predicted performance, weaknesses and what it changes from the design it builds on.

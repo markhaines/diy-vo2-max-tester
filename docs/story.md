@@ -14,7 +14,7 @@ All of this happened on paper between 19 and 23 December 2026. No parts have bee
 | 8. Lactate | Found that a lactate step test and the box need the same 5-minute stages | [One report for both](lactate.md). CO₂ probably dropped |
 | 9. The hardware | Chose design 2, parked CO₂, added a screen and battery, and drew every printed part | [Model](../cad/README.md), [renders](../designs/2-box.md#detailed-views) and [parts list](../designs/2-box-parts.md). The honest price came to about £323 |
 | 10. Version 1 | Took the savings: a £6 mask, a borrowed hole saw and kitchen supplies | About £260. The better mask is a later upgrade |
-| **11. Now** | Hardware drawn, nothing bought | **Buy and test the oxygen cell** |
+| **11. Now** | Hardware drawn, oxygen cell ordered | **Order the AliExpress parts, then test the cell** |
 
 ## What Changed Our Minds
 

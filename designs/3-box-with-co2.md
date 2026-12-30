@@ -1,6 +1,6 @@
 # Design 3: The Box With a CO₂ Sensor
 
-**[Design 2](2-box.md) with a carbon dioxide sensor in the box. About £331 with a thermal sensor or £420 with an infrared one.**
+**[Design 2](2-box.md) with a carbon dioxide sensor in the box. About £330 with a thermal sensor or £419 with an infrared one.**
 
 **Yes, a CO₂ sensor can go in the external box, and that is the right place for it.** The box mixes breaths together, so the sensor can be slow. The gas has cooled and most of the water has dropped out. On a mask, a cheap CO₂ sensor would face hot, wet, fast-changing gas.
 
@@ -87,9 +87,9 @@ Welding gas mixtures are not accurate enough. The thermal sensor also needs argo
 
 | | Thermal | Infrared |
 |---|---|---|
-| Design 2, version 1 | 260.26 | 260.26 |
+| Design 2, version 1 | 259.01 | 259.01 |
 | CO₂ sensor and delivery | 71.00 | 159.84 |
-| **Total** | **£331.26** | **£420.10** |
+| **Total** | **£330.01** | **£418.85** |
 | With certified gas, for an RER worth trusting | roughly £580 to £630 | roughly £670 to £720 |
 
 Both sensor prices came from search results or automated page reads. Check them before ordering.
